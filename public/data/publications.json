@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -916,7 +916,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/1365-2435.70031",
    "url": "https://doi.org/10.1111/1365-2435.70031",
-   "citations": 27,
+   "citations": 28,
    "abstract": "Climate change causes warmer and more variable temperatures globally, impacting physiological rates and function in ectothermic animals. Acclimation of physiological rates can help maintain function. However, it is unresolved how variance in physiological rates changes with temperature despite its potential ecological and evolutionary importance. We developed new effect sizes that capture how both the mean and variation in physiological rates change across temperature (based on the temperature coefficient, ) and used them to test how acclimation and acute thermal responses vary across aquatic and terrestrial ectotherms using meta‐analysis (>1900 effects from 226 species). Comparing both the magnitude of acclimation and changes in variation side‐by‐side provides unique opportunities for evaluating the importance of plasticity and selection under climate change. We show that variance in physiological rates increases at higher temperatures, but that the magnitude of change depends on habitat. Freshwater and marine ectotherms are capable of acclimation and have the greatest increase in variance. In contrast, terrestrial ectotherms have reduced acclimation abilities and smaller increases in physiological rate. Simulations suggest that these patterns may result from differences in among‐individual variation in thermal breadth and optima of performance curves across habitats. Our results highlight the greater vulnerability of terrestrial ectotherms to climate change because of both a lack of acclimation capacity and a limited increase in variance that may provide less raw material for evolutionary adaptation. Considering both acclimation capacity and variance in physiological rates side‐by‐side is therefore important for understanding how climate change will impact populations. Read the free Plain Language Summary for this article on the Journal blog.",
    "preprintUrl": null,
    "altmetric": null
@@ -1041,7 +1041,7 @@
    "oaUrl": "https://doi.org/10.1098/rstb.2024.0138",
    "url": "https://doi.org/10.1098/rstb.2024.0138",
    "citations": 20,
-   "abstract": "Conservation translocations are increasingly used in species' recovery. Their success often depends upon maintaining or restoring survival-relevant behaviour, which is socially learned in many animals. A lack of species- or population-appropriate learning can lead to the loss of adaptive behaviour, increasing the likelihood of negative human interactions and compromising animals' ability to migrate, exploit resources, avoid predators, integrate into wild populations, reproduce and survive. When applied well, behavioural tools can address deficiencies in socially learned behaviours and boost survival. However, their use has been uneven between species and translocation programmes, and behaviour commonly contributes to translocation failure. Critically, current international guidance (e.g. the International Union for Conservation of Nature's translocation guidelines) does not directly discuss social learning or its facilitation. We argue that linking knowledge about social learning to appropriate translocation strategies will enhance guidance and direct future research. We offer a framework for incorporating animal social learning into translocation planning, implementation, monitoring and evaluation across wild and captive settings. Our recommendations consider barriers practitioners face in contending with logistics, time constraints and intervention cost. We emphasize that stronger links between researchers, translocation practitioners and wildlife agencies would increase support for social learning research, and improve the perceived relevance and feasibility of facilitating social learning.This article is part of the theme issue 'Animal culture: conservation in a changing world'.",
+   "abstract": "Conservation translocations are increasingly used in species' recovery. Their success often depends upon maintaining or restoring survival-relevant behaviour, which is socially learned in many animals. A lack of species- or population-appropriate learning can lead to the loss of adaptive behaviour, increasing the likelihood of negative human interactions and compromising animals' ability to migrate, exploit resources, avoid predators, integrate into wild populations, reproduce and survive. When applied well, behavioural tools can address deficiencies in socially learned behaviours and boost survival. However, their use has been uneven between species and translocation programmes, and behaviour commonly contributes to translocation failure. Critically, current international guidance (e.g. the International Union for Conservation of Nature's translocation guidelines) does not directly discuss social learning or its facilitation. We argue that linking knowledge about social learning to appropriate translocation strategies will enhance guidance and direct future research. We offer a framework for incorporating animal social learning into translocation planning, implementation, monitoring and evaluation across wild and captive settings. Our recommendations consider barriers practitioners face in contending with logistics, time constraints and intervention cost. We emphasize that stronger links between researchers, translocation practitioners and wildlife agencies would increase support for social learning research, and improve the perceived relevance and feasibility of facilitating social learning. This article is part of the theme issue 'Animal culture: conservation in a changing world'.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -2453,7 +2453,7 @@
    "pages": "435-445",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "http://www.cell.com/article/S016953472300335X/pdf",
+   "oaUrl": "https://www.cell.com/article/S016953472300335X/pdf",
    "url": "https://doi.org/10.1016/j.tree.2023.12.004",
    "citations": 28,
    "abstract": null,
@@ -2899,7 +2899,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14152",
    "url": "https://doi.org/10.1111/2041-210x.14152",
-   "citations": 242,
+   "citations": 243,
    "abstract": "Although meta‐analysis has become an essential tool in ecology and evolution, reporting of meta‐analytic results can still be much improved. To aid this, we have introduced the orchard plot, which presents not only overall estimates and their confidence intervals, but also shows corresponding heterogeneity (as prediction intervals) and individual effect sizes. Here, we have added significant enhancements by integrating many new functionalities into orchaRd 2.0. This updated version allows the visualisation of heteroscedasticity (different variances across levels of a categorical moderator), marginal estimates (e.g. marginalising out effects other than the one visualised), conditional estimates (i.e. estimates of different groups conditioned upon specific values of a continuous variable) and visualisations of all types of interactions between two categorical/continuous moderators. orchaRd 2.0 has additional functions which calculate key statistics from multilevel meta‐analytic models such as I 2 and R 2. Importantly, orchaRd 2.0 contributes to better reporting by complying with PRISMA‐EcoEvo (preferred reporting items for systematic reviews and meta‐analyses in ecology and evolution). Taken together, orchaRd 2.0 can improve the presentation of meta‐analytic results and facilitate the exploration of previously neglected patterns. In addition, as a part of a literature survey, we found that graphical packages are rarely cited (~3%). We plea that researchers credit developers and maintainers of graphical packages, for example, by citations in a figure legend, acknowledging the use of relevant packages.",
    "preprintUrl": null,
    "altmetric": null
@@ -3521,7 +3521,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.14083",
    "url": "https://doi.org/10.1111/ele.14083",
-   "citations": 177,
+   "citations": 178,
    "abstract": "Understanding the factors affecting thermal tolerance is crucial for predicting the impact climate change will have on ectotherms. However, the role developmental plasticity plays in allowing populations to cope with thermal extremes is poorly understood. Here, we meta-analyse how thermal tolerance is initially and persistently impacted by early (embryonic and juvenile) thermal environments by using data from 150 experimental studies on 138 ectothermic species. Thermal tolerance only increased by 0.13°C per 1°C change in developmental temperature and substantial variation in plasticity (~36%) was the result of shared evolutionary history and species ecology. Aquatic ectotherms were more than three times as plastic as terrestrial ectotherms. Notably, embryos expressed weaker but more heterogenous plasticity than older life stages, with numerous responses appearing as non-adaptive. While developmental temperatures did not have persistent effects on thermal tolerance overall, persistent effects were vastly under-studied, and their direction and magnitude varied with ontogeny. Embryonic stages may represent a critical window of vulnerability to changing environments and we urge researchers to consider early life stages when assessing the climate vulnerability of ectotherms. Overall, our synthesis suggests that developmental changes in thermal tolerance rarely reach levels of perfect compensation and may provide limited benefit in changing environments.",
    "preprintUrl": "https://doi.org/10.22541/au.164573834.49438532/v1",
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 942,
+   "citations": 944,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 568,
+   "citations": 571,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4309,7 +4309,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eva.13273",
    "url": "https://doi.org/10.1111/eva.13273",
-   "citations": 46,
+   "citations": 47,
    "abstract": "Ecological and evolutionary research questions are increasingly requiring the integration of research fields along with larger data sets to address fundamental local- and global-scale problems. Unfortunately, these agendas are often in conflict with limited funding and a need to balance animal welfare concerns. Planned missing data design (PMDD), where data are randomly and deliberately missed during data collection, combined with missing data procedures, can be useful tools when working under greater research constraints. Here, we review how PMDD can be incorporated into existing experimental designs by discussing alternative design approaches and demonstrate with simulated data sets how missing data procedures work with incomplete data. PMDDs can provide researchers with a unique toolkit that can be applied during the experimental design stage. Planning and thinking about missing data early can (1) reduce research costs by allowing for the collection of less expensive measurement variables; (2) provide opportunities to distinguish predictions from alternative hypotheses by allowing more measurement variables to be collected; and (3) minimize distress caused by experimentation by reducing the reliance on invasive procedures or allowing data to be collected on fewer subjects (or less often on a given subject). PMDDs and missing data methods can even provide statistical benefits under certain situations by improving statistical power relative to a complete case design. The impacts of unplanned missing data, which can cause biases in parameter estimates and their uncertainty, can also be ameliorated using missing data procedures. PMDDs are still in their infancy. We discuss some of the difficulties in their implementation and provide tentative solutions. While PMDDs may not always be the best option, missing data procedures are becoming more sophisticated and more easily implemented and it is likely that PMDDs will be effective tools for a wide range of experimental designs, data types and problems in ecology and evolution.",
    "preprintUrl": null,
    "altmetric": null
@@ -4367,6 +4367,48 @@
    "altmetric": null
   },
   {
+   "id": "10.1002/ecy.3490",
+   "doi": "10.1002/ecy.3490",
+   "title": "An assessment of statistical methods for nonindependent data in ecological meta‐analyses: Comment",
+   "authors": [
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": "https://orcid.org/0000-0002-7765-5182",
+     "isSelf": false
+    },
+    {
+     "name": "Alistair M. Senior",
+     "orcid": "https://orcid.org/0000-0001-9805-7280",
+     "isSelf": false
+    },
+    {
+     "name": "Wolfgang Viechtbauer",
+     "orcid": "https://orcid.org/0000-0003-3463-4063",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Shinichi Nakagawa, Alistair M. Senior, Wolfgang Viechtbauer, Daniel W. A. Noble",
+   "journal": "Ecology",
+   "year": 2021,
+   "date": "2021-10-20",
+   "volume": "103",
+   "issue": "1",
+   "pages": "e03490",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://ecoevorxiv.org/repository/object/4142/download/8236/",
+   "url": "https://doi.org/10.1002/ecy.3490",
+   "citations": 29,
+   "abstract": "Recently, Song et al. (2020) conducted a simulation study using different methods to deal with non-independence resulting from effect sizes originating from the same paper – a common occurrence in ecological meta-analyses. The main methods that were of interest in their simulations were: 1) a standard random-effects model used in combination with a weighted average effect size for each paper (i.e., a two-step method), 2) a standard random-effects model after randomly choosing one effect size per paper, 3) a multilevel (hierarchical) meta-analysis model, modelling paper identity as a random factor, and 4) a meta-analysis making use of a robust variance estimation method. Based on their simulation results, they recommend that meta-analysts should either use the two-step method, which involves taking a weighted paper mean followed by analysis with a random-effects model, or the robust variance estimation method.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1093/beheco/arab019",
    "doi": "10.1093/beheco/arab019",
    "title": "Spontaneous quantity discrimination in a family-living lizard",
@@ -4410,48 +4452,6 @@
    "url": "https://doi.org/10.1093/beheco/arab019",
    "citations": 29,
    "abstract": "While foraging or during social interactions, animals may benefit from judging relative quantity. Individuals may select larger prey or a patch with more food and, likewise, it may pay to track the number and type of individuals and social interactions. We tested for spontaneous quantity discrimination in the gidgee skink (Egernia stokesii), a family-living lizard. Lizards were presented with food quantities differing in number or size and were able to select the larger quantity of food items when they differed in number but not when items differed in size. We show, for the first time, superior spontaneous discrimination of items differing in number over size in a lizard species, which contrasts with previous findings. Our simple method, however, did not include controls for the use of continuous quantities, and further tests are required to determine the role of such information during quantity discrimination. Our results provide support for the use of the parallel individuation system for the discrimination of small quantities (four or fewer items). Lizards might, however, still use the approximate number system if items in larger quantities (more than four) are presented. Overall, we uncovered evidence that species might possess specific cognitive abilities potentially adapted to their niche with respect to quantity information (discrete and/or continuous) and the processing system used when judging quantities. Importantly, our results highlight the need for testing multiple species using similar testing procedures to gain a better understanding of the underlying causes leading to differences across species.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1002/ecy.3490",
-   "doi": "10.1002/ecy.3490",
-   "title": "An assessment of statistical methods for nonindependent data in ecological meta‐analyses: Comment",
-   "authors": [
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": "https://orcid.org/0000-0002-7765-5182",
-     "isSelf": false
-    },
-    {
-     "name": "Alistair M. Senior",
-     "orcid": "https://orcid.org/0000-0001-9805-7280",
-     "isSelf": false
-    },
-    {
-     "name": "Wolfgang Viechtbauer",
-     "orcid": "https://orcid.org/0000-0003-3463-4063",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Shinichi Nakagawa, Alistair M. Senior, Wolfgang Viechtbauer, Daniel W. A. Noble",
-   "journal": "Ecology",
-   "year": 2021,
-   "date": "2021-10-20",
-   "volume": "103",
-   "issue": "1",
-   "pages": "e03490",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://ecoevorxiv.org/repository/object/4142/download/8236/",
-   "url": "https://doi.org/10.1002/ecy.3490",
-   "citations": 28,
-   "abstract": "Recently, Song et al. (2020) conducted a simulation study using different methods to deal with non-independence resulting from effect sizes originating from the same paper – a common occurrence in ecological meta-analyses. The main methods that were of interest in their simulations were: 1) a standard random-effects model used in combination with a weighted average effect size for each paper (i.e., a two-step method), 2) a standard random-effects model after randomly choosing one effect size per paper, 3) a multilevel (hierarchical) meta-analysis model, modelling paper identity as a random factor, and 4) a meta-analysis making use of a robust variance estimation method. Based on their simulation results, they recommend that meta-analysts should either use the two-step method, which involves taking a weighted paper mean followed by analysis with a random-effects model, or the robust variance estimation method.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -4992,7 +4992,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.7554/elife.63170",
    "url": "https://doi.org/10.7554/elife.63170",
-   "citations": 113,
+   "citations": 114,
    "abstract": "Biomedical and clinical sciences are experiencing a renewed interest in the fact that males and females differ in many anatomic, physiological, and behavioural traits. Sex differences in trait variability, however, are yet to receive similar recognition. In medical science, mammalian females are assumed to have higher trait variability due to estrous cycles (the 'estrus-mediated variability hypothesis'); historically in biomedical research, females have been excluded for this reason. Contrastingly, evolutionary theory and associated data support the 'greater male variability hypothesis'. Here, we test these competing hypotheses in 218 traits measured in >26,900 mice, using meta-analysis methods. Neither hypothesis could universally explain patterns in trait variability. Sex bias in variability was trait-dependent. While greater male variability was found in morphological traits, females were much more variable in immunological traits. Sex-specific variability has eco-evolutionary ramifications, including sex-dependent responses to climate change, as well as statistical implications including power analysis considering sex difference in variance.",
    "preprintUrl": "https://doi.org/10.1101/2020.05.23.106146",
    "altmetric": null
@@ -5454,7 +5454,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/ga2qz",
    "url": "https://doi.org/10.1016/j.tree.2018.11.007",
-   "citations": 307,
+   "citations": 309,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -6107,7 +6107,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1093/beheco/ary122",
-   "citations": 20,
+   "citations": 21,
    "abstract": "Fundamental to the definition of parental care is that care confers benefits to the offspring. However, the mechanisms resulting in these benefits remain poorly understood, particularly in species where postnatal care is not obligatory. Here, we address this shortcoming using a lizard, Liopholis whitii, in which family life is facultative and relatively simple—extending to prolonged associations between parents and offspring within the parental territory. Using a split-clutch design, we housed offspring either with their mother or alone during the first 8 weeks of postnatal life and examined whether maternal presence affected 1) the expression of key functional behaviors and 2) learning ability in a biologically relevant antipredatory task. We found that offspring housed with their mothers expressed heightened levels of activity, boldness, and exploration compared with offspring who were housed alone. Furthermore, we show that associating with mothers during early postnatal periods led to improved offspring performance in the antipredation learning task. Together these results suggest that even relatively simple forms of enhanced parent-offspring association can have significant impacts on offspring traits. We argue that such effects may help refine and stabilize parent–offspring associations early in their evolution, potentially setting the stage for the elaboration of both parent and offspring behaviors.",
    "preprintUrl": null,
    "altmetric": null
@@ -6530,7 +6530,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1111/mec.14031",
-   "citations": 294,
+   "citations": 296,
    "abstract": "Meta-analysis is an important tool for synthesizing research on a variety of topics in ecology and evolution, including molecular ecology, but can be susceptible to nonindependence. Nonindependence can affect two major interrelated components of a meta-analysis: (i) the calculation of effect size statistics and (ii) the estimation of overall meta-analytic estimates and their uncertainty. While some solutions to nonindependence exist at the statistical analysis stages, there is little advice on what to do when complex analyses are not possible, or when studies with nonindependent experimental designs exist in the data. Here we argue that exploring the effects of procedural decisions in a meta-analysis (e.g. inclusion of different quality data, choice of effect size) and statistical assumptions (e.g. assuming no phylogenetic covariance) using sensitivity analyses are extremely important in assessing the impact of nonindependence. Sensitivity analyses can provide greater confidence in results and highlight important limitations of empirical work (e.g. impact of study design on overall effects). Despite their importance, sensitivity analyses are seldom applied to problems of nonindependence. To encourage better practice for dealing with nonindependence in meta-analytic studies, we present accessible examples demonstrating the impact that ignoring nonindependence can have on meta-analytic estimates. We also provide pragmatic solutions for dealing with nonindependent study designs, and for analysing dependent effect sizes. Additionally, we offer reporting guidelines that will facilitate disclosure of the sources of nonindependence in meta-analyses, leading to greater transparency and more robust conclusions.",
    "preprintUrl": null,
    "altmetric": null
@@ -6572,7 +6572,7 @@
    "isOA": true,
    "oaUrl": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.161082",
    "url": "https://doi.org/10.1098/rsos.161082",
-   "citations": 52,
+   "citations": 53,
    "abstract": "Early social environment can play a significant role in shaping behavioural development. For instance, in many social mammals and birds, isolation rearing results in individuals that are less exploratory, shyer, less social and more aggressive than individuals raised in groups. Moreover, dynamic aspects of social environments, such as the nature of relationships between individuals, can also impact the trajectory of development. We tested if being raised alone or socially affects behavioural development in the family-living tree skink, Egernia striolata. Juveniles were raised in two treatments: alone or in a pair. We assayed exploration, boldness, sociability and aggression repeatedly throughout each juvenile's first year of life, and also assessed social interactions between pairs to determine if juveniles formed dominant-subordinate relationships. We found that male and/or the larger skinks within social pairs were dominant. Developing within this social environment reduced skink growth, and subordinate skinks were more prone to tail loss. Thus, living with a conspecific was costly for E. striolata. The predicted negative effects of isolation failed to materialize. Nevertheless, there were significant differences in behavioural traits depending on the social environment (isolated, dominant or subordinate member of a pair). Isolated skinks were more social than subordinate skinks. Subordinate skinks also became more aggressive over time, whereas isolated and dominant skinks showed invariable aggression. Dominant skinks became bolder over time, whereas isolated and subordinate skinks were relatively stable in their boldness. In summary, our study is evidence that isolation rearing does not consistently affect behaviour across all social taxa. Our study also demonstrates that the social environment plays an important role in behavioural development of a family-living lizard.",
    "preprintUrl": null,
    "altmetric": null
@@ -6975,7 +6975,7 @@
    "isOA": true,
    "oaUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/3973267",
    "url": "https://doi.org/10.1098/rspb.2013.3275",
-   "citations": 172,
+   "citations": 173,
    "abstract": "Understanding individual differences in cognitive performance is a major challenge to animal behaviour and cognition studies. We used the Eastern water skink (Eulamprus quoyii) to examine associations between exploration, boldness and individual variability in spatial learning, a dimension of lizard cognition with important bearing on fitness. We show that males perform better than females in a biologically relevant spatial learning task. This is the first evidence for sex differences in learning in a reptile, and we argue that it is probably owing to sex-specific selective pressures that may be widespread in lizards. Across the sexes, we found a clear association between boldness after a simulated predatory attack and the probability of learning the spatial task. In contrast to previous studies, we found a nonlinear association between boldness and learning: both 'bold' and 'shy' behavioural types were more successful learners than intermediate males. Our results do not fit with recent predictions suggesting that individual differences in learning may be linked with behavioural types via high-low-risk/reward trade-offs. We suggest the possibility that differences in spatial cognitive performance may arise in lizards as a consequence of the distinct environmental variability and complexity experienced by individuals as a result of their sex and social tactics.",
    "preprintUrl": null,
    "altmetric": null
