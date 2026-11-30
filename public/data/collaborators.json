@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29",
- "total": 412,
+ "updated": "2026-11-30",
+ "total": 410,
  "countries": 28,
- "institutions": 156,
+ "institutions": 155,
  "byCountry": {
-  "Japan": 2,
+  "Japan": 1,
   "South Africa": 8,
-  "Australia": 177,
+  "Australia": 175,
   "Germany": 21,
-  "Canada": 20,
+  "Canada": 21,
   "United Kingdom": 38,
   "Sweden": 17,
   "Switzerland": 10,
@@ -495,12 +495,12 @@
    "openalex": "https://openalex.org/A5032735239",
    "works": 3,
    "lastYear": 2026,
-   "institution": "Hokkaido University",
-   "city": "Sapporo",
-   "country": "Japan",
-   "countryCode": "JP",
-   "lat": 43.06667,
-   "lon": 141.35
+   "institution": "University of Alberta",
+   "city": "Edmonton",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 53.55014,
+   "lon": -113.46871
   },
   {
    "name": "David Berger",
@@ -618,6 +618,19 @@
    "countryCode": "AU",
    "lat": -42.87936,
    "lon": 147.32941
+  },
+  {
+   "name": "Meng‐Han Joseph Chung",
+   "orcid": "https://orcid.org/0000-0001-9214-1190",
+   "openalex": "https://openalex.org/A5004082230",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "Australian National University",
+   "city": "Canberra",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -35.28346,
+   "lon": 149.12807
   },
   {
    "name": "Reinder Radersma",
@@ -748,6 +761,19 @@
    "countryCode": "AU",
    "lat": -35.28346,
    "lon": 149.12807
+  },
+  {
+   "name": "Belinda E. Medlyn",
+   "orcid": "https://orcid.org/0000-0001-5728-9827",
+   "openalex": "https://openalex.org/A5031350491",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "Western Sydney University",
+   "city": "Richmond",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -33.59956,
+   "lon": 150.75142
   },
   {
    "name": "Berta Canal Domènech",
@@ -1099,19 +1125,6 @@
    "countryCode": "NL",
    "lat": 51.970001220703125,
    "lon": 5.666669845581055
-  },
-  {
-   "name": "Meng‐Han Joseph Chung",
-   "orcid": "https://orcid.org/0000-0001-9214-1190",
-   "openalex": "https://openalex.org/A5004082230",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "Australian National University",
-   "city": "Canberra",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -35.28346,
-   "lon": 149.12807
   },
   {
    "name": "Merel C. Breedveld",
@@ -1840,32 +1853,6 @@
    "countryCode": "SE",
    "lat": 55.70584,
    "lon": 13.19321
-  },
-  {
-   "name": "Belinda E. Medlyn",
-   "orcid": null,
-   "openalex": null,
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "Western Sydney University",
-   "city": "Richmond",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -33.59956,
-   "lon": 150.75142
-  },
-  {
-   "name": "Belinda E. Medlyn",
-   "orcid": "https://orcid.org/0000-0001-5728-9827",
-   "openalex": "https://openalex.org/A5031350491",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "Western Sydney University",
-   "city": "Richmond",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -33.59956,
-   "lon": 150.75142
   },
   {
    "name": "Belinda van Heerwaarden",
@@ -3168,9 +3155,9 @@
    "lon": 2.3488
   },
   {
-   "name": "Jeremy Cohen",
+   "name": "Jeremy M. Cohen",
    "orcid": "https://orcid.org/0000-0001-9611-9150",
-   "openalex": "https://openalex.org/A5128697180",
+   "openalex": "https://openalex.org/A5045602451",
    "works": 1,
    "lastYear": 2026,
    "institution": "Rutgers, The State University of New Jersey",
@@ -4040,8 +4027,8 @@
   },
   {
    "name": "Martha Ludwig",
-   "orcid": "https://orcid.org/0000-0002-0324-7602",
-   "openalex": null,
+   "orcid": null,
+   "openalex": "https://openalex.org/A5129969420",
    "works": 1,
    "lastYear": 2025,
    "institution": "The University of Western Australia",
@@ -4180,19 +4167,6 @@
    "countryCode": "BR",
    "lat": -23.5475,
    "lon": -46.63611
-  },
-  {
-   "name": "Meng-Han Joseph Chung",
-   "orcid": "https://orcid.org/0000-0001-9214-1190",
-   "openalex": "https://openalex.org/A5126096450",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "University of Canberra",
-   "city": "Canberra",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -35.2834587097168,
-   "lon": 149.12806701660156
   },
   {
    "name": "Michael G. Bertram",
