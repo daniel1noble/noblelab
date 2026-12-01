@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -2613,6 +2613,48 @@
    "altmetric": null
   },
   {
+   "id": "10.1016/j.anbehav.2024.06.016",
+   "doi": "10.1016/j.anbehav.2024.06.016",
+   "title": "Double trouble: host behaviour influences and is influenced by co-infection with parasites",
+   "authors": [
+    {
+     "name": "Maryane Gradito",
+     "orcid": "https://orcid.org/0009-0004-6609-0229",
+     "isSelf": false
+    },
+    {
+     "name": "Frédérique Dubois",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W.A. Noble",
+     "orcid": null,
+     "isSelf": true
+    },
+    {
+     "name": "Sandra A. Binning",
+     "orcid": null,
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Maryane Gradito, Frédérique Dubois, Daniel W.A. Noble, Sandra A. Binning",
+   "journal": "Animal Behaviour",
+   "year": 2024,
+   "date": "2024-09",
+   "volume": "215",
+   "issue": null,
+   "pages": "31-44",
+   "kind": "article",
+   "isOA": false,
+   "oaUrl": null,
+   "url": "https://doi.org/10.1016/j.anbehav.2024.06.016",
+   "citations": 21,
+   "abstract": null,
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1242/jeb.249234",
    "doi": "10.1242/jeb.249234",
    "title": "From eggs to adulthood: sustained effects of early developmental temperature and corticosterone exposure on physiology and body size in an Australian lizard",
@@ -2676,48 +2718,6 @@
    "url": "https://doi.org/10.1242/jeb.249234",
    "citations": 20,
    "abstract": "Developing animals are increasingly exposed to elevated temperatures as global temperatures rise as a result of climate change. Vertebrates can be affected by elevated temperatures during development directly, and indirectly through maternal effects (e.g. exposure to prenatal glucocorticoid hormones). Past studies have examined how elevated temperatures and glucocorticoid exposure during development independently affect vertebrates. However, exposure to elevated temperatures and prenatal corticosterone could have interactive effects on developing animals that affect physiology and life-history traits across life. We tested interactions between incubation temperature and prenatal corticosterone exposure in the delicate skink (Lampropholis delicata). We treated eggs with high or low doses of corticosterone and incubated eggs at 23°C (cool) or 28°C (warm). We measured the effects of these treatments on development time, body size and survival from hatching to adulthood and on adult hormone levels and mitochondrial respiration. We found no evidence for interactive effects of incubation temperature and prenatal corticosterone exposure on phenotype. However, incubation temperature and corticosterone treatment each independently decreased body size at hatching and these effects were sustained into the juvenile period and adulthood. Lizards exposed to low doses of corticosterone during development had elevated levels of baseline corticosterone as adults. Additionally, lizards incubated at cool temperatures had higher levels of baseline corticosterone and more efficient mitochondria as adults compared with lizards incubated at warm temperatures. Our results show that developmental conditions can have sustained effects on morphological and physiological traits in oviparous lizards but suggest that incubation temperature and prenatal corticosterone do not have interactive effects.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1016/j.anbehav.2024.06.016",
-   "doi": "10.1016/j.anbehav.2024.06.016",
-   "title": "Double trouble: host behaviour influences and is influenced by co-infection with parasites",
-   "authors": [
-    {
-     "name": "Maryane Gradito",
-     "orcid": "https://orcid.org/0009-0004-6609-0229",
-     "isSelf": false
-    },
-    {
-     "name": "Frédérique Dubois",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W.A. Noble",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Sandra A. Binning",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Maryane Gradito, Frédérique Dubois, Daniel W.A. Noble, Sandra A. Binning",
-   "journal": "Animal Behaviour",
-   "year": 2024,
-   "date": "2024-09",
-   "volume": "215",
-   "issue": null,
-   "pages": "31-44",
-   "kind": "article",
-   "isOA": false,
-   "oaUrl": null,
-   "url": "https://doi.org/10.1016/j.anbehav.2024.06.016",
-   "citations": 20,
-   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -3083,7 +3083,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad038/53940395/qrad038.pdf",
    "url": "https://doi.org/10.1093/evlett/qrad038",
-   "citations": 113,
+   "citations": 114,
    "abstract": "Predicting if, when, and how populations can adapt to climate change constitutes one of the greatest challenges in science today. Here, we build from contributions to the special issue on evolutionary adaptation to climate change, a survey of its authors, and recent literature to explore the limits and opportunities for predicting adaptive responses to climate change. We outline what might be predictable now, in the future, and perhaps never even with our best efforts. More accurate predictions are expected for traits characterized by a well-understood mapping between genotypes and phenotypes and traits experiencing strong, direct selection due to climate change. A meta-analysis revealed an overall moderate trait heritability and evolvability in studies performed under future climate conditions but indicated no significant change between current and future climate conditions, suggesting neither more nor less genetic variation for adapting to future climates. Predicting population persistence and evolutionary rescue remains uncertain, especially for the many species without sufficient ecological data. Still, when polled, authors contributing to this special issue were relatively optimistic about our ability to predict future evolutionary responses to climate change. Predictions will improve as we expand efforts to understand diverse organisms, their ecology, and their adaptive potential. Advancements in functional genomic resources, especially their extension to non-model species and the union of evolutionary experiments and \"omics,\" should also enhance predictions. Although predicting evolutionary responses to climate change remains challenging, even small advances will reduce the substantial uncertainties surrounding future evolutionary responses to climate change.",
    "preprintUrl": null,
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 944,
+   "citations": 945,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4992,7 +4992,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.7554/elife.63170",
    "url": "https://doi.org/10.7554/elife.63170",
-   "citations": 115,
+   "citations": 116,
    "abstract": "Biomedical and clinical sciences are experiencing a renewed interest in the fact that males and females differ in many anatomic, physiological, and behavioural traits. Sex differences in trait variability, however, are yet to receive similar recognition. In medical science, mammalian females are assumed to have higher trait variability due to estrous cycles (the 'estrus-mediated variability hypothesis'); historically in biomedical research, females have been excluded for this reason. Contrastingly, evolutionary theory and associated data support the 'greater male variability hypothesis'. Here, we test these competing hypotheses in 218 traits measured in >26,900 mice, using meta-analysis methods. Neither hypothesis could universally explain patterns in trait variability. Sex bias in variability was trait-dependent. While greater male variability was found in morphological traits, females were much more variable in immunological traits. Sex-specific variability has eco-evolutionary ramifications, including sex-dependent responses to climate change, as well as statistical implications including power analysis considering sex difference in variance.",
    "preprintUrl": "https://doi.org/10.1101/2020.05.23.106146",
    "altmetric": null
@@ -5046,6 +5046,43 @@
    "url": "https://doi.org/10.1111/ele.13479",
    "citations": 92,
    "abstract": "A recent meta-analysis concluded, 'transgenerational effects are widespread, strong and persistent'. We identify biases in the literature search, data and analyses, questioning that conclusion. Re-analyses indicate few studies actually tested transgenerational effects - making it challenging to disentangle condition-transfer from anticipatory parental effects, and providing little insight into the underlying mechanisms.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1111/brv.12658",
+   "doi": "10.1111/brv.12658",
+   "title": "Learning in non‐avian reptiles 40 years on: advances and promising new directions",
+   "authors": [
+    {
+     "name": "Birgit Szabo",
+     "orcid": "https://orcid.org/0000-0002-3226-8621",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Martin J. Whiting",
+     "orcid": "https://orcid.org/0000-0002-4662-0227",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Birgit Szabo, Daniel W. A. Noble, Martin J. Whiting",
+   "journal": "Biological Reviews",
+   "year": 2020,
+   "date": "2020-10-19",
+   "volume": "96",
+   "issue": "2",
+   "pages": "331-356",
+   "kind": "article",
+   "isOA": false,
+   "oaUrl": null,
+   "url": "https://doi.org/10.1111/brv.12658",
+   "citations": 82,
+   "abstract": "Recently, there has been a surge in cognition research using non-avian reptile systems. As a diverse group of animals, non-avian reptiles [turtles, the tuatara, crocodylians, and squamates (lizards, snakes and amphisbaenids)] are good model systems for answering questions related to cognitive ecology, from the role of the environment on the brain, behaviour and learning, to how social and life-history factors correlate with learning ability. Furthermore, given their variable social structure and degree of sociality, studies on reptiles have shown that group living is not a pre-condition for social learning. Past research has demonstrated that non-avian reptiles are capable of more than just instinctive reactions and basic cognition. Despite their ability to provide answers to fundamental questions in cognitive ecology, and a growing literature, there have been no recent systematic syntheses of research in this group. Here, we systematically, and comprehensively review studies on reptile learning. We identify 92 new studies investigating learning in reptiles not included in previous reviews on this topic - affording a unique opportunity to provide a more in-depth synthesis of existing work, its taxonomic distribution, the types of cognitive domains tested and methodologies that have been used. Our review therefore provides a major update on our current state of knowledge and ties the collective evidence together under nine umbrella research areas: (i) habituation of behaviour, (ii) animal training through conditioning, (iii) avoiding aversive stimuli, (iv) spatial learning and memory, (v) learning during foraging, (vi) quality and quantity discrimination, (vii) responding to change, (viii) solving novel problems, and (ix) social learning. Importantly, we identify knowledge gaps and propose themes which offer important future research opportunities including how cognitive ability might influence fitness and survival, testing cognition in ecologically relevant situations, comparing cognition in invasive and non-invasive populations of species, and social learning. To move the field forward, it will be immensely important to build upon the descriptive approach of testing whether a species can learn a task with experimental studies elucidating causal reasons for cognitive variation within and among species. With the appropriate methodology, this young but rapidly growing field of research should advance greatly in the coming years providing significant opportunities for addressing general questions in cognitive ecology and beyond.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -5282,43 +5319,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1111/brv.12658",
-   "doi": "10.1111/brv.12658",
-   "title": "Learning in non‐avian reptiles 40 years on: advances and promising new directions",
-   "authors": [
-    {
-     "name": "Birgit Szabo",
-     "orcid": "https://orcid.org/0000-0002-3226-8621",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Martin J. Whiting",
-     "orcid": "https://orcid.org/0000-0002-4662-0227",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Birgit Szabo, Daniel W. A. Noble, Martin J. Whiting",
-   "journal": "Biological Reviews",
-   "year": 2020,
-   "date": "2020-10-19",
-   "volume": "96",
-   "issue": "2",
-   "pages": "331-356",
-   "kind": "article",
-   "isOA": false,
-   "oaUrl": null,
-   "url": "https://doi.org/10.1111/brv.12658",
-   "citations": 28,
-   "abstract": "Recently, there has been a surge in cognition research using non-avian reptile systems. As a diverse group of animals, non-avian reptiles [turtles, the tuatara, crocodylians, and squamates (lizards, snakes and amphisbaenids)] are good model systems for answering questions related to cognitive ecology, from the role of the environment on the brain, behaviour and learning, to how social and life-history factors correlate with learning ability. Furthermore, given their variable social structure and degree of sociality, studies on reptiles have shown that group living is not a pre-condition for social learning. Past research has demonstrated that non-avian reptiles are capable of more than just instinctive reactions and basic cognition. Despite their ability to provide answers to fundamental questions in cognitive ecology, and a growing literature, there have been no recent systematic syntheses of research in this group. Here, we systematically, and comprehensively review studies on reptile learning. We identify 92 new studies investigating learning in reptiles not included in previous reviews on this topic - affording a unique opportunity to provide a more in-depth synthesis of existing work, its taxonomic distribution, the types of cognitive domains tested and methodologies that have been used. Our review therefore provides a major update on our current state of knowledge and ties the collective evidence together under nine umbrella research areas: (i) habituation of behaviour, (ii) animal training through conditioning, (iii) avoiding aversive stimuli, (iv) spatial learning and memory, (v) learning during foraging, (vi) quality and quantity discrimination, (vii) responding to change, (viii) solving novel problems, and (ix) social learning. Importantly, we identify knowledge gaps and propose themes which offer important future research opportunities including how cognitive ability might influence fitness and survival, testing cognition in ecologically relevant situations, comparing cognition in invasive and non-invasive populations of species, and social learning. To move the field forward, it will be immensely important to build upon the descriptive approach of testing whether a species can learn a task with experimental studies elucidating causal reasons for cognitive variation within and among species. With the appropriate methodology, this young but rapidly growing field of research should advance greatly in the coming years providing significant opportunities for addressing general questions in cognitive ecology and beyond.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1098/rstb.2020.0065",
    "doi": "10.1098/rstb.2020.0065",
    "title": "The role of oxidative stress in postcopulatory selection",
@@ -5454,7 +5454,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/ga2qz",
    "url": "https://doi.org/10.1016/j.tree.2018.11.007",
-   "citations": 309,
+   "citations": 310,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -6896,7 +6896,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1016/j.anbehav.2015.05.007",
-   "citations": 62,
+   "citations": 63,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
