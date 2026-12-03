@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "total": 410,
  "countries": 28,
  "institutions": 155,
@@ -8,19 +8,19 @@
   "Australia": 176,
   "Germany": 21,
   "Canada": 21,
-  "United Kingdom": 38,
+  "United Kingdom": 37,
   "Sweden": 17,
   "Switzerland": 10,
   "Poland": 2,
   "Spain": 3,
   "China": 6,
-  "United States": 51,
+  "United States": 50,
   "Finland": 6,
   "France": 15,
-  "The Netherlands": 5,
+  "The Netherlands": 4,
   "Italy": 3,
   "Netherlands": 2,
-  "South Africa": 7,
+  "South Africa": 6,
   "Portugal": 2,
   "Croatia": 2,
   "Norway": 4,
@@ -685,7 +685,7 @@
    "lon": 151.20732
   },
   {
-   "name": "Timothy Parker",
+   "name": "Timothy H. Parker",
    "orcid": "https://orcid.org/0000-0003-2995-5284",
    "openalex": "https://openalex.org/A5159368465",
    "works": 3,
@@ -1405,12 +1405,12 @@
    "openalex": "https://openalex.org/A5028196094",
    "works": 2,
    "lastYear": 2020,
-   "institution": "Australian National University",
-   "city": "Canberra",
+   "institution": "The University of Sydney",
+   "city": "Sydney",
    "country": "Australia",
    "countryCode": "AU",
-   "lat": -35.28346,
-   "lon": 149.12807
+   "lat": -33.86785,
+   "lon": 151.20732
   },
   {
    "name": "Tom A. R. Price",
@@ -2081,12 +2081,12 @@
    "openalex": "https://openalex.org/A5008609049",
    "works": 1,
    "lastYear": 2020,
-   "institution": "University of California, Merced",
-   "city": "Merced",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 37.30215835571289,
-   "lon": -120.48297119140625
+   "institution": "La Trobe University",
+   "city": "Melbourne",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.814,
+   "lon": 144.96332
   },
   {
    "name": "Christian Rutz",
@@ -2289,12 +2289,12 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2020,
-   "institution": "Santa Clara University",
-   "city": "Santa Clara",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 37.35411071777344,
-   "lon": -121.95523834228516
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Daniel S. Falster",
@@ -2640,12 +2640,12 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2020,
-   "institution": "Bond University",
-   "city": "Gold Coast",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -28.00029,
-   "lon": 153.43088
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Fabien Aubret",
@@ -3251,12 +3251,12 @@
    "openalex": "https://openalex.org/A5110549470",
    "works": 1,
    "lastYear": 2020,
-   "institution": "University of Bristol",
-   "city": "Bristol",
-   "country": "United Kingdom",
-   "countryCode": "GB",
-   "lat": 51.45523,
-   "lon": -2.59665
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Johann Mourier",
@@ -3368,12 +3368,12 @@
    "openalex": "https://openalex.org/A5032271888",
    "works": 1,
    "lastYear": 2020,
-   "institution": "Maastricht University",
-   "city": "Maastricht",
-   "country": "The Netherlands",
-   "countryCode": "NL",
-   "lat": 50.84833,
-   "lon": 5.68889
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Julia L Riley",
@@ -4096,12 +4096,12 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2020,
-   "institution": "Australian National University",
-   "city": "Canberra",
+   "institution": "Bond University",
+   "city": "Gold Coast",
    "country": "Australia",
    "countryCode": "AU",
-   "lat": -35.28346,
-   "lon": 149.12807
+   "lat": -28.00029,
+   "lon": 153.43088
   },
   {
    "name": "Matthew Grainger",
@@ -4187,12 +4187,12 @@
    "openalex": "https://openalex.org/A5028627447",
    "works": 1,
    "lastYear": 2020,
-   "institution": "The University of Sydney",
-   "city": "Sydney",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -33.86785,
-   "lon": 151.20732
+   "institution": "Santa Clara University",
+   "city": "Santa Clara",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 37.35411071777344,
+   "lon": -121.95523834228516
   },
   {
    "name": "Mitchell Whitelaw",
@@ -4343,12 +4343,12 @@
    "openalex": "https://openalex.org/A5021350445",
    "works": 1,
    "lastYear": 2020,
-   "institution": "Government of South Africa",
-   "city": "Pretoria",
-   "country": "South Africa",
-   "countryCode": "ZA",
-   "lat": -25.74486,
-   "lon": 28.18783
+   "institution": "Macquarie University",
+   "city": "Sydney",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -33.86785,
+   "lon": 151.20732
   },
   {
    "name": "Patrick Calvin Friesen",
@@ -5275,8 +5275,8 @@
   },
   {
    "name": "Xuemei Bai",
-   "orcid": null,
-   "openalex": null,
+   "orcid": "https://orcid.org/0000-0001-6556-8041",
+   "openalex": "https://openalex.org/A5032065022",
    "works": 1,
    "lastYear": 2026,
    "institution": "Australian National University",
