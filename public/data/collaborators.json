@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "total": 410,
  "countries": 28,
  "institutions": 155,
@@ -789,7 +789,7 @@
    "lon": 7.62571
   },
   {
-   "name": "Charlie K. Cornwallis",
+   "name": "Charlie Kinahan Cornwallis",
    "orcid": "https://orcid.org/0000-0003-1308-3995",
    "openalex": "https://openalex.org/A5052166449",
    "works": 2,
@@ -3155,6 +3155,19 @@
    "lon": 2.3488
   },
   {
+   "name": "Jeremy C. Mason",
+   "orcid": "https://orcid.org/0000-0002-2796-5123",
+   "openalex": "https://openalex.org/A5108132217",
+   "works": 1,
+   "lastYear": 2020,
+   "institution": "European Bioinformatics Institute",
+   "city": "Cambridge",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "lat": 52.2,
+   "lon": 0.11667
+  },
+  {
    "name": "Jeremy M. Cohen",
    "orcid": "https://orcid.org/0000-0001-9611-9150",
    "openalex": "https://openalex.org/A5045602451",
@@ -3166,19 +3179,6 @@
    "countryCode": "US",
    "lat": 40.48622,
    "lon": -74.45182
-  },
-  {
-   "name": "Jeremy Mason",
-   "orcid": "https://orcid.org/0000-0002-2796-5123",
-   "openalex": "https://openalex.org/A5108132217",
-   "works": 1,
-   "lastYear": 2020,
-   "institution": "European Bioinformatics Institute",
-   "city": "Cambridge",
-   "country": "United Kingdom",
-   "countryCode": "GB",
-   "lat": 52.2,
-   "lon": 0.11667
   },
   {
    "name": "Jessica Gurevitch",
