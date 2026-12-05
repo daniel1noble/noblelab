@@ -547,7 +547,9 @@ function LabLife() {
         <Reveal>
           <SectionHeading eyebrow="Lab life" title="Beyond the bench" />
         </Reveal>
-        <div className="mt-8 grid gap-6 md:grid-cols-2">
+        {/* Three photos since 5 Dec 2026, so three across on large screens
+            rather than a pair and an orphan. */}
+        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {LAB_LIFE.map((p, i) => (
             <Reveal key={p.src} delay={0.08 * i}>
               <figure className="card overflow-hidden">

@@ -1840,5 +1840,14 @@
   "bytes": 17372,
   "alt": "Portrait of Maider Iglesias-Carrasco",
   "use": "portrait"
+ },
+ {
+  "file": "lab-life-aes-2026.jpg",
+  "source": "originals/photos/IMG_8995.jpg (Daniel's photo, 3 Dec 2026; EXIF/GPS stripped); Display P3 converted to sRGB, resized to 1600 px, metadata stripped",
+  "width": 1600,
+  "height": 1200,
+  "bytes": 557962,
+  "alt": "Five lab members smiling for a selfie on a sunny lawn among gum trees, one wearing a conference lanyard",
+  "use": "lab-life"
  }
 ]

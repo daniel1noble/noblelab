@@ -1364,8 +1364,17 @@ export const GALLERY: GallerySection[] = [
 /**
  * Home page "Lab life" photos (Daniel, 29 Aug 2026). The ASH caption is the old
  * Google Site's own caption, verbatim; the outing caption is Daniel's description.
+ * The AES 2026 photo and caption were supplied by Daniel on 5 Dec 2026 and the
+ * caption follows the ASH one's form. Newest first.
  */
 export const LAB_LIFE: { src: string; alt: string; caption: string; width: number; height: number }[] = [
+  {
+    src: "/images/lab-life-aes-2026.jpg",
+    alt: "Five lab members smiling for a selfie on a sunny lawn among gum trees, one wearing a conference lanyard",
+    caption: "The Noble lab @ the Australasian Evolution Society conference, Wollongong, 2026",
+    width: 1600,
+    height: 1200,
+  },
   {
     src: "/images/lab-life-outing.jpg",
     alt: "Seven lab members standing in front of a 'Riddle Room Canberra' sign",
