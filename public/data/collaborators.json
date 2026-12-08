@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "total": 410,
  "countries": 28,
- "institutions": 155,
+ "institutions": 157,
  "byCountry": {
   "Japan": 1,
   "Australia": 176,
@@ -14,7 +14,7 @@
   "Poland": 2,
   "Spain": 3,
   "China": 6,
-  "United States": 50,
+  "United States": 51,
   "Finland": 6,
   "France": 15,
   "The Netherlands": 4,
@@ -3251,12 +3251,12 @@
    "openalex": "https://openalex.org/A5110549470",
    "works": 1,
    "lastYear": 2020,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "United Nations Population Fund",
+   "city": "New York",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 40.74966049194336,
+   "lon": -73.97537231445312
   },
   {
    "name": "Johann Mourier",
@@ -5214,7 +5214,7 @@
    "openalex": "https://openalex.org/A5081348119",
    "works": 1,
    "lastYear": 2018,
-   "institution": "Chinese Academy of Sciences",
+   "institution": "Institute of Zoology",
    "city": "Beijing",
    "country": "China",
    "countryCode": "CN",
