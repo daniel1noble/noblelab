@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "publications": [
   {
    "id": "10.1016/j.cois.2026.101523",
@@ -869,7 +869,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.70315",
    "url": "https://doi.org/10.1111/gcb.70315",
-   "citations": 45,
+   "citations": 46,
    "abstract": "Forecasts of vulnerability to climate warming require an integrative understanding of how species are exposed to, are damaged by, and recover from thermal stress in natural environments. The sensitivity of species to temperature depends on the frequency, duration, and magnitude of thermal stress. Thus, there is a generally recognized need to move beyond physiological metrics based solely on critical thermal limits and integrate them with natural heat exposure regimes. Here we propose the thermal load sensitivity (TLS) framework, which integrates biophysical principles for quantifying exposure with physiological principles of the dynamics of damage and repair processes in driving sublethal impacts on organisms. Building upon the established thermal death time (TDT) model, which integrates both the magnitude and duration of stress, the TLS framework attempts to disentangle the accumulation of damage and subsequent repair processes that alter responses to thermal stress. With the aid of case studies and reproducible simulation examples, we discuss how the TLS framework can be applied to enhance our understanding of the ecology and evolution of heat stress responses. These include assessing thermal sensitivity across diverse taxonomic groups, throughout ontogeny, and for modular organisms, as well as integrating additional stressors in combination with temperature. We identify critical research opportunities, knowledge gaps, and novel ways of integrating physiological measures of thermal sensitivity to improve understanding and predictions of thermal vulnerability at various scales across life.",
    "preprintUrl": null,
    "altmetric": null
@@ -1150,6 +1150,43 @@
    "altmetric": null
   },
   {
+   "id": "10.1016/j.biocon.2024.110912",
+   "doi": "10.1016/j.biocon.2024.110912",
+   "title": "Effectiveness of toxic baiting for the control of canines and felines",
+   "authors": [
+    {
+     "name": "Yong Zhi Foo",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W.A. Noble",
+     "orcid": null,
+     "isSelf": true
+    },
+    {
+     "name": "Patrick L. Taggart",
+     "orcid": null,
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Yong Zhi Foo, Daniel W.A. Noble, Patrick L. Taggart",
+   "journal": "Biological Conservation",
+   "year": 2025,
+   "date": "2025-02",
+   "volume": "302",
+   "issue": null,
+   "pages": "110912",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://ecoevorxiv.org/repository/object/6962/download/15292/",
+   "url": "https://doi.org/10.1016/j.biocon.2024.110912",
+   "citations": 10,
+   "abstract": null,
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1111/nph.70525",
    "doi": "10.1111/nph.70525",
    "title": "Environmental factors have a greater influence on photosynthetic capacity in C4 plants than biochemical subtypes or growth forms",
@@ -1318,43 +1355,6 @@
    "url": "https://doi.org/10.1111/nph.70525",
    "citations": 8,
    "abstract": "Our understanding of how photosynthetic capacity varies among C4 species and across growth and measurement conditions remains limited. We collated 1696 CO2 response curves of net CO2 assimilation rate (A/Ci curves) from C4 species grown and measured at various environmental conditions and used these data to estimate the apparent maximum carboxylation activity of phosphoenolpyruvate carboxylase (VpmaxA) and CO2-saturated net photosynthetic rate (Amax), two key parameters describing photosynthetic capacity. We examined how VpmaxA and Amax vary with species-specific traits, growth and measurement conditions. We found little systematic variation of VpmaxA and Amax across the classical C4 biochemical subtypes or growth forms, but showed that growth temperature and measurement conditions are major factors determining C4 photosynthetic capacity. We found no evidence that common C4 model species (e.g. maize, sorghum and Setaria viridis) differ in photosynthetic capacity from other C4 species when grown in controlled environments. However, C4 model species showed up to twice the photosynthetic capacity of other C4 species when grown in the field. Our multivariate model accounts for 47-51% of the variation reported in VpmaxA and Amax, and we argue that environmental conditions have a greater influence on C4 photosynthetic capacity than biochemical subtypes or growth forms.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1016/j.biocon.2024.110912",
-   "doi": "10.1016/j.biocon.2024.110912",
-   "title": "Effectiveness of toxic baiting for the control of canines and felines",
-   "authors": [
-    {
-     "name": "Yong Zhi Foo",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W.A. Noble",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Patrick L. Taggart",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Yong Zhi Foo, Daniel W.A. Noble, Patrick L. Taggart",
-   "journal": "Biological Conservation",
-   "year": 2025,
-   "date": "2025-02",
-   "volume": "302",
-   "issue": null,
-   "pages": "110912",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://ecoevorxiv.org/repository/object/6962/download/15292/",
-   "url": "https://doi.org/10.1016/j.biocon.2024.110912",
-   "citations": 8,
-   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -1705,7 +1705,7 @@
    "isOA": true,
    "oaUrl": "https://lirias.kuleuven.be/retrieve/66e721cf-0196-47ca-8750-aca767873833",
    "url": "https://doi.org/10.1098/rspb.2024.1487",
-   "citations": 6,
+   "citations": 7,
    "abstract": "Publishing preprints is quickly becoming commonplace in ecology and evolutionary biology. Preprints can facilitate the rapid sharing of scientific knowledge establishing precedence and enabling feedback from the research community before peer review. Yet, significant barriers to preprint use exist, including language barriers, a lack of understanding about the benefits of preprints and a lack of diversity in the types of research outputs accepted (e.g. reports). Community-driven preprint initiatives can allow a research community to come together to break down these barriers to improve equity and coverage of global knowledge. Here, we explore the first preprints uploaded to EcoEvoRxiv (n = 1216), a community-driven preprint server for ecologists and evolutionary biologists, to characterize preprint use in ecology, evolution and conservation. Our perspective piece highlights some of the unique initiatives that EcoEvoRxiv has taken to break down barriers to scientific publishing by exploring the composition of articles, how gender and career stage influence preprint use, whether preprints are associated with greater open science practices (e.g. code and data sharing) and tracking preprint publication outcomes. Our analysis identifies areas that we still need to improve upon but highlights how community-driven initiatives, such as EcoEvoRxiv, can play a crucial role in shaping publishing practices in biology.",
    "preprintUrl": null,
    "altmetric": null
@@ -2388,7 +2388,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14511",
    "url": "https://doi.org/10.1111/ele.14511",
-   "citations": 32,
+   "citations": 33,
    "abstract": "Climate change is altering temperature means and variation, and both need to be considered in predictions underpinning conservation. However, there is no consensus in the literature regarding the effects of temperature fluctuations on biological functions. Fluctuations may affect biological responses because of inequalities from non-linear responses, endocrine regulation or exposure to damaging temperatures. Here we establish the current state of knowledge of how temperature fluctuations impact biological responses within individuals and populations compared to constant temperatures with the same mean. We conducted a meta-analysis of 143 studies on ectothermic animals (1492 effect sizes, 118 species). In this study, 89% of effect sizes were derived from diel cycles, but there were no significant differences between diel cycles and shorter (<8 h) or longer (>48 h) cycles in their effect on biological responses. We show that temperature fluctuations have little effect overall on trait mean and variance. Nonetheless, temperature fluctuations can be stressful: fluctuations increased 'gene expression' in aquatic animals, which was driven mainly by increased hsp70. Fluctuating temperatures also decreased longevity, and increased amplitudes had negative effects on population responses in aquatic organisms. We conclude that mean temperatures and extreme events such as heat waves are important to consider, but regular (particularly diel) temperature fluctuations are less so.",
    "preprintUrl": null,
    "altmetric": null
@@ -2899,7 +2899,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14152",
    "url": "https://doi.org/10.1111/2041-210x.14152",
-   "citations": 248,
+   "citations": 250,
    "abstract": "Although meta‐analysis has become an essential tool in ecology and evolution, reporting of meta‐analytic results can still be much improved. To aid this, we have introduced the orchard plot, which presents not only overall estimates and their confidence intervals, but also shows corresponding heterogeneity (as prediction intervals) and individual effect sizes. Here, we have added significant enhancements by integrating many new functionalities into orchaRd 2.0. This updated version allows the visualisation of heteroscedasticity (different variances across levels of a categorical moderator), marginal estimates (e.g. marginalising out effects other than the one visualised), conditional estimates (i.e. estimates of different groups conditioned upon specific values of a continuous variable) and visualisations of all types of interactions between two categorical/continuous moderators. orchaRd 2.0 has additional functions which calculate key statistics from multilevel meta‐analytic models such as I 2 and R 2. Importantly, orchaRd 2.0 contributes to better reporting by complying with PRISMA‐EcoEvo (preferred reporting items for systematic reviews and meta‐analyses in ecology and evolution). Taken together, orchaRd 2.0 can improve the presentation of meta‐analytic results and facilitate the exploration of previously neglected patterns. In addition, as a part of a literature survey, we found that graphical packages are rarely cited (~3%). We plea that researchers credit developers and maintainers of graphical packages, for example, by citations in a figure legend, acknowledging the use of relevant packages.",
    "preprintUrl": null,
    "altmetric": null
@@ -3313,7 +3313,7 @@
    "isOA": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/am/pii/S0006320723003154",
    "url": "https://doi.org/10.1016/j.biocon.2023.110214",
-   "citations": 22,
+   "citations": 23,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -3521,7 +3521,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.14083",
    "url": "https://doi.org/10.1111/ele.14083",
-   "citations": 180,
+   "citations": 181,
    "abstract": "Understanding the factors affecting thermal tolerance is crucial for predicting the impact climate change will have on ectotherms. However, the role developmental plasticity plays in allowing populations to cope with thermal extremes is poorly understood. Here, we meta-analyse how thermal tolerance is initially and persistently impacted by early (embryonic and juvenile) thermal environments by using data from 150 experimental studies on 138 ectothermic species. Thermal tolerance only increased by 0.13°C per 1°C change in developmental temperature and substantial variation in plasticity (~36%) was the result of shared evolutionary history and species ecology. Aquatic ectotherms were more than three times as plastic as terrestrial ectotherms. Notably, embryos expressed weaker but more heterogenous plasticity than older life stages, with numerous responses appearing as non-adaptive. While developmental temperatures did not have persistent effects on thermal tolerance overall, persistent effects were vastly under-studied, and their direction and magnitude varied with ontogeny. Embryonic stages may represent a critical window of vulnerability to changing environments and we urge researchers to consider early life stages when assessing the climate vulnerability of ectotherms. Overall, our synthesis suggests that developmental changes in thermal tolerance rarely reach levels of perfect compensation and may provide limited benefit in changing environments.",
    "preprintUrl": "https://doi.org/10.22541/au.164573834.49438532/v1",
    "altmetric": null
@@ -3573,7 +3573,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 135,
+   "citations": 136,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -3630,7 +3630,7 @@
    "isOA": true,
    "oaUrl": "https://journals.biologists.com/jeb/article-pdf/225/Suppl_1/jeb243225/2135035/jeb243225.pdf",
    "url": "https://doi.org/10.1242/jeb.243225",
-   "citations": 59,
+   "citations": 60,
    "abstract": "Meta-analysis is a powerful tool used to generate quantitatively informed answers to pressing global challenges. By distilling data from broad sets of research designs and study systems into standardised effect sizes, meta-analyses provide physiologists with opportunities to estimate overall effect sizes and understand the drivers of effect variability. Despite this ambition, research designs in the field of comparative physiology can appear, at the outset, as being vastly different to each other because of 'nuisance heterogeneity' (e.g. different temperatures or treatment dosages used across studies). Methodological differences across studies have led many to believe that meta-analysis is an exercise in comparing 'apples with oranges'. Here, we dispel this myth by showing how standardised effect sizes can be used in conjunction with multilevel meta-regression models to both account for the factors driving differences across studies and make them more comparable. We assess the prevalence of nuisance heterogeneity in the comparative physiology literature - showing it is common and often not accounted for in analyses. We then formalise effect size measures (e.g. the temperature coefficient, Q10) that provide comparative physiologists with a means to remove nuisance heterogeneity without the need to resort to more complex statistical models that may be harder to interpret. We also describe more general approaches that can be applied to a variety of different contexts to derive new effect sizes and sampling variances, opening up new possibilities for quantitative synthesis. By using effect sizes that account for components of effect heterogeneity, in combination with existing meta-analytic models, comparative physiologists can explore exciting new questions while making results from large-scale data sets more accessible, comparable and widely interpretable.",
    "preprintUrl": null,
    "altmetric": null
@@ -3687,7 +3687,7 @@
    "isOA": true,
    "oaUrl": "https://journals.biologists.com/jeb/article-pdf/225/Suppl_1/jeb243369/2135212/jeb243369.pdf",
    "url": "https://doi.org/10.1242/jeb.243369",
-   "citations": 32,
+   "citations": 33,
    "abstract": "During the vulnerable stages of early life, most ectothermic animals experience hourly and diel fluctuations in temperature as air temperatures change. While we know a great deal about how different constant temperatures impact the phenotypes of developing ectotherms, we know remarkably little about the impacts of temperature fluctuations on the development of ectotherms. In this study, we used a meta-analytic approach to compare the mean and variance of phenotypic outcomes from constant and fluctuating incubation temperatures across reptile species. We found that fluctuating temperatures provided a small benefit (higher hatching success and shorter incubation durations) at cool mean temperatures compared with constant temperatures, but had a negative effect at warm mean temperatures. In addition, more extreme temperature fluctuations led to greater reductions in embryonic survival compared with moderate temperature fluctuations. Within the limited data available from species with temperature-dependent sex determination, embryos had a higher chance of developing as female when developing in fluctuating temperatures compared with those developing in constant temperatures. With our meta-analytic approach, we identified average mean nest temperatures across all taxa where reptiles switch from receiving benefits to incurring costs when incubation temperatures fluctuate. More broadly, our study indicates that the impact of fluctuating developmental temperature on some phenotypes in ectothermic taxa are likely to be predictable via integration of developmental temperature profiles with thermal performance curves.",
    "preprintUrl": null,
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 938,
+   "citations": 939,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 543,
+   "citations": 547,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4203,7 +4203,7 @@
    "isOA": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/am/pii/S0169534720303542",
    "url": "https://doi.org/10.1016/j.tree.2020.12.006",
-   "citations": 211,
+   "citations": 213,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -4309,7 +4309,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eva.13273",
    "url": "https://doi.org/10.1111/eva.13273",
-   "citations": 48,
+   "citations": 49,
    "abstract": "Ecological and evolutionary research questions are increasingly requiring the integration of research fields along with larger data sets to address fundamental local- and global-scale problems. Unfortunately, these agendas are often in conflict with limited funding and a need to balance animal welfare concerns. Planned missing data design (PMDD), where data are randomly and deliberately missed during data collection, combined with missing data procedures, can be useful tools when working under greater research constraints. Here, we review how PMDD can be incorporated into existing experimental designs by discussing alternative design approaches and demonstrate with simulated data sets how missing data procedures work with incomplete data. PMDDs can provide researchers with a unique toolkit that can be applied during the experimental design stage. Planning and thinking about missing data early can (1) reduce research costs by allowing for the collection of less expensive measurement variables; (2) provide opportunities to distinguish predictions from alternative hypotheses by allowing more measurement variables to be collected; and (3) minimize distress caused by experimentation by reducing the reliance on invasive procedures or allowing data to be collected on fewer subjects (or less often on a given subject). PMDDs and missing data methods can even provide statistical benefits under certain situations by improving statistical power relative to a complete case design. The impacts of unplanned missing data, which can cause biases in parameter estimates and their uncertainty, can also be ameliorated using missing data procedures. PMDDs are still in their infancy. We discuss some of the difficulties in their implementation and provide tentative solutions. While PMDDs may not always be the best option, missing data procedures are becoming more sophisticated and more easily implemented and it is likely that PMDDs will be effective tools for a wide range of experimental designs, data types and problems in ecology and evolution.",
    "preprintUrl": null,
    "altmetric": null
@@ -4680,7 +4680,7 @@
    "isOA": true,
    "oaUrl": "https://journals.biologists.com/jeb/article-pdf/224/Suppl_1/jeb228213/2060344/jeb228213.pdf",
    "url": "https://doi.org/10.1242/jeb.228213",
-   "citations": 10,
+   "citations": 11,
    "abstract": "Diving ectothermic vertebrates are an important component of many aquatic ecosystems, but the threat of climate warming is particularly salient to this group. Dive durations typically decrease as water temperatures rise; yet, we lack an understanding of whether this trend is apparent in all diving ectotherms and how this group will fare under climate warming. We compiled data from 27 studies on 20 ectothermic vertebrate species to quantify the effect of temperature on dive durations. Using meta-analytic approaches, we show that, on average, dive durations decreased by 11% with every 1°C increase in water temperature. Larger increases in temperature (e.g. +3°C versus +8-9°C) exerted stronger effects on dive durations. Although species that respire bimodally are projected to be more resilient to the effects of temperature on dive durations than purely aerial breathers, we found no significant difference between these groups. Body mass had a weak impact on mean dive durations, with smaller divers being impacted by temperature more strongly. Few studies have examined thermal phenotypic plasticity (N=4) in diving ectotherms, and all report limited plasticity. Average water temperatures in marine and freshwater habitats are projected to increase between 1.5 and 4°C in the next century, and our data suggest that this magnitude of warming could translate to substantial decreases in dive durations, by approximately 16-44%. Together, these data shed light on an overlooked threat to diving ectothermic vertebrates and suggest that time available for underwater activities, such as predator avoidance and foraging, may be shortened under future warming.",
    "preprintUrl": null,
    "altmetric": null
@@ -4836,7 +4836,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/epqa7",
    "url": "https://doi.org/10.1002/jrsm.1424",
-   "citations": 238,
+   "citations": 240,
    "abstract": "“Classic” forest plots show the effect sizes from individual studies and the aggregate effect from a meta‐analysis. However, in ecology and evolution, meta‐analyses routinely contain over 100 effect sizes, making the classic forest plot of limited use. We surveyed 102 meta‐analyses in ecology and evolution, finding that only 11% use the classic forest plot. Instead, most used a “forest‐like plot,” showing point estimates (with 95% confidence intervals [CIs]) from a series of subgroups or categories in a meta‐regression. We propose a modification of the forest‐like plot, which we name the “orchard plot.” Orchard plots, in addition to showing overall mean effects and CIs from meta‐analyses/regressions, also include 95% prediction intervals (PIs), and the individual effect sizes scaled by their precision. The PI allows the user and reader to see the range in which an effect size from a future study may be expected to fall. The PI, therefore, provides an intuitive interpretation of any heterogeneity in the data. Supplementing the PI, the inclusion of underlying effect sizes also allows the user to see any influential or outlying effect sizes. We showcase the orchard plot with example datasets from ecology and evolution, using the R package, orchard, including several functions for visualizing meta‐analytic data using forest‐plot derivatives. We consider the orchard plot as a variant on the classic forest plot, cultivated to the needs of meta‐analysts in ecology and evolution. Hopefully, the orchard plot will prove fruitful for visualizing large collections of heterogeneous effect sizes regardless of the field of study.",
    "preprintUrl": null,
    "altmetric": null
@@ -4915,7 +4915,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/article-pdf/4/4/360/46657546/evlett0360.pdf",
    "url": "https://doi.org/10.1002/evl3.185",
-   "citations": 115,
+   "citations": 117,
    "abstract": "Phenotypic responses to a novel or extreme environment are initially plastic, only later to be followed by genetic change. Whether or not environmentally induced phenotypes are sufficiently recurrent and fit to leave a signature in adaptive evolution is debated. Here, we analyze multivariate data from 34 plant reciprocal transplant studies to test: (1) if plasticity is an adaptive source of developmental bias that makes locally adapted populations resemble the environmentally induced phenotypes of ancestors; and (2) if plasticity, standing phenotypic variation and genetic divergence align during local adaptation. Phenotypic variation increased marginally in foreign environments but, as predicted, the direction of ancestral plasticity was generally well aligned with the phenotypic difference between locally adapted populations, making plasticity appear to \"take the lead\" in adaptive evolution. Plastic responses were sometimes more extreme than the phenotypes of locally adapted plants, which can give the impression that plasticity and evolutionary adaptation oppose each other; however, environmentally induced and locally adapted phenotypes were rarely misaligned. Adaptive fine-tuning of phenotypes-genetic accommodation-did not fall along the main axis of standing phenotypic variation or the direction of plasticity, and local adaptation did not consistently modify the direction or magnitude of plasticity. These results suggest that plasticity is a persistent source of developmental bias that shapes how plant populations adapt to environmental change, even when plasticity does not constrain how populations respond to selection.",
    "preprintUrl": null,
    "altmetric": null
@@ -5491,7 +5491,7 @@
    "isOA": true,
    "oaUrl": "https://www.pnas.org/content/pnas/116/27/13452.full.pdf",
    "url": "https://doi.org/10.1073/pnas.1821066116",
-   "citations": 138,
+   "citations": 139,
    "abstract": "Environmentally induced phenotypes have been proposed to initiate and bias adaptive evolutionary change toward particular directions. The potential for this to happen depends in part on how well plastic responses are aligned with the additive genetic variance and covariance in traits. Using meta-analysis, we demonstrate that plastic responses to novel environments tend to occur along phenotype dimensions that harbor substantial amounts of additive genetic variation. This suggests that selection for or against environmentally induced phenotypes typically will be effective. One interpretation of the alignment between the direction of plasticity and the main axis of additive genetic variation is that developmental systems tend to respond to environmental novelty as they do to genetic mutation. This makes it challenging to distinguish if the direction of evolution is biased by plasticity or genetic \"constraint.\" Our results therefore highlight a need for new theoretical and empirical approaches to address the role of plasticity in evolution.",
    "preprintUrl": null,
    "altmetric": null
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 652,
+   "citations": 653,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
@@ -6488,7 +6488,7 @@
    "isOA": true,
    "oaUrl": "http://handle.unsw.edu.au/1959.4/unsworks_45072",
    "url": "https://doi.org/10.1111/brv.12333",
-   "citations": 329,
+   "citations": 332,
    "abstract": "Early environments can profoundly influence an organism in ways that persist over its life. In reptiles, early thermal environments (nest temperatures) can impact offspring phenotype and survival in important ways, yet we still lack an understanding of whether general trends exist and the magnitude of impact. Understanding these patterns is important in predicting how climate change will affect reptile populations and the role of phenotypic plasticity in buffering populations. We compiled data from 175 reptile studies to examine, and quantify, the effect of incubation temperature on phenotype and survival. Using meta-analytic approaches (standardized mean difference between incubation treatments, Hedges' g), we show that across all trait types examined there is, on average, a moderate to large magnitude of effect of incubation temperatures (absolute effect: |g| = 0.75). Unsurprisingly, this influence was extremely large for incubation duration, as predicted, with warmer temperatures decreasing incubation time overall (g = -8.42). Other trait types, including behaviour, physiology, morphology, performance, and survival experienced reduced, but still mostly moderate to large effects, with particularly strong effects on survival. Moreover, the impact of incubation temperature persisted at least one-year post-hatching, suggesting that these effects have the potential to impact fitness in the long term. The magnitude of effect increased as the change in temperature increased (e.g. 6°C versus 2°C) in almost all cases, and tended to decrease when temperatures of the treatments fluctuated around a mean temperature compared to when they were constant. The effect also depended on the mid-temperature of the comparison, but not in consistent ways, with some traits experiencing the greatest effects at extreme temperatures, while others did not. The highly heterogeneous nature of the effects we observe, along with a large amount of unexplained variability, indicates that the shape of reaction norms between phenotype and temperature, along with ecological and/or experimental factors, are important when considering general patterns. Our analyses provide new insights into the effects of incubation environments on reptile phenotype and survival and allow general, albeit coarse, predictions for taxa experiencing warming nest temperatures under climatic change.",
    "preprintUrl": null,
    "altmetric": null
@@ -6530,7 +6530,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1111/mec.14031",
-   "citations": 294,
+   "citations": 296,
    "abstract": "Meta-analysis is an important tool for synthesizing research on a variety of topics in ecology and evolution, including molecular ecology, but can be susceptible to nonindependence. Nonindependence can affect two major interrelated components of a meta-analysis: (i) the calculation of effect size statistics and (ii) the estimation of overall meta-analytic estimates and their uncertainty. While some solutions to nonindependence exist at the statistical analysis stages, there is little advice on what to do when complex analyses are not possible, or when studies with nonindependent experimental designs exist in the data. Here we argue that exploring the effects of procedural decisions in a meta-analysis (e.g. inclusion of different quality data, choice of effect size) and statistical assumptions (e.g. assuming no phylogenetic covariance) using sensitivity analyses are extremely important in assessing the impact of nonindependence. Sensitivity analyses can provide greater confidence in results and highlight important limitations of empirical work (e.g. impact of study design on overall effects). Despite their importance, sensitivity analyses are seldom applied to problems of nonindependence. To encourage better practice for dealing with nonindependence in meta-analytic studies, we present accessible examples demonstrating the impact that ignoring nonindependence can have on meta-analytic estimates. We also provide pragmatic solutions for dealing with nonindependent study designs, and for analysing dependent effect sizes. Additionally, we offer reporting guidelines that will facilitate disclosure of the sources of nonindependence in meta-analyses, leading to greater transparency and more robust conclusions.",
    "preprintUrl": null,
    "altmetric": null
@@ -6634,7 +6634,7 @@
    "isOA": true,
    "oaUrl": "http://hdl.handle.net/1959.4/unsworks_48922",
    "url": "https://doi.org/10.1002/jez.2115",
-   "citations": 25,
+   "citations": 26,
    "abstract": "Coping with novel environments may be facilitated by plastic physiological responses that enable survival during environmentally sensitive life stages. We tested the capacity for embryos of the common wall lizard (Podarcis muralis) from low altitude to cope with low-oxygen partial pressure (hypoxia) in an alpine environment. Developing embryos subjected to hypoxic atmospheric conditions (15-16% O2 sea-level equivalent) at 2,877 m above sea level exhibited responses common to vertebrates acclimatized to or evolutionarily adapted to high altitude: suppressed metabolism, cardiac hypertrophy, and hyperventilation. These responses might have contributed to the unaltered incubation duration and hatching success relative to the ancestral, low-altitude, condition. Even so, hypoxia constrained egg energy utilization such that larger eggs produced hatchlings with relatively low mass. These findings highlight the role of physiological plasticity in maintaining fitness-relevant phenotypes in high-altitude environments, providing impetus to further explore altitudinal limits to ecological diversification in ectothermic vertebrates.",
    "preprintUrl": null,
    "altmetric": null
@@ -6765,7 +6765,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/eep/article-pdf/2/1/dvv014/23747241/dvv014.pdf",
    "url": "https://doi.org/10.1093/eep/dvv014",
-   "citations": 171,
+   "citations": 172,
    "abstract": "Rapid environmental change is predicted to compromise population survival, and the resulting strong selective pressure can erode genetic variation, making evolutionary rescue unlikely. Non-genetic inheritance may provide a solution to this problem and help explain the current lack of fit between purely genetic evolutionary models and empirical data. We hypothesize that epigenetic modifications can facilitate evolutionary rescue through 'epigenetic buffering'. By facilitating the inheritance of novel phenotypic variants that are generated by environmental change-a strategy we call 'heritable bet hedging'-epigenetic modifications could maintain and increase the evolutionary potential of a population. This process may facilitate genetic adaptation by preserving existing genetic variation, releasing cryptic genetic variation and/or facilitating mutations in functional loci. Although we show that examples of non-genetic inheritance are often maladaptive in the short term, accounting for phenotypic variance and non-adaptive plasticity may reveal important evolutionary implications over longer time scales. We also discuss the possibility that maladaptive epigenetic responses may be due to 'epigenetic traps', whereby evolutionarily novel factors (e.g. endocrine disruptors) hack into the existing epigenetic machinery. We stress that more ecologically relevant work on transgenerational epigenetic inheritance is required. Researchers conducting studies on transgenerational environmental effects should report measures of phenotypic variance, so that the possibility of both bet hedging and heritable bet hedging can be assessed. Future empirical and theoretical work is required to assess the relative importance of genetic and epigenetic variation, and their interaction, for evolutionary rescue.",
    "preprintUrl": null,
    "altmetric": null
@@ -7484,7 +7484,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1007/s10592-012-0315-4",
-   "citations": 18,
+   "citations": 19,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -7563,7 +7563,7 @@
    "isOA": true,
    "oaUrl": "https://www.nature.com/articles/hdy200983.pdf",
    "url": "https://doi.org/10.1038/hdy.2009.83",
-   "citations": 63,
+   "citations": 64,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
