@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "publications": [
   {
    "id": "10.1016/j.cois.2026.101523",
@@ -1087,7 +1087,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.70095",
    "url": "https://doi.org/10.1111/1365-2656.70095",
-   "citations": 16,
+   "citations": 17,
    "abstract": "Climate change and human activities are elevating the level and variability of salinity in freshwater ecosystems. Consequently, many aquatic species now experience more extreme developmental environments. Resultant shifts in developmental trajectories could change key life-history traits that persist into adulthood. The 'silver spoon' hypothesis posits that favourable developmental conditions lead to faster growth, earlier maturation and greater reproductive success. In contrast, the 'predictable adaptive response' hypothesis suggests that faster growth and earlier reproduction should be selected for under stressful developmental conditions because stress provides cues about a higher risk of mortality in future environments. To understand life-history responses to salinity during development, we reared a global pest, mosquitofish (Gambusia holbrooki), from birth in either freshwater control (0‰), stable-saline (10‰), or fluctuating-saline environments (0‰-20‰; mean = 10‰) until maturation. We then monitored their performance in early and late adulthood in a common garden setting. Fish in fluctuating salinity grew more slowly and had a reduced reproductive output (lower sperm count, smaller eggs) than those in stable elevated salinity. These differences are consistent with a more stable environment providing a 'silver spoon' effect. Conversely, fish in stable elevated salinity grew faster and matured earlier than those in freshwater, supporting a 'predictive adaptive response' whereby salinity is a stressor triggering faster development and accelerates reproduction. In addition, fluctuations in salinity altered the effect of higher salinity on self-maintenance. Stable elevated salinity caused a decrease in male telomere length and female gut length, but fluctuating salinity caused an increase in female gut length. Our results suggest that fluctuating versus stable salinity during development leads to distinct fish life histories. The effect sizes for some traits differed significantly between males and females, suggesting sex-specific responses to climate fluctuations.",
    "preprintUrl": "https://doi.org/10.1101/2024.02.01.578515",
    "altmetric": null
@@ -2388,7 +2388,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14511",
    "url": "https://doi.org/10.1111/ele.14511",
-   "citations": 33,
+   "citations": 34,
    "abstract": "Climate change is altering temperature means and variation, and both need to be considered in predictions underpinning conservation. However, there is no consensus in the literature regarding the effects of temperature fluctuations on biological functions. Fluctuations may affect biological responses because of inequalities from non-linear responses, endocrine regulation or exposure to damaging temperatures. Here we establish the current state of knowledge of how temperature fluctuations impact biological responses within individuals and populations compared to constant temperatures with the same mean. We conducted a meta-analysis of 143 studies on ectothermic animals (1492 effect sizes, 118 species). In this study, 89% of effect sizes were derived from diel cycles, but there were no significant differences between diel cycles and shorter (<8 h) or longer (>48 h) cycles in their effect on biological responses. We show that temperature fluctuations have little effect overall on trait mean and variance. Nonetheless, temperature fluctuations can be stressful: fluctuations increased 'gene expression' in aquatic animals, which was driven mainly by increased hsp70. Fluctuating temperatures also decreased longevity, and increased amplitudes had negative effects on population responses in aquatic organisms. We conclude that mean temperatures and extreme events such as heat waves are important to consider, but regular (particularly diel) temperature fluctuations are less so.",
    "preprintUrl": null,
    "altmetric": null
@@ -2899,7 +2899,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14152",
    "url": "https://doi.org/10.1111/2041-210x.14152",
-   "citations": 248,
+   "citations": 249,
    "abstract": "Although meta‐analysis has become an essential tool in ecology and evolution, reporting of meta‐analytic results can still be much improved. To aid this, we have introduced the orchard plot, which presents not only overall estimates and their confidence intervals, but also shows corresponding heterogeneity (as prediction intervals) and individual effect sizes. Here, we have added significant enhancements by integrating many new functionalities into orchaRd 2.0. This updated version allows the visualisation of heteroscedasticity (different variances across levels of a categorical moderator), marginal estimates (e.g. marginalising out effects other than the one visualised), conditional estimates (i.e. estimates of different groups conditioned upon specific values of a continuous variable) and visualisations of all types of interactions between two categorical/continuous moderators. orchaRd 2.0 has additional functions which calculate key statistics from multilevel meta‐analytic models such as I 2 and R 2. Importantly, orchaRd 2.0 contributes to better reporting by complying with PRISMA‐EcoEvo (preferred reporting items for systematic reviews and meta‐analyses in ecology and evolution). Taken together, orchaRd 2.0 can improve the presentation of meta‐analytic results and facilitate the exploration of previously neglected patterns. In addition, as a part of a literature survey, we found that graphical packages are rarely cited (~3%). We plea that researchers credit developers and maintainers of graphical packages, for example, by citations in a figure legend, acknowledging the use of relevant packages.",
    "preprintUrl": null,
    "altmetric": null
@@ -3089,6 +3089,48 @@
    "altmetric": null
   },
   {
+   "id": "10.1093/evlett/qrad037",
+   "doi": "10.1093/evlett/qrad037",
+   "title": "A conceptual framework for understanding stress-induced physiological and transgenerational effects on population responses to climate change",
+   "authors": [
+    {
+     "name": "Ondi L Crino",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Russell Bonduriansky",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Lynn B Martin",
+     "orcid": "https://orcid.org/0000-0002-5887-4937",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W A Noble",
+     "orcid": null,
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Ondi L Crino, Russell Bonduriansky, Lynn B Martin, Daniel W A Noble",
+   "journal": "Evolution Letters",
+   "year": 2023,
+   "date": "2023-09-29",
+   "volume": "8",
+   "issue": "1",
+   "pages": "161-171",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad037/51801231/qrad037.pdf",
+   "url": "https://doi.org/10.1093/evlett/qrad037",
+   "citations": 31,
+   "abstract": "Organisms are experiencing higher average temperatures and greater temperature variability because of anthropogenic climate change. Some populations respond to changes in temperature by shifting their ranges or adjusting their phenotypes via plasticity and/or evolution, while others go extinct. Predicting how populations will respond to temperature changes is challenging because extreme and unpredictable climate changes will exert novel selective pressures. For this reason, there is a need to understand the physiological mechanisms that regulate organismal responses to temperature changes. In vertebrates, glucocorticoid hormones mediate physiological and behavioral responses to environmental stressors and thus are likely to play an important role in how vertebrates respond to global temperature changes. Glucocorticoids have cascading effects that influence the phenotype and fitness of individuals, and some of these effects can be transmitted to offspring via trans- or intergenerational effects. Consequently, glucocorticoid-mediated responses could affect populations and could even be a powerful driver of rapid evolutionary change. Here, we present a conceptual framework that outlines how temperature changes due to global climate change could affect population persistence via glucocorticoid responses within and across generations (via epigenetic modifications). We briefly review glucocorticoid physiology, the interactions between environmental temperatures and glucocorticoid responses, and the phenotypic consequences of glucocorticoid responses within and across generations. We then discuss possible hypotheses for how glucocorticoid-mediated phenotypic effects might impact fitness and population persistence via evolutionary change. Finally, we pose pressing questions to guide future research. Understanding the physiological mechanisms that underpin the responses of vertebrates to elevated temperatures will help predict population-level responses to the changing climates we are experiencing.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1093/evlett/qrac002",
    "doi": "10.1093/evlett/qrac002",
    "title": "Male harm suppresses female fitness, affecting the dynamics of adaptation and evolutionary rescue",
@@ -3132,48 +3174,6 @@
    "url": "https://doi.org/10.1093/evlett/qrac002",
    "citations": 31,
    "abstract": "One of the most pressing questions we face as biologists is to understand how climate change will affect the evolutionary dynamics of natural populations and how these dynamics will in turn affect population recovery. Increasing evidence shows that sexual selection favors population viability and local adaptation. However, sexual selection can also foster sexual conflict and drive the evolution of male harm to females. Male harm is extraordinarily widespread and has the potential to suppress female fitness and compromise population growth, yet we currently ignore its net effects across taxa or its influence on local adaptation and evolutionary rescue. We conducted a comparative meta-analysis to quantify the impact of male harm on female fitness and found an overall negative effect of male harm on female fitness. Negative effects seem to depend on proxies of sexual selection, increasing inversely to the female relative size and in species with strong sperm competition. We then developed theoretical models to explore how male harm affects adaptation and evolutionary rescue. We show that, when sexual conflict depends on local adaptation, population decline is reduced, but at the cost of slowing down genetic adaptation. This trade-off suggests that eco-evolutionary feedback on sexual conflict can act like a double-edged sword, reducing extinction risk by buffering the demographic costs of climate change, but delaying genetic adaptation. However, variation in the mating system and male harm type can mitigate this trade-off. Our work shows that male harm has widespread negative effects on female fitness and productivity, identifies potential mechanistic factors underlying variability in such costs across taxa, and underscores how acknowledging the condition-dependence of male harm may be important to understand the demographic and evolutionary processes that impact how species adapt to environmental change.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1093/evlett/qrad037",
-   "doi": "10.1093/evlett/qrad037",
-   "title": "A conceptual framework for understanding stress-induced physiological and transgenerational effects on population responses to climate change",
-   "authors": [
-    {
-     "name": "Ondi L Crino",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Russell Bonduriansky",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Lynn B Martin",
-     "orcid": "https://orcid.org/0000-0002-5887-4937",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W A Noble",
-     "orcid": null,
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Ondi L Crino, Russell Bonduriansky, Lynn B Martin, Daniel W A Noble",
-   "journal": "Evolution Letters",
-   "year": 2023,
-   "date": "2023-09-29",
-   "volume": "8",
-   "issue": "1",
-   "pages": "161-171",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad037/51801231/qrad037.pdf",
-   "url": "https://doi.org/10.1093/evlett/qrad037",
-   "citations": 30,
-   "abstract": "Organisms are experiencing higher average temperatures and greater temperature variability because of anthropogenic climate change. Some populations respond to changes in temperature by shifting their ranges or adjusting their phenotypes via plasticity and/or evolution, while others go extinct. Predicting how populations will respond to temperature changes is challenging because extreme and unpredictable climate changes will exert novel selective pressures. For this reason, there is a need to understand the physiological mechanisms that regulate organismal responses to temperature changes. In vertebrates, glucocorticoid hormones mediate physiological and behavioral responses to environmental stressors and thus are likely to play an important role in how vertebrates respond to global temperature changes. Glucocorticoids have cascading effects that influence the phenotype and fitness of individuals, and some of these effects can be transmitted to offspring via trans- or intergenerational effects. Consequently, glucocorticoid-mediated responses could affect populations and could even be a powerful driver of rapid evolutionary change. Here, we present a conceptual framework that outlines how temperature changes due to global climate change could affect population persistence via glucocorticoid responses within and across generations (via epigenetic modifications). We briefly review glucocorticoid physiology, the interactions between environmental temperatures and glucocorticoid responses, and the phenotypic consequences of glucocorticoid responses within and across generations. We then discuss possible hypotheses for how glucocorticoid-mediated phenotypic effects might impact fitness and population persistence via evolutionary change. Finally, we pose pressing questions to guide future research. Understanding the physiological mechanisms that underpin the responses of vertebrates to elevated temperatures will help predict population-level responses to the changing climates we are experiencing.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -3573,7 +3573,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 135,
+   "citations": 136,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 936,
+   "citations": 937,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 540,
+   "citations": 541,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4836,7 +4836,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/epqa7",
    "url": "https://doi.org/10.1002/jrsm.1424",
-   "citations": 238,
+   "citations": 239,
    "abstract": "“Classic” forest plots show the effect sizes from individual studies and the aggregate effect from a meta‐analysis. However, in ecology and evolution, meta‐analyses routinely contain over 100 effect sizes, making the classic forest plot of limited use. We surveyed 102 meta‐analyses in ecology and evolution, finding that only 11% use the classic forest plot. Instead, most used a “forest‐like plot,” showing point estimates (with 95% confidence intervals [CIs]) from a series of subgroups or categories in a meta‐regression. We propose a modification of the forest‐like plot, which we name the “orchard plot.” Orchard plots, in addition to showing overall mean effects and CIs from meta‐analyses/regressions, also include 95% prediction intervals (PIs), and the individual effect sizes scaled by their precision. The PI allows the user and reader to see the range in which an effect size from a future study may be expected to fall. The PI, therefore, provides an intuitive interpretation of any heterogeneity in the data. Supplementing the PI, the inclusion of underlying effect sizes also allows the user to see any influential or outlying effect sizes. We showcase the orchard plot with example datasets from ecology and evolution, using the R package, orchard, including several functions for visualizing meta‐analytic data using forest‐plot derivatives. We consider the orchard plot as a variant on the classic forest plot, cultivated to the needs of meta‐analysts in ecology and evolution. Hopefully, the orchard plot will prove fruitful for visualizing large collections of heterogeneous effect sizes regardless of the field of study.",
    "preprintUrl": null,
    "altmetric": null
@@ -5081,7 +5081,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.13479",
    "url": "https://doi.org/10.1111/ele.13479",
-   "citations": 82,
+   "citations": 83,
    "abstract": "A recent meta-analysis concluded, 'transgenerational effects are widespread, strong and persistent'. We identify biases in the literature search, data and analyses, questioning that conclusion. Re-analyses indicate few studies actually tested transgenerational effects - making it challenging to disentangle condition-transfer from anticipatory parental effects, and providing little insight into the underlying mechanisms.",
    "preprintUrl": null,
    "altmetric": null
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 650,
+   "citations": 651,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
@@ -6488,7 +6488,7 @@
    "isOA": true,
    "oaUrl": "http://handle.unsw.edu.au/1959.4/unsworks_45072",
    "url": "https://doi.org/10.1111/brv.12333",
-   "citations": 328,
+   "citations": 330,
    "abstract": "Early environments can profoundly influence an organism in ways that persist over its life. In reptiles, early thermal environments (nest temperatures) can impact offspring phenotype and survival in important ways, yet we still lack an understanding of whether general trends exist and the magnitude of impact. Understanding these patterns is important in predicting how climate change will affect reptile populations and the role of phenotypic plasticity in buffering populations. We compiled data from 175 reptile studies to examine, and quantify, the effect of incubation temperature on phenotype and survival. Using meta-analytic approaches (standardized mean difference between incubation treatments, Hedges' g), we show that across all trait types examined there is, on average, a moderate to large magnitude of effect of incubation temperatures (absolute effect: |g| = 0.75). Unsurprisingly, this influence was extremely large for incubation duration, as predicted, with warmer temperatures decreasing incubation time overall (g = -8.42). Other trait types, including behaviour, physiology, morphology, performance, and survival experienced reduced, but still mostly moderate to large effects, with particularly strong effects on survival. Moreover, the impact of incubation temperature persisted at least one-year post-hatching, suggesting that these effects have the potential to impact fitness in the long term. The magnitude of effect increased as the change in temperature increased (e.g. 6°C versus 2°C) in almost all cases, and tended to decrease when temperatures of the treatments fluctuated around a mean temperature compared to when they were constant. The effect also depended on the mid-temperature of the comparison, but not in consistent ways, with some traits experiencing the greatest effects at extreme temperatures, while others did not. The highly heterogeneous nature of the effects we observe, along with a large amount of unexplained variability, indicates that the shape of reaction norms between phenotype and temperature, along with ecological and/or experimental factors, are important when considering general patterns. Our analyses provide new insights into the effects of incubation environments on reptile phenotype and survival and allow general, albeit coarse, predictions for taxa experiencing warming nest temperatures under climatic change.",
    "preprintUrl": null,
    "altmetric": null
@@ -6807,7 +6807,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1007/s10071-016-1068-0",
-   "citations": 32,
+   "citations": 33,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -6973,7 +6973,7 @@
    "pages": "20133275",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3973267/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3973267/pdf/rspb20133275.pdf",
    "url": "https://doi.org/10.1098/rspb.2013.3275",
    "citations": 168,
    "abstract": "Understanding individual differences in cognitive performance is a major challenge to animal behaviour and cognition studies. We used the Eastern water skink (Eulamprus quoyii) to examine associations between exploration, boldness and individual variability in spatial learning, a dimension of lizard cognition with important bearing on fitness. We show that males perform better than females in a biologically relevant spatial learning task. This is the first evidence for sex differences in learning in a reptile, and we argue that it is probably owing to sex-specific selective pressures that may be widespread in lizards. Across the sexes, we found a clear association between boldness after a simulated predatory attack and the probability of learning the spatial task. In contrast to previous studies, we found a nonlinear association between boldness and learning: both 'bold' and 'shy' behavioural types were more successful learners than intermediate males. Our results do not fit with recent predictions suggesting that individual differences in learning may be linked with behavioural types via high-low-risk/reward trade-offs. We suggest the possibility that differences in spatial cognitive performance may arise in lizards as a consequence of the distinct environmental variability and complexity experienced by individuals as a result of their sex and social tactics.",
@@ -7301,7 +7301,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1139/cjz-2013-0068",
-   "citations": 1,
+   "citations": 2,
    "abstract": "Understanding population genetic structure is fundamental to conservation of endangered species. It is particularly important when working with species that are morphologically conserved because strong genetic divisions could represent cryptic species. Butler’s Gartersnake (Thamnophis butleri (Cope, 1889)) is an endangered species in Canada, having a fragmented distribution and being restricted to southwestern Ontario. Furthermore, it is difficult to distinguish morphologically from a closely related species, the Short-headed Gartersnake (Thamnophis brachystoma (Cope, 1892)). We use mitochondrial DNA (mtDNA) and seven microsatellite DNA loci to evaluate the genetic structure of Canadian T. butleri populations and to test for the presence of T. brachystoma in one of these populations. All individuals had the same mtDNA haplotype, and there was no evidence of multiple, syntopic genetic clusters, thereby rejecting the hypothesis that T. butleri and T. brachystoma co-exist in Canada. Two different model-based assignment tests using microsatellite DNA data suggest that there are four to five genetically distinct clusters of T. butleri (FST from 0.12 to 0.20). We provide the first population genetic study of T. butleri in Canada and refute the presence of T. brachystoma. Our results may provide guidance on recovery strategies for this species and identify areas to target fine-scale genetic analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -7484,7 +7484,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1007/s10592-012-0315-4",
-   "citations": 19,
+   "citations": 20,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
