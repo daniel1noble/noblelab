@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "publications": [
   {
    "id": "10.1016/j.cois.2026.101523",
@@ -2966,7 +2966,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/counter/pdf/10.1186/s12915-022-01485-y",
    "url": "https://doi.org/10.1186/s12915-022-01485-y",
-   "citations": 119,
+   "citations": 120,
    "abstract": "Collaborative efforts to directly replicate empirical studies in the medical and social sciences have revealed alarmingly low rates of replicability, a phenomenon dubbed the 'replication crisis'. Poor replicability has spurred cultural changes targeted at improving reliability in these disciplines. Given the absence of equivalent replication projects in ecology and evolutionary biology, two inter-related indicators offer the opportunity to retrospectively assess replicability: publication bias and statistical power. This registered report assesses the prevalence and severity of small-study (i.e., smaller studies reporting larger effect sizes) and decline effects (i.e., effect sizes decreasing over time) across ecology and evolutionary biology using 87 meta-analyses comprising 4,250 primary studies and 17,638 effect sizes. Further, we estimate how publication bias might distort the estimation of effect sizes, statistical power, and errors in magnitude (Type M or exaggeration ratio) and sign (Type S). We show strong evidence for the pervasiveness of both small-study and decline effects in ecology and evolution. There was widespread prevalence of publication bias that resulted in meta-analytic means being over-estimated by (at least) 0.12 standard deviations. The prevalence of publication bias distorted confidence in meta-analytic results, with 66% of initially statistically significant meta-analytic means becoming non-significant after correcting for publication bias. Ecological and evolutionary studies consistently had low statistical power (15%) with a 4-fold exaggeration of effects on average (Type M error rates = 4.4). Notably, publication bias reduced power from 23% to 15% and increased type M error rates from 2.7 to 4.4 because it creates a non-random sample of effect size evidence. The sign errors of effect sizes (Type S error) increased from 5% to 8% because of publication bias. Our research provides clear evidence that many published ecological and evolutionary findings are inflated. Our results highlight the importance of designing high-power empirical studies (e.g., via collaborative team science), promoting and encouraging replication studies, testing and correcting for publication bias in meta-analyses, and adopting open and transparent research practices, such as (pre)registration, data- and code-sharing, and transparent reporting.",
    "preprintUrl": null,
    "altmetric": null
@@ -3089,48 +3089,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1093/evlett/qrad037",
-   "doi": "10.1093/evlett/qrad037",
-   "title": "A conceptual framework for understanding stress-induced physiological and transgenerational effects on population responses to climate change",
-   "authors": [
-    {
-     "name": "Ondi L Crino",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Russell Bonduriansky",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Lynn B Martin",
-     "orcid": "https://orcid.org/0000-0002-5887-4937",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W A Noble",
-     "orcid": null,
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Ondi L Crino, Russell Bonduriansky, Lynn B Martin, Daniel W A Noble",
-   "journal": "Evolution Letters",
-   "year": 2023,
-   "date": "2023-09-29",
-   "volume": "8",
-   "issue": "1",
-   "pages": "161-171",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad037/51801231/qrad037.pdf",
-   "url": "https://doi.org/10.1093/evlett/qrad037",
-   "citations": 31,
-   "abstract": "Organisms are experiencing higher average temperatures and greater temperature variability because of anthropogenic climate change. Some populations respond to changes in temperature by shifting their ranges or adjusting their phenotypes via plasticity and/or evolution, while others go extinct. Predicting how populations will respond to temperature changes is challenging because extreme and unpredictable climate changes will exert novel selective pressures. For this reason, there is a need to understand the physiological mechanisms that regulate organismal responses to temperature changes. In vertebrates, glucocorticoid hormones mediate physiological and behavioral responses to environmental stressors and thus are likely to play an important role in how vertebrates respond to global temperature changes. Glucocorticoids have cascading effects that influence the phenotype and fitness of individuals, and some of these effects can be transmitted to offspring via trans- or intergenerational effects. Consequently, glucocorticoid-mediated responses could affect populations and could even be a powerful driver of rapid evolutionary change. Here, we present a conceptual framework that outlines how temperature changes due to global climate change could affect population persistence via glucocorticoid responses within and across generations (via epigenetic modifications). We briefly review glucocorticoid physiology, the interactions between environmental temperatures and glucocorticoid responses, and the phenotypic consequences of glucocorticoid responses within and across generations. We then discuss possible hypotheses for how glucocorticoid-mediated phenotypic effects might impact fitness and population persistence via evolutionary change. Finally, we pose pressing questions to guide future research. Understanding the physiological mechanisms that underpin the responses of vertebrates to elevated temperatures will help predict population-level responses to the changing climates we are experiencing.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1093/evlett/qrac002",
    "doi": "10.1093/evlett/qrac002",
    "title": "Male harm suppresses female fitness, affecting the dynamics of adaptation and evolutionary rescue",
@@ -3172,8 +3130,50 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrac002/54532649/qrac002.pdf",
    "url": "https://doi.org/10.1093/evlett/qrac002",
-   "citations": 31,
+   "citations": 32,
    "abstract": "One of the most pressing questions we face as biologists is to understand how climate change will affect the evolutionary dynamics of natural populations and how these dynamics will in turn affect population recovery. Increasing evidence shows that sexual selection favors population viability and local adaptation. However, sexual selection can also foster sexual conflict and drive the evolution of male harm to females. Male harm is extraordinarily widespread and has the potential to suppress female fitness and compromise population growth, yet we currently ignore its net effects across taxa or its influence on local adaptation and evolutionary rescue. We conducted a comparative meta-analysis to quantify the impact of male harm on female fitness and found an overall negative effect of male harm on female fitness. Negative effects seem to depend on proxies of sexual selection, increasing inversely to the female relative size and in species with strong sperm competition. We then developed theoretical models to explore how male harm affects adaptation and evolutionary rescue. We show that, when sexual conflict depends on local adaptation, population decline is reduced, but at the cost of slowing down genetic adaptation. This trade-off suggests that eco-evolutionary feedback on sexual conflict can act like a double-edged sword, reducing extinction risk by buffering the demographic costs of climate change, but delaying genetic adaptation. However, variation in the mating system and male harm type can mitigate this trade-off. Our work shows that male harm has widespread negative effects on female fitness and productivity, identifies potential mechanistic factors underlying variability in such costs across taxa, and underscores how acknowledging the condition-dependence of male harm may be important to understand the demographic and evolutionary processes that impact how species adapt to environmental change.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1093/evlett/qrad037",
+   "doi": "10.1093/evlett/qrad037",
+   "title": "A conceptual framework for understanding stress-induced physiological and transgenerational effects on population responses to climate change",
+   "authors": [
+    {
+     "name": "Ondi L Crino",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Russell Bonduriansky",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Lynn B Martin",
+     "orcid": "https://orcid.org/0000-0002-5887-4937",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W A Noble",
+     "orcid": null,
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Ondi L Crino, Russell Bonduriansky, Lynn B Martin, Daniel W A Noble",
+   "journal": "Evolution Letters",
+   "year": 2023,
+   "date": "2023-09-29",
+   "volume": "8",
+   "issue": "1",
+   "pages": "161-171",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad037/51801231/qrad037.pdf",
+   "url": "https://doi.org/10.1093/evlett/qrad037",
+   "citations": 31,
+   "abstract": "Organisms are experiencing higher average temperatures and greater temperature variability because of anthropogenic climate change. Some populations respond to changes in temperature by shifting their ranges or adjusting their phenotypes via plasticity and/or evolution, while others go extinct. Predicting how populations will respond to temperature changes is challenging because extreme and unpredictable climate changes will exert novel selective pressures. For this reason, there is a need to understand the physiological mechanisms that regulate organismal responses to temperature changes. In vertebrates, glucocorticoid hormones mediate physiological and behavioral responses to environmental stressors and thus are likely to play an important role in how vertebrates respond to global temperature changes. Glucocorticoids have cascading effects that influence the phenotype and fitness of individuals, and some of these effects can be transmitted to offspring via trans- or intergenerational effects. Consequently, glucocorticoid-mediated responses could affect populations and could even be a powerful driver of rapid evolutionary change. Here, we present a conceptual framework that outlines how temperature changes due to global climate change could affect population persistence via glucocorticoid responses within and across generations (via epigenetic modifications). We briefly review glucocorticoid physiology, the interactions between environmental temperatures and glucocorticoid responses, and the phenotypic consequences of glucocorticoid responses within and across generations. We then discuss possible hypotheses for how glucocorticoid-mediated phenotypic effects might impact fitness and population persistence via evolutionary change. Finally, we pose pressing questions to guide future research. Understanding the physiological mechanisms that underpin the responses of vertebrates to elevated temperatures will help predict population-level responses to the changing climates we are experiencing.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 541,
+   "citations": 542,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4309,7 +4309,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/eva.13273",
    "url": "https://doi.org/10.1111/eva.13273",
-   "citations": 49,
+   "citations": 50,
    "abstract": "Ecological and evolutionary research questions are increasingly requiring the integration of research fields along with larger data sets to address fundamental local- and global-scale problems. Unfortunately, these agendas are often in conflict with limited funding and a need to balance animal welfare concerns. Planned missing data design (PMDD), where data are randomly and deliberately missed during data collection, combined with missing data procedures, can be useful tools when working under greater research constraints. Here, we review how PMDD can be incorporated into existing experimental designs by discussing alternative design approaches and demonstrate with simulated data sets how missing data procedures work with incomplete data. PMDDs can provide researchers with a unique toolkit that can be applied during the experimental design stage. Planning and thinking about missing data early can (1) reduce research costs by allowing for the collection of less expensive measurement variables; (2) provide opportunities to distinguish predictions from alternative hypotheses by allowing more measurement variables to be collected; and (3) minimize distress caused by experimentation by reducing the reliance on invasive procedures or allowing data to be collected on fewer subjects (or less often on a given subject). PMDDs and missing data methods can even provide statistical benefits under certain situations by improving statistical power relative to a complete case design. The impacts of unplanned missing data, which can cause biases in parameter estimates and their uncertainty, can also be ameliorated using missing data procedures. PMDDs are still in their infancy. We discuss some of the difficulties in their implementation and provide tentative solutions. While PMDDs may not always be the best option, missing data procedures are becoming more sophisticated and more easily implemented and it is likely that PMDDs will be effective tools for a wide range of experimental designs, data types and problems in ecology and evolution.",
    "preprintUrl": null,
    "altmetric": null
@@ -4601,7 +4601,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/g4z2e",
    "url": "https://doi.org/10.1111/oik.08122",
-   "citations": 12,
+   "citations": 13,
    "abstract": "Physiological processes vary widely across individuals and can influence how individuals respond to environmental change. Repeatability in how metabolic rate changes across temperatures (i.e. metabolic thermal plasticity) can influence mass‐scaling exponents in different thermal environments. Moreover, repeatable plastic responses are necessary for reaction norms to respond to selective forces which is important for populations living in fluctuating environments. Nonetheless, only a small number of studies have explicitly quantified repeatability in metabolic plasticity, and fewer have explored how it can impact mass‐scaling. We repeatedly measured standard metabolic rate of n = 42 delicate skinks Lampropholis delicata at six temperatures over the course of four months (N [observations] = 4952). Using hierarchical statistical techniques, we accounted for multi‐level variation and measurement error in our data in order to obtain more precise estimates of reaction norm repeatability and mass‐scaling exponents at different acute temperatures. Our results show that individual differences in metabolic thermal plasticity were somewhat consistent over time (R slope = 0.25, 95% CI = 2.48 × 10 −8 – 0.67), however estimates were associated with a large degree of error. After accounting for measurement error, which decreased steadily with temperature, we show that among individual variance remained consistent across all temperatures. Congruently, temperature specific repeatability of average metabolic rate was stable across temperatures. Cross‐temperature correlations were positive but were not uniform across the reaction norm. After taking into account multiple sources of variation, our estimates for mass‐scaling did not change with temperature and were in line with published values for snakes and lizards. This implies that repeatable plastic responses may promote thermal stability of scaling exponents. Our work contributes to understanding how energy expenditure scales with abiotic and biotic factors and the capacity for reaction norms to respond to selection.",
    "preprintUrl": null,
    "altmetric": null
@@ -4836,7 +4836,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/epqa7",
    "url": "https://doi.org/10.1002/jrsm.1424",
-   "citations": 239,
+   "citations": 240,
    "abstract": "“Classic” forest plots show the effect sizes from individual studies and the aggregate effect from a meta‐analysis. However, in ecology and evolution, meta‐analyses routinely contain over 100 effect sizes, making the classic forest plot of limited use. We surveyed 102 meta‐analyses in ecology and evolution, finding that only 11% use the classic forest plot. Instead, most used a “forest‐like plot,” showing point estimates (with 95% confidence intervals [CIs]) from a series of subgroups or categories in a meta‐regression. We propose a modification of the forest‐like plot, which we name the “orchard plot.” Orchard plots, in addition to showing overall mean effects and CIs from meta‐analyses/regressions, also include 95% prediction intervals (PIs), and the individual effect sizes scaled by their precision. The PI allows the user and reader to see the range in which an effect size from a future study may be expected to fall. The PI, therefore, provides an intuitive interpretation of any heterogeneity in the data. Supplementing the PI, the inclusion of underlying effect sizes also allows the user to see any influential or outlying effect sizes. We showcase the orchard plot with example datasets from ecology and evolution, using the R package, orchard, including several functions for visualizing meta‐analytic data using forest‐plot derivatives. We consider the orchard plot as a variant on the classic forest plot, cultivated to the needs of meta‐analysts in ecology and evolution. Hopefully, the orchard plot will prove fruitful for visualizing large collections of heterogeneous effect sizes regardless of the field of study.",
    "preprintUrl": null,
    "altmetric": null
@@ -6102,7 +6102,7 @@
    "date": "2018-09-29",
    "volume": null,
    "issue": null,
-   "pages": null,
+   "pages": "1298-1306",
    "kind": "article",
    "isOA": false,
    "oaUrl": null,
@@ -6264,7 +6264,7 @@
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s00442-018-4153-z.pdf",
    "url": "https://doi.org/10.1007/s00442-018-4153-z",
    "citations": 15,
-   "abstract": "Social learning is thought to be advantageous as it allows an animal to gather information quickly without engaging in costly trial-and-error learning. However, animals should be selective about when and whom they learn from. Familiarity is predicted to positively influence an animal's reliance on social learning; yet, few studies have empirically tested this theory. We used a lizard (Liopholis whitii) that forms long-term monogamous pair bonds to examine the effects of partner familiarity on social learning in two novel foraging tasks, an association and a reversal task. We allowed female lizards to observe trained conspecifics that were either familiar (social mate) or unfamiliar execute these tasks and compared these two groups with control females that did not receive social information. Lizards preferentially relied on trial-and-error learning in the association task. In the reversal task, lizards that were demonstrated by familiar partners learnt in fewer trials compared to control lizards and made more correct choices. Our results provide some evidence for context-dependent learning with lizards differentiating between when they utilize social learning, and, to a limited degree, whom they learnt from. Understanding the role of the social context in which learning occurs provides important insights into the benefits of social learning and sociality more generally.",
+   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -6488,7 +6488,7 @@
    "isOA": true,
    "oaUrl": "http://handle.unsw.edu.au/1959.4/unsworks_45072",
    "url": "https://doi.org/10.1111/brv.12333",
-   "citations": 330,
+   "citations": 331,
    "abstract": "Early environments can profoundly influence an organism in ways that persist over its life. In reptiles, early thermal environments (nest temperatures) can impact offspring phenotype and survival in important ways, yet we still lack an understanding of whether general trends exist and the magnitude of impact. Understanding these patterns is important in predicting how climate change will affect reptile populations and the role of phenotypic plasticity in buffering populations. We compiled data from 175 reptile studies to examine, and quantify, the effect of incubation temperature on phenotype and survival. Using meta-analytic approaches (standardized mean difference between incubation treatments, Hedges' g), we show that across all trait types examined there is, on average, a moderate to large magnitude of effect of incubation temperatures (absolute effect: |g| = 0.75). Unsurprisingly, this influence was extremely large for incubation duration, as predicted, with warmer temperatures decreasing incubation time overall (g = -8.42). Other trait types, including behaviour, physiology, morphology, performance, and survival experienced reduced, but still mostly moderate to large effects, with particularly strong effects on survival. Moreover, the impact of incubation temperature persisted at least one-year post-hatching, suggesting that these effects have the potential to impact fitness in the long term. The magnitude of effect increased as the change in temperature increased (e.g. 6°C versus 2°C) in almost all cases, and tended to decrease when temperatures of the treatments fluctuated around a mean temperature compared to when they were constant. The effect also depended on the mid-temperature of the comparison, but not in consistent ways, with some traits experiencing the greatest effects at extreme temperatures, while others did not. The highly heterogeneous nature of the effects we observe, along with a large amount of unexplained variability, indicates that the shape of reaction norms between phenotype and temperature, along with ecological and/or experimental factors, are important when considering general patterns. Our analyses provide new insights into the effects of incubation environments on reptile phenotype and survival and allow general, albeit coarse, predictions for taxa experiencing warming nest temperatures under climatic change.",
    "preprintUrl": null,
    "altmetric": null
@@ -6572,7 +6572,7 @@
    "isOA": true,
    "oaUrl": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.161082",
    "url": "https://doi.org/10.1098/rsos.161082",
-   "citations": 52,
+   "citations": 53,
    "abstract": "Early social environment can play a significant role in shaping behavioural development. For instance, in many social mammals and birds, isolation rearing results in individuals that are less exploratory, shyer, less social and more aggressive than individuals raised in groups. Moreover, dynamic aspects of social environments, such as the nature of relationships between individuals, can also impact the trajectory of development. We tested if being raised alone or socially affects behavioural development in the family-living tree skink, Egernia striolata. Juveniles were raised in two treatments: alone or in a pair. We assayed exploration, boldness, sociability and aggression repeatedly throughout each juvenile's first year of life, and also assessed social interactions between pairs to determine if juveniles formed dominant-subordinate relationships. We found that male and/or the larger skinks within social pairs were dominant. Developing within this social environment reduced skink growth, and subordinate skinks were more prone to tail loss. Thus, living with a conspecific was costly for E. striolata. The predicted negative effects of isolation failed to materialize. Nevertheless, there were significant differences in behavioural traits depending on the social environment (isolated, dominant or subordinate member of a pair). Isolated skinks were more social than subordinate skinks. Subordinate skinks also became more aggressive over time, whereas isolated and dominant skinks showed invariable aggression. Dominant skinks became bolder over time, whereas isolated and subordinate skinks were relatively stable in their boldness. In summary, our study is evidence that isolation rearing does not consistently affect behaviour across all social taxa. Our study also demonstrates that the social environment plays an important role in behavioural development of a family-living lizard.",
    "preprintUrl": null,
    "altmetric": null
