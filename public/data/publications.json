@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "publications": [
   {
    "id": "10.1016/j.cois.2026.101523",
@@ -3952,7 +3952,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.17605/osf.io/2ungd",
    "url": "https://doi.org/10.1093/biolinnean/blac044",
-   "citations": 8,
+   "citations": 9,
    "abstract": "Conspicuously coloured signals may evolve via sexual selection to be ornaments or armaments, thereby conferring a fitness advantage to their bearer. Conversely, conspicuous colours may also evolve under natural selection as either aposematic signals or deimatic displays that deter attacks from predators. While conspicuous colour patches may evolve for one purpose (e.g. quality indicators), they may later be co-opted for another (e.g. anti-predator defence). Phrynocephalus mystaceus is a cryptic agamid lizard with flaps in both sexes that when folded against the head are inconspicuous, but when deployed are predicted to be highly conspicuous and to increase the appearance of body size. We tested whether head flaps play a role in social signalling via courtship or as status signals during contests in both sexes. We also tested whether the head flaps have an anti-predator function by simulating predatory encounters. Head flaps were never deployed in courtship or during contests and, therefore, are unlikely to be under sexual selection. However, head flaps and their deployment during simulated predatory encounters were consistent with the predictions associated with deimatic display theory. First, head flaps were similar in form and function between sexes. Second, they were highly conspicuous to both avian and snake predators. Third, there was a rapid transition from crypsis to conspicuousness when they deployed their head flaps during a late stage of predation, the subjugation phase, consistent with an ambush. Confirmation of the deimatic display hypothesis will require future testing of receiver responses.",
    "preprintUrl": null,
    "altmetric": null
@@ -6716,7 +6716,7 @@
    "pages": "20170057",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377042/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377042/pdf/rsbl20170057.pdf",
    "url": "https://doi.org/10.1098/rsbl.2017.0057",
    "citations": 21,
    "abstract": "Nutritional environments, particularly those experienced during early life, are hypothesized to affect longevity. A recent cross-taxa meta-analysis found that, depending upon circumstance, average longevity may be increased or decreased by early-life dietary restriction. Unstudied are the effects of diet during development on among-individual variance in longevity. Here, we address this issue using emerging methods for meta-analysis of variance. We found that, in general, standard deviation (s.d.) in longevity is around 8% higher under early-life dietary restriction than a standard diet. The effects became especially profound when dietary insults were experienced prenatally (s.d. increased by 29%) and/or extended into adulthood (s.d. increased by 36.6%). Early-life dietary restriction may generate variance in longevity as a result of increased variance in resource acquisition or allocation, but the mechanisms underlying these largely overlooked patterns clearly warrant elucidation.",
@@ -7010,7 +7010,7 @@
    "pages": "20140430",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126636/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126636/pdf/rsbl20140430.pdf",
    "url": "https://doi.org/10.1098/rsbl.2014.0430",
    "citations": 101,
    "abstract": "Evidence of social learning, whereby the actions of an animal facilitate the acquisition of new information by another, is taxonomically biased towards mammals, especially primates, and birds. However, social learning need not be limited to group-living animals because species with less interaction can still benefit from learning about potential predators, food sources, rivals and mates. We trained male skinks (Eulamprus quoyii), a mostly solitary lizard from eastern Australia, in a two-step foraging task. Lizards belonging to 'young' and 'old' age classes were presented with a novel instrumental task (displacing a lid) and an association task (reward under blue lid). We did not find evidence for age-dependent learning of the instrumental task; however, young males in the presence of a demonstrator learnt the association task faster than young males without a demonstrator, whereas old males in both treatments had similar success rates. We present the first evidence of age-dependent social learning in a lizard and suggest that the use of social information for learning may be more widespread than previously believed.",
