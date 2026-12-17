@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "total": 409,
  "countries": 28,
  "institutions": 156,
@@ -2826,8 +2826,8 @@
    "city": "Jos",
    "country": "Nigeria",
    "countryCode": "NG",
-   "lat": 9.928489685058594,
-   "lon": 8.892120361328125
+   "lat": 9.92849,
+   "lon": 8.89212
   },
   {
    "name": "Gihan Samarasinghe",
