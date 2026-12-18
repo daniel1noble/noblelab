@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "total": 409,
  "countries": 28,
- "institutions": 156,
+ "institutions": 157,
  "byCountry": {
   "Japan": 1,
   "Australia": 175,
@@ -25,10 +25,10 @@
   "Croatia": 2,
   "Norway": 4,
   "Brazil": 3,
+  "Chile": 3,
   "New Zealand": 2,
   "Costa Rica": 1,
   "Belgium": 4,
-  "Chile": 1,
   "Nigeria": 1,
   "Denmark": 2,
   "Iran": 1
@@ -1140,7 +1140,7 @@
    "lon": 11.88586
   },
   {
-   "name": "Michael Kearney",
+   "name": "Michael Ray Kearney",
    "orcid": "https://orcid.org/0000-0002-3349-8744",
    "openalex": "https://openalex.org/A5066939927",
    "works": 2,
@@ -1192,7 +1192,7 @@
    "lon": 149.12807
   },
   {
-   "name": "Neal Haddaway",
+   "name": "Neal Robert Haddaway",
    "orcid": "https://orcid.org/0000-0003-3902-2234",
    "openalex": "https://openalex.org/A5037189727",
    "works": 2,
@@ -1335,7 +1335,7 @@
    "lon": -113.46871
   },
   {
-   "name": "Sonya R. Geange",
+   "name": "Sonya Rita Geange",
    "orcid": "https://orcid.org/0000-0001-5344-7234",
    "openalex": "https://openalex.org/A5055621969",
    "works": 2,
@@ -1413,7 +1413,7 @@
    "lon": -2.97794
   },
   {
-   "name": "Vanessa Kellermann",
+   "name": "Vanessa M. Kellermann",
    "orcid": "https://orcid.org/0000-0002-9859-9642",
    "openalex": "https://openalex.org/A5078269788",
    "works": 2,
@@ -2219,7 +2219,7 @@
    "lon": 151.20732
   },
   {
-   "name": "Danica Lombardozzi",
+   "name": "Danica L. Lombardozzi",
    "orcid": "https://orcid.org/0000-0003-3557-7929",
    "openalex": "https://openalex.org/A5047783540",
    "works": 1,
@@ -2263,12 +2263,12 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2020,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Epistemonikos Foundation",
+   "city": "Providencia",
+   "country": "Chile",
+   "countryCode": "CL",
+   "lat": -33.43107,
+   "lon": -70.60454
   },
   {
    "name": "Daniel S. Falster",
@@ -2336,7 +2336,7 @@
    "lon": 147.32941
   },
   {
-   "name": "Dena J. Clink",
+   "name": "Dena Jane Clink",
    "orcid": "https://orcid.org/0000-0003-0363-5581",
    "openalex": "https://openalex.org/A5019490240",
    "works": 1,
@@ -2804,7 +2804,7 @@
    "lon": 9.95121
   },
   {
-   "name": "Gerardo A. Cordero",
+   "name": "Gerardo Antonio Cordero",
    "orcid": "https://orcid.org/0000-0002-9137-1741",
    "openalex": "https://openalex.org/A5039755242",
    "works": 1,
@@ -3342,12 +3342,12 @@
    "openalex": "https://openalex.org/A5032271888",
    "works": 1,
    "lastYear": 2020,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Epistemonikos Foundation",
+   "city": "Providencia",
+   "country": "Chile",
+   "countryCode": "CL",
+   "lat": -33.43107,
+   "lon": -70.60454
   },
   {
    "name": "Julia L Riley",
@@ -4078,7 +4078,7 @@
    "lon": 153.43088
   },
   {
-   "name": "Matthew Grainger",
+   "name": "Matthew James Grainger",
    "orcid": "https://orcid.org/0000-0001-8426-6495",
    "openalex": "https://openalex.org/A5078807791",
    "works": 1,
@@ -4260,7 +4260,7 @@
    "lon": -101.85517
   },
   {
-   "name": "Nicholas P. Moran",
+   "name": "Nicholas Patrick Moran",
    "orcid": "https://orcid.org/0000-0002-7331-0400",
    "openalex": "https://openalex.org/A5067708753",
    "works": 1,
@@ -4455,19 +4455,6 @@
    "lon": 2.3488
   },
   {
-   "name": "R. Graham Reynolds",
-   "orcid": "https://orcid.org/0000-0002-0056-8304",
-   "openalex": "https://openalex.org/A5054460316",
-   "works": 1,
-   "lastYear": 2012,
-   "institution": "University of Tennessee at Knoxville",
-   "city": "Knoxville",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 35.96064,
-   "lon": -83.92074
-  },
-  {
    "name": "Rabindra Parajuli",
    "orcid": "https://orcid.org/0000-0001-8360-0068",
    "openalex": "https://openalex.org/A5059507409",
@@ -4546,7 +4533,7 @@
    "lon": 149.12807
   },
   {
-   "name": "Regan Early",
+   "name": "Regan I. Early",
    "orcid": "https://orcid.org/0000-0003-4108-5904",
    "openalex": "https://openalex.org/A5016006649",
    "works": 1,
@@ -4650,6 +4637,19 @@
    "lon": 151.20732
   },
   {
+   "name": "Robert Graham Reynolds",
+   "orcid": "https://orcid.org/0000-0002-0056-8304",
+   "openalex": "https://openalex.org/A5054460316",
+   "works": 1,
+   "lastYear": 2012,
+   "institution": "University of Tennessee at Knoxville",
+   "city": "Knoxville",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 35.96064,
+   "lon": -83.92074
+  },
+  {
    "name": "Robert T. Furbank",
    "orcid": "https://orcid.org/0000-0001-8700-6613",
    "openalex": "https://openalex.org/A5029867508",
@@ -4741,7 +4741,7 @@
    "lon": 49.58862
   },
   {
-   "name": "Samuel C. Andrew",
+   "name": "Samuel Charles Andrew",
    "orcid": "https://orcid.org/0000-0003-4589-2746",
    "openalex": "https://openalex.org/A5033149229",
    "works": 1,
@@ -4767,7 +4767,7 @@
    "lon": -2.09814
   },
   {
-   "name": "Sandra A. Binning",
+   "name": "Sandra Ann Binning",
    "orcid": "https://orcid.org/0000-0002-2804-9979",
    "openalex": "https://openalex.org/A5074935104",
    "works": 1,

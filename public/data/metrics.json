@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": [
   "ORCID",
   "Crossref",
   "OpenAlex"
  ],
  "orcid": "0000-0001-9460-8743",
- "citations": 8635,
+ "citations": 8647,
  "hIndex": 42,
  "i10Index": 102,
  "works": 132,
@@ -54,7 +54,7 @@
   },
   {
    "year": 2021,
-   "cited_by_count": 606
+   "cited_by_count": 607
   },
   {
    "year": 2022,
@@ -70,11 +70,11 @@
   },
   {
    "year": 2025,
-   "cited_by_count": 1537
+   "cited_by_count": 1538
   },
   {
    "year": 2026,
-   "cited_by_count": 2060
+   "cited_by_count": 2070
   }
  ]
 }

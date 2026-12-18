@@ -1,58 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "publications": [
-  {
-   "id": "10.1016/j.cois.2026.101523",
-   "doi": "10.1016/j.cois.2026.101523",
-   "title": "Life cycle complexity drives variation in thermal tolerance and plasticity",
-   "authors": [
-    {
-     "name": "Patrice Pottier",
-     "orcid": "https://orcid.org/0000-0003-2106-6597",
-     "isSelf": false
-    },
-    {
-     "name": "Vanessa Kellermann",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Daniel WA Noble",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Carla M Sgrò",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "John S Terblanche",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Belinda van Heerwaarden",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Patrice Pottier, Vanessa Kellermann, Daniel WA Noble, Carla M Sgrò, John S Terblanche, Belinda van Heerwaarden",
-   "journal": "Current Opinion in Insect Science",
-   "year": 2026,
-   "date": "2026-08",
-   "volume": "76",
-   "issue": null,
-   "pages": "101523",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://doi.org/10.1016/j.cois.2026.101523",
-   "url": "https://doi.org/10.1016/j.cois.2026.101523",
-   "citations": 11,
-   "abstract": "Accumulating evidence suggests that heat tolerance varies substantially across insect development, yet patterns of variation remain difficult to generalise across species. We discuss how the diversity of insect developmental strategies shapes both the intensity and predictability of thermal environments across ontogeny, and how this likely generates variation in heat tolerance, plasticity and carry-over effects. We hypothesise that large developmental variation is expected in holometabolous insects and in species undergoing pronounced microhabitat or diel activity transitions. These transitions can modify heat exposure, behavioural thermoregulatory abilities and the physiological or genetic regulatory network underlying heat tolerance, weakening correlations among life stages. We discuss when carry-over effects are likely to be adaptive, highlighting the importance of environmental predictability, ecological similarity among stages and the balance between heat injury and repair. We argue that an ontogenetic perspective capturing the microenvironmental conditions experienced by each life stage is essential for predicting insect vulnerability to extreme heat.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
   {
    "id": "10.1016/j.tree.2026.01.009",
    "doi": "10.1016/j.tree.2026.01.009",
@@ -145,8 +93,60 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1016/j.tree.2026.01.009",
    "url": "https://doi.org/10.1016/j.tree.2026.01.009",
-   "citations": 11,
+   "citations": 12,
    "abstract": "Anthropogenic climate change is leading to more frequent and extreme heat waves. These large-scale events are radically reshaping interactions among organisms-impacting biodiversity, community composition, and ecosystem services crucial to natural systems and food security. Predicting heat wave impacts on interacting species requires an understanding of the processes driving differential exposure and sensitivity of organisms to extreme heat events in a life cycle context. To achieve this predictive capacity, we need to integrate models across scales while capturing species-specific responses at the individual level. We review and demonstrate how existing models in disparate fields can be linked to achieve an increased understanding of how individuals and communities will respond to extreme heat, now and into the future.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1016/j.cois.2026.101523",
+   "doi": "10.1016/j.cois.2026.101523",
+   "title": "Life cycle complexity drives variation in thermal tolerance and plasticity",
+   "authors": [
+    {
+     "name": "Patrice Pottier",
+     "orcid": "https://orcid.org/0000-0003-2106-6597",
+     "isSelf": false
+    },
+    {
+     "name": "Vanessa Kellermann",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Daniel WA Noble",
+     "orcid": null,
+     "isSelf": true
+    },
+    {
+     "name": "Carla M Sgrò",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "John S Terblanche",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Belinda van Heerwaarden",
+     "orcid": null,
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Patrice Pottier, Vanessa Kellermann, Daniel WA Noble, Carla M Sgrò, John S Terblanche, Belinda van Heerwaarden",
+   "journal": "Current Opinion in Insect Science",
+   "year": 2026,
+   "date": "2026-08",
+   "volume": "76",
+   "issue": null,
+   "pages": "101523",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://doi.org/10.1016/j.cois.2026.101523",
+   "url": "https://doi.org/10.1016/j.cois.2026.101523",
+   "citations": 11,
+   "abstract": "Accumulating evidence suggests that heat tolerance varies substantially across insect development, yet patterns of variation remain difficult to generalise across species. We discuss how the diversity of insect developmental strategies shapes both the intensity and predictability of thermal environments across ontogeny, and how this likely generates variation in heat tolerance, plasticity and carry-over effects. We hypothesise that large developmental variation is expected in holometabolous insects and in species undergoing pronounced microhabitat or diel activity transitions. These transitions can modify heat exposure, behavioural thermoregulatory abilities and the physiological or genetic regulatory network underlying heat tolerance, weakening correlations among life stages. We discuss when carry-over effects are likely to be adaptive, highlighting the importance of environmental predictability, ecological similarity among stages and the balance between heat injury and repair. We argue that an ontogenetic perspective capturing the microenvironmental conditions experienced by each life stage is essential for predicting insect vulnerability to extreme heat.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -409,7 +409,7 @@
      "isSelf": true
     },
     {
-     "name": "Pieter A. Arnold",
+     "name": "Pieter Andrew Arnold",
      "orcid": "https://orcid.org/0000-0002-6158-7752",
      "isSelf": false
     },
@@ -424,7 +424,7 @@
      "isSelf": false
     }
    ],
-   "authorLine": "Daniel W.A. Noble, Pieter A. Arnold, Shinichi Nakagawa, Patrice Pottier",
+   "authorLine": "Daniel W.A. Noble, Pieter Andrew Arnold, Shinichi Nakagawa, Patrice Pottier",
    "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
    "year": 2026,
    "date": "2026-07-17",
@@ -436,7 +436,7 @@
    "oaUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/07/17/2026.07.16.738378.full.pdf",
    "url": "https://doi.org/10.64898/2026.07.16.738378",
    "citations": 2,
-   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. Here, we show how the four-parameter log-logistic model can recover TDT/TLS quantities, including thermal tolerance (CT max), sensitivity (z), critical temperature (T crit), heat injury and survival, from one model. Simulations show the joint model reproduces classical estimates when two-stage assumptions hold and is more reliable when they fail. We introduce these workflows as Bayesian and frequentist R packages. Case studies across plant and animal taxa demonstrate this modelling framework can estimate group contrasts and predict survival from realistic field temperature-time series. This framework provides more robust inference and flexible tools for predicting organismal responses to extreme heat events.",
+   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. We show how hierarchical dose-response models can be reparameterized to recover TDT/TLS quantities, including thermal tolerance (CT_max), sensitivity (z), and critical temperature (T_crit) from one model. These metrics can then predict heat injury and survival in nature while propagating uncertainty. Simulations show the joint model is more reliable across diverse situations. We introduce Bayesian and frequentist R packages implementing these workflows. Case studies across plant and animal taxa show how this framework estimates group contrasts and predicts survival from realistic field temperature-time series, providing more robust inference and flexible tools for predicting organismal responses to extreme heat.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -869,7 +869,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.70315",
    "url": "https://doi.org/10.1111/gcb.70315",
-   "citations": 47,
+   "citations": 49,
    "abstract": "Forecasts of vulnerability to climate warming require an integrative understanding of how species are exposed to, are damaged by, and recover from thermal stress in natural environments. The sensitivity of species to temperature depends on the frequency, duration, and magnitude of thermal stress. Thus, there is a generally recognized need to move beyond physiological metrics based solely on critical thermal limits and integrate them with natural heat exposure regimes. Here we propose the thermal load sensitivity (TLS) framework, which integrates biophysical principles for quantifying exposure with physiological principles of the dynamics of damage and repair processes in driving sublethal impacts on organisms. Building upon the established thermal death time (TDT) model, which integrates both the magnitude and duration of stress, the TLS framework attempts to disentangle the accumulation of damage and subsequent repair processes that alter responses to thermal stress. With the aid of case studies and reproducible simulation examples, we discuss how the TLS framework can be applied to enhance our understanding of the ecology and evolution of heat stress responses. These include assessing thermal sensitivity across diverse taxonomic groups, throughout ontogeny, and for modular organisms, as well as integrating additional stressors in combination with temperature. We identify critical research opportunities, knowledge gaps, and novel ways of integrating physiological measures of thermal sensitivity to improve understanding and predictions of thermal vulnerability at various scales across life.",
    "preprintUrl": null,
    "altmetric": null
@@ -1040,7 +1040,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1098/rstb.2024.0138",
    "url": "https://doi.org/10.1098/rstb.2024.0138",
-   "citations": 20,
+   "citations": 21,
    "abstract": "Conservation translocations are increasingly used in species' recovery. Their success often depends upon maintaining or restoring survival-relevant behaviour, which is socially learned in many animals. A lack of species- or population-appropriate learning can lead to the loss of adaptive behaviour, increasing the likelihood of negative human interactions and compromising animals' ability to migrate, exploit resources, avoid predators, integrate into wild populations, reproduce and survive. When applied well, behavioural tools can address deficiencies in socially learned behaviours and boost survival. However, their use has been uneven between species and translocation programmes, and behaviour commonly contributes to translocation failure. Critically, current international guidance (e.g. the International Union for Conservation of Nature's translocation guidelines) does not directly discuss social learning or its facilitation. We argue that linking knowledge about social learning to appropriate translocation strategies will enhance guidance and direct future research. We offer a framework for incorporating animal social learning into translocation planning, implementation, monitoring and evaluation across wild and captive settings. Our recommendations consider barriers practitioners face in contending with logistics, time constraints and intervention cost. We emphasize that stronger links between researchers, translocation practitioners and wildlife agencies would increase support for social learning research, and improve the perceived relevance and feasibility of facilitating social learning. This article is part of the theme issue 'Animal culture: conservation in a changing world'.",
    "preprintUrl": null,
    "altmetric": null
@@ -1705,7 +1705,7 @@
    "isOA": true,
    "oaUrl": "https://lirias.kuleuven.be/retrieve/66e721cf-0196-47ca-8750-aca767873833",
    "url": "https://doi.org/10.1098/rspb.2024.1487",
-   "citations": 7,
+   "citations": 8,
    "abstract": "Publishing preprints is quickly becoming commonplace in ecology and evolutionary biology. Preprints can facilitate the rapid sharing of scientific knowledge establishing precedence and enabling feedback from the research community before peer review. Yet, significant barriers to preprint use exist, including language barriers, a lack of understanding about the benefits of preprints and a lack of diversity in the types of research outputs accepted (e.g. reports). Community-driven preprint initiatives can allow a research community to come together to break down these barriers to improve equity and coverage of global knowledge. Here, we explore the first preprints uploaded to EcoEvoRxiv (n = 1216), a community-driven preprint server for ecologists and evolutionary biologists, to characterize preprint use in ecology, evolution and conservation. Our perspective piece highlights some of the unique initiatives that EcoEvoRxiv has taken to break down barriers to scientific publishing by exploring the composition of articles, how gender and career stage influence preprint use, whether preprints are associated with greater open science practices (e.g. code and data sharing) and tracking preprint publication outcomes. Our analysis identifies areas that we still need to improve upon but highlights how community-driven initiatives, such as EcoEvoRxiv, can play a crucial role in shaping publishing practices in biology.",
    "preprintUrl": null,
    "altmetric": null
@@ -2966,7 +2966,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/counter/pdf/10.1186/s12915-022-01485-y",
    "url": "https://doi.org/10.1186/s12915-022-01485-y",
-   "citations": 121,
+   "citations": 122,
    "abstract": "Collaborative efforts to directly replicate empirical studies in the medical and social sciences have revealed alarmingly low rates of replicability, a phenomenon dubbed the 'replication crisis'. Poor replicability has spurred cultural changes targeted at improving reliability in these disciplines. Given the absence of equivalent replication projects in ecology and evolutionary biology, two inter-related indicators offer the opportunity to retrospectively assess replicability: publication bias and statistical power. This registered report assesses the prevalence and severity of small-study (i.e., smaller studies reporting larger effect sizes) and decline effects (i.e., effect sizes decreasing over time) across ecology and evolutionary biology using 87 meta-analyses comprising 4,250 primary studies and 17,638 effect sizes. Further, we estimate how publication bias might distort the estimation of effect sizes, statistical power, and errors in magnitude (Type M or exaggeration ratio) and sign (Type S). We show strong evidence for the pervasiveness of both small-study and decline effects in ecology and evolution. There was widespread prevalence of publication bias that resulted in meta-analytic means being over-estimated by (at least) 0.12 standard deviations. The prevalence of publication bias distorted confidence in meta-analytic results, with 66% of initially statistically significant meta-analytic means becoming non-significant after correcting for publication bias. Ecological and evolutionary studies consistently had low statistical power (15%) with a 4-fold exaggeration of effects on average (Type M error rates = 4.4). Notably, publication bias reduced power from 23% to 15% and increased type M error rates from 2.7 to 4.4 because it creates a non-random sample of effect size evidence. The sign errors of effect sizes (Type S error) increased from 5% to 8% because of publication bias. Our research provides clear evidence that many published ecological and evolutionary findings are inflated. Our results highlight the importance of designing high-power empirical studies (e.g., via collaborative team science), promoting and encouraging replication studies, testing and correcting for publication bias in meta-analyses, and adopting open and transparent research practices, such as (pre)registration, data- and code-sharing, and transparent reporting.",
    "preprintUrl": null,
    "altmetric": null
@@ -3521,7 +3521,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.14083",
    "url": "https://doi.org/10.1111/ele.14083",
-   "citations": 182,
+   "citations": 183,
    "abstract": "Understanding the factors affecting thermal tolerance is crucial for predicting the impact climate change will have on ectotherms. However, the role developmental plasticity plays in allowing populations to cope with thermal extremes is poorly understood. Here, we meta-analyse how thermal tolerance is initially and persistently impacted by early (embryonic and juvenile) thermal environments by using data from 150 experimental studies on 138 ectothermic species. Thermal tolerance only increased by 0.13°C per 1°C change in developmental temperature and substantial variation in plasticity (~36%) was the result of shared evolutionary history and species ecology. Aquatic ectotherms were more than three times as plastic as terrestrial ectotherms. Notably, embryos expressed weaker but more heterogenous plasticity than older life stages, with numerous responses appearing as non-adaptive. While developmental temperatures did not have persistent effects on thermal tolerance overall, persistent effects were vastly under-studied, and their direction and magnitude varied with ontogeny. Embryonic stages may represent a critical window of vulnerability to changing environments and we urge researchers to consider early life stages when assessing the climate vulnerability of ectotherms. Overall, our synthesis suggests that developmental changes in thermal tolerance rarely reach levels of perfect compensation and may provide limited benefit in changing environments.",
    "preprintUrl": "https://doi.org/10.22541/au.164573834.49438532/v1",
    "altmetric": null
@@ -3573,7 +3573,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 138,
+   "citations": 139,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -4450,7 +4450,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.48350/163896",
    "url": "https://doi.org/10.1093/beheco/arab019",
-   "citations": 28,
+   "citations": 29,
    "abstract": "While foraging or during social interactions, animals may benefit from judging relative quantity. Individuals may select larger prey or a patch with more food and, likewise, it may pay to track the number and type of individuals and social interactions. We tested for spontaneous quantity discrimination in the gidgee skink (Egernia stokesii), a family-living lizard. Lizards were presented with food quantities differing in number or size and were able to select the larger quantity of food items when they differed in number but not when items differed in size. We show, for the first time, superior spontaneous discrimination of items differing in number over size in a lizard species, which contrasts with previous findings. Our simple method, however, did not include controls for the use of continuous quantities, and further tests are required to determine the role of such information during quantity discrimination. Our results provide support for the use of the parallel individuation system for the discrimination of small quantities (four or fewer items). Lizards might, however, still use the approximate number system if items in larger quantities (more than four) are presented. Overall, we uncovered evidence that species might possess specific cognitive abilities potentially adapted to their niche with respect to quantity information (discrete and/or continuous) and the processing system used when judging quantities. Importantly, our results highlight the need for testing multiple species using similar testing procedures to gain a better understanding of the underlying causes leading to differences across species.",
    "preprintUrl": null,
    "altmetric": null
@@ -5029,7 +5029,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/esztp",
    "url": "https://doi.org/10.1111/brv.12658",
-   "citations": 94,
+   "citations": 95,
    "abstract": "Recently, there has been a surge in cognition research using non-avian reptile systems. As a diverse group of animals, non-avian reptiles [turtles, the tuatara, crocodylians, and squamates (lizards, snakes and amphisbaenids)] are good model systems for answering questions related to cognitive ecology, from the role of the environment on the brain, behaviour and learning, to how social and life-history factors correlate with learning ability. Furthermore, given their variable social structure and degree of sociality, studies on reptiles have shown that group living is not a pre-condition for social learning. Past research has demonstrated that non-avian reptiles are capable of more than just instinctive reactions and basic cognition. Despite their ability to provide answers to fundamental questions in cognitive ecology, and a growing literature, there have been no recent systematic syntheses of research in this group. Here, we systematically, and comprehensively review studies on reptile learning. We identify 92 new studies investigating learning in reptiles not included in previous reviews on this topic - affording a unique opportunity to provide a more in-depth synthesis of existing work, its taxonomic distribution, the types of cognitive domains tested and methodologies that have been used. Our review therefore provides a major update on our current state of knowledge and ties the collective evidence together under nine umbrella research areas: (i) habituation of behaviour, (ii) animal training through conditioning, (iii) avoiding aversive stimuli, (iv) spatial learning and memory, (v) learning during foraging, (vi) quality and quantity discrimination, (vii) responding to change, (viii) solving novel problems, and (ix) social learning. Importantly, we identify knowledge gaps and propose themes which offer important future research opportunities including how cognitive ability might influence fitness and survival, testing cognition in ecologically relevant situations, comparing cognition in invasive and non-invasive populations of species, and social learning. To move the field forward, it will be immensely important to build upon the descriptive approach of testing whether a species can learn a task with experimental studies elucidating causal reasons for cognitive variation within and among species. With the appropriate methodology, this young but rapidly growing field of research should advance greatly in the coming years providing significant opportunities for addressing general questions in cognitive ecology and beyond.",
    "preprintUrl": null,
    "altmetric": null
@@ -6011,7 +6011,7 @@
    "pages": "20170556",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5938558/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5938558/pdf/rsbl20170556.pdf",
    "url": "https://doi.org/10.1098/rsbl.2017.0556",
    "citations": 24,
    "abstract": "Stressful conditions experienced during early development can have deleterious effects on offspring morphology, physiology and behaviour. However, few studies have examined how developmental stress influences an individual's cognitive phenotype. Using a viviparous lizard, we show that the availability of food resources to a mother during gestation influences a key component of her offspring's cognitive phenotype: their decision-making. Offspring from females who experienced low resource availability during gestation did better in an anti-predatory task that relied on spatial associations to guide their decisions, whereas offspring from females who experienced high resource availability during gestation did better in a foraging task that relied on colour associations to inform their decisions. This shows that the prenatal environment can influence decision-making in animals, a cognitive trait with functional implications later in life.",
@@ -6975,7 +6975,7 @@
    "isOA": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3973267/pdf/rspb20133275.pdf",
    "url": "https://doi.org/10.1098/rspb.2013.3275",
-   "citations": 169,
+   "citations": 170,
    "abstract": "Understanding individual differences in cognitive performance is a major challenge to animal behaviour and cognition studies. We used the Eastern water skink (Eulamprus quoyii) to examine associations between exploration, boldness and individual variability in spatial learning, a dimension of lizard cognition with important bearing on fitness. We show that males perform better than females in a biologically relevant spatial learning task. This is the first evidence for sex differences in learning in a reptile, and we argue that it is probably owing to sex-specific selective pressures that may be widespread in lizards. Across the sexes, we found a clear association between boldness after a simulated predatory attack and the probability of learning the spatial task. In contrast to previous studies, we found a nonlinear association between boldness and learning: both 'bold' and 'shy' behavioural types were more successful learners than intermediate males. Our results do not fit with recent predictions suggesting that individual differences in learning may be linked with behavioural types via high-low-risk/reward trade-offs. We suggest the possibility that differences in spatial cognitive performance may arise in lizards as a consequence of the distinct environmental variability and complexity experienced by individuals as a result of their sex and social tactics.",
    "preprintUrl": null,
    "altmetric": null
@@ -7222,7 +7222,7 @@
    "isOA": true,
    "oaUrl": "https://openresearch-repository.anu.edu.au/bitstreams/2cefba66-67ca-4f42-aa21-0ad4eb061d20/download",
    "url": "https://doi.org/10.1086/673535",
-   "citations": 48,
+   "citations": 49,
    "abstract": "Alternative reproductive tactics (ARTs) are predicted to be the result of disruptive correlational selection on suites of morphological, physiological, and behavioral traits. ARTs are most obvious when they occur in discrete morphs with concomitant behavioral tactics. However, ARTs driven by behavior in species lacking obvious phenotypic differences are rarely documented and poorly understood. We quantified selection acting on phenotypic traits predicted to characterize ARTs by observing marked lizards in six seminatural populations. We quantified reproductive fitness for each male using six microsatellite DNA loci from 226 offspring born to 56 females. Candidate models containing directional and correlational selection gradients were equally supported. As predicted, large males with large home ranges and large males that were observed frequently had the highest reproductive success. We also found evidence that large males that moved little but that were observed frequently and large males that moved frequently but that were observed little were predicted to have high fitness. Model predictions support our verbal hypothesis regarding the phenotypes characterizing ARTs and suggest that large males may be adopting subtly different tactics to acquire paternity. Our results suggest that disruptive correlational selection between behavioral traits may drive the evolution of ARTs in \"cryptic\" systems that lack overt polymorphisms.",
    "preprintUrl": null,
    "altmetric": null
