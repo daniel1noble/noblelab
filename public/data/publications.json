@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -916,7 +916,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/1365-2435.70031",
    "url": "https://doi.org/10.1111/1365-2435.70031",
-   "citations": 29,
+   "citations": 30,
    "abstract": "Climate change causes warmer and more variable temperatures globally, impacting physiological rates and function in ectothermic animals. Acclimation of physiological rates can help maintain function. However, it is unresolved how variance in physiological rates changes with temperature despite its potential ecological and evolutionary importance. We developed new effect sizes that capture how both the mean and variation in physiological rates change across temperature (based on the temperature coefficient, ) and used them to test how acclimation and acute thermal responses vary across aquatic and terrestrial ectotherms using meta‐analysis (>1900 effects from 226 species). Comparing both the magnitude of acclimation and changes in variation side‐by‐side provides unique opportunities for evaluating the importance of plasticity and selection under climate change. We show that variance in physiological rates increases at higher temperatures, but that the magnitude of change depends on habitat. Freshwater and marine ectotherms are capable of acclimation and have the greatest increase in variance. In contrast, terrestrial ectotherms have reduced acclimation abilities and smaller increases in physiological rate. Simulations suggest that these patterns may result from differences in among‐individual variation in thermal breadth and optima of performance curves across habitats. Our results highlight the greater vulnerability of terrestrial ectotherms to climate change because of both a lack of acclimation capacity and a limited increase in variance that may provide less raw material for evolutionary adaptation. Considering both acclimation capacity and variance in physiological rates side‐by‐side is therefore important for understanding how climate change will impact populations. Read the free Plain Language Summary for this article on the Journal blog.",
    "preprintUrl": null,
    "altmetric": null
@@ -1040,7 +1040,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1098/rstb.2024.0138",
    "url": "https://doi.org/10.1098/rstb.2024.0138",
-   "citations": 21,
+   "citations": 22,
    "abstract": "Conservation translocations are increasingly used in species' recovery. Their success often depends upon maintaining or restoring survival-relevant behaviour, which is socially learned in many animals. A lack of species- or population-appropriate learning can lead to the loss of adaptive behaviour, increasing the likelihood of negative human interactions and compromising animals' ability to migrate, exploit resources, avoid predators, integrate into wild populations, reproduce and survive. When applied well, behavioural tools can address deficiencies in socially learned behaviours and boost survival. However, their use has been uneven between species and translocation programmes, and behaviour commonly contributes to translocation failure. Critically, current international guidance (e.g. the International Union for Conservation of Nature's translocation guidelines) does not directly discuss social learning or its facilitation. We argue that linking knowledge about social learning to appropriate translocation strategies will enhance guidance and direct future research. We offer a framework for incorporating animal social learning into translocation planning, implementation, monitoring and evaluation across wild and captive settings. Our recommendations consider barriers practitioners face in contending with logistics, time constraints and intervention cost. We emphasize that stronger links between researchers, translocation practitioners and wildlife agencies would increase support for social learning research, and improve the perceived relevance and feasibility of facilitating social learning. This article is part of the theme issue 'Animal culture: conservation in a changing world'.",
    "preprintUrl": null,
    "altmetric": null
@@ -1087,7 +1087,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.70095",
    "url": "https://doi.org/10.1111/1365-2656.70095",
-   "citations": 18,
+   "citations": 19,
    "abstract": "Climate change and human activities are elevating the level and variability of salinity in freshwater ecosystems. Consequently, many aquatic species now experience more extreme developmental environments. Resultant shifts in developmental trajectories could change key life-history traits that persist into adulthood. The 'silver spoon' hypothesis posits that favourable developmental conditions lead to faster growth, earlier maturation and greater reproductive success. In contrast, the 'predictable adaptive response' hypothesis suggests that faster growth and earlier reproduction should be selected for under stressful developmental conditions because stress provides cues about a higher risk of mortality in future environments. To understand life-history responses to salinity during development, we reared a global pest, mosquitofish (Gambusia holbrooki), from birth in either freshwater control (0‰), stable-saline (10‰), or fluctuating-saline environments (0‰-20‰; mean = 10‰) until maturation. We then monitored their performance in early and late adulthood in a common garden setting. Fish in fluctuating salinity grew more slowly and had a reduced reproductive output (lower sperm count, smaller eggs) than those in stable elevated salinity. These differences are consistent with a more stable environment providing a 'silver spoon' effect. Conversely, fish in stable elevated salinity grew faster and matured earlier than those in freshwater, supporting a 'predictive adaptive response' whereby salinity is a stressor triggering faster development and accelerates reproduction. In addition, fluctuations in salinity altered the effect of higher salinity on self-maintenance. Stable elevated salinity caused a decrease in male telomere length and female gut length, but fluctuating salinity caused an increase in female gut length. Our results suggest that fluctuating versus stable salinity during development leads to distinct fish life histories. The effect sizes for some traits differed significantly between males and females, suggesting sex-specific responses to climate fluctuations.",
    "preprintUrl": "https://doi.org/10.1101/2024.02.01.578515",
    "altmetric": null
@@ -1711,6 +1711,43 @@
    "altmetric": null
   },
   {
+   "id": "10.1002/oik.11172",
+   "doi": "10.1002/oik.11172",
+   "title": "Do environmental fluctuations during development affect trait variation? An experimental test with salinity",
+   "authors": [
+    {
+     "name": "Meng‐Han Joseph Chung",
+     "orcid": "https://orcid.org/0000-0001-9214-1190",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Michael D. Jennions",
+     "orcid": "https://orcid.org/0000-0001-9221-2788",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Meng‐Han Joseph Chung, Daniel W. A. Noble, Michael D. Jennions",
+   "journal": "Oikos",
+   "year": 2025,
+   "date": "2025-06-02",
+   "volume": "2025",
+   "issue": "9",
+   "pages": "e11172",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11172",
+   "url": "https://doi.org/10.1002/oik.11172",
+   "citations": 5,
+   "abstract": "Human‐induced climate change is a driver of extinction, with extreme events occurring more frequently. It increases both the amount and fluctuations in environmental stress that organisms experience. In such environments, greater intra‐specific trait variation creates more potential for adaptation through natural selection. Many studies focus on changes in trait means between novel and historic environments but overlook changes in trait variation. Here we tested how salinisation – which currently affects 20–50% of freshwaters worldwide – alters trait variation in a freshwater fish, Gambusia holbrooki. We reared newborn fish in freshwater, stable‐salinity or fluctuating‐salinity water until maturation, and then compared variation in fitness‐related traits in each sex during early and late adulthood. Salinisation had stronger effects on young virgin adults than older mated adults, with sex‐specific impacts (female: gut development; male: age at maturity and body size). When we accounted for the mean trait value in each environment, salinisation also affected relative variation (i.e. the coefficient of variation) in female fecundity (egg size, offspring number). Notably, the fluctuating‐salinity treatment did not magnify the effect of the stable‐salinity treatment on trait variation but sometimes reversed its effect. Our findings suggest that researchers should pay closer attention to fluctuating environmental stressors, as they can differ from stable stressors in how they affect between‐individual variation in trait expression.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1111/ele.70258",
    "doi": "10.1111/ele.70258",
    "title": "Temperature Variability Has Limited Effects on Phenotypic Plasticity in Ectotherms—A Meta‐Analysis",
@@ -1775,43 +1812,6 @@
    "citations": 4,
    "abstract": "Phenotypic plasticity can lead to compensation for potentially adverse effects of variation in the thermal environment so it is important to understand the impacts of changes in mean and fluctuations in temperature on plastic responses. Here we establish the current state of knowledge of how thermal variability influences the expression of phenotypic plasticity in ectothermic animals. Our quantitative synthesis of 46 studies compares the effects of constant and fluctuating temperatures with the same mean on plasticity in different traits, across different ecosystems (terrestrial and aquatic) and between types of phenotypic plasticity (acclimation and developmental plasticity). We found that 98% of studies implemented diel temperature fluctuations and most data were derived from invertebrates. We show that plasticity does not differ between constant and fluctuating environments except for weak effects on developmental time. We conclude that plasticity is more likely to be driven by changes in longer-term mean temperatures.",
    "preprintUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
-   "altmetric": null
-  },
-  {
-   "id": "10.1002/oik.11172",
-   "doi": "10.1002/oik.11172",
-   "title": "Do environmental fluctuations during development affect trait variation? An experimental test with salinity",
-   "authors": [
-    {
-     "name": "Meng‐Han Joseph Chung",
-     "orcid": "https://orcid.org/0000-0001-9214-1190",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Michael D. Jennions",
-     "orcid": "https://orcid.org/0000-0001-9221-2788",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Meng‐Han Joseph Chung, Daniel W. A. Noble, Michael D. Jennions",
-   "journal": "Oikos",
-   "year": 2025,
-   "date": "2025-06-02",
-   "volume": "2025",
-   "issue": "9",
-   "pages": "e11172",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11172",
-   "url": "https://doi.org/10.1002/oik.11172",
-   "citations": 4,
-   "abstract": "Human‐induced climate change is a driver of extinction, with extreme events occurring more frequently. It increases both the amount and fluctuations in environmental stress that organisms experience. In such environments, greater intra‐specific trait variation creates more potential for adaptation through natural selection. Many studies focus on changes in trait means between novel and historic environments but overlook changes in trait variation. Here we tested how salinisation – which currently affects 20–50% of freshwaters worldwide – alters trait variation in a freshwater fish, Gambusia holbrooki. We reared newborn fish in freshwater, stable‐salinity or fluctuating‐salinity water until maturation, and then compared variation in fitness‐related traits in each sex during early and late adulthood. Salinisation had stronger effects on young virgin adults than older mated adults, with sex‐specific impacts (female: gut development; male: age at maturity and body size). When we accounted for the mean trait value in each environment, salinisation also affected relative variation (i.e. the coefficient of variation) in female fecundity (egg size, offspring number). Notably, the fluctuating‐salinity treatment did not magnify the effect of the stable‐salinity treatment on trait variation but sometimes reversed its effect. Our findings suggest that researchers should pay closer attention to fluctuating environmental stressors, as they can differ from stable stressors in how they affect between‐individual variation in trait expression.",
-   "preprintUrl": null,
    "altmetric": null
   },
   {
@@ -2275,58 +2275,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1111/2041-210x.14377",
-   "doi": "10.1111/2041-210x.14377",
-   "title": "Robust point and variance estimation for meta‐analyses with selective reporting and dependent effect sizes",
-   "authors": [
-    {
-     "name": "Yefeng Yang",
-     "orcid": "https://orcid.org/0000-0002-8610-4016",
-     "isSelf": false
-    },
-    {
-     "name": "Malgorzata Lagisz",
-     "orcid": "https://orcid.org/0000-0002-3993-6127",
-     "isSelf": false
-    },
-    {
-     "name": "Coralie Williams",
-     "orcid": "https://orcid.org/0000-0003-1312-4953",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Jinming Pan",
-     "orcid": "https://orcid.org/0000-0003-0228-4564",
-     "isSelf": false
-    },
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": "https://orcid.org/0000-0002-7765-5182",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Yefeng Yang, Malgorzata Lagisz, Coralie Williams, Daniel W. A. Noble, Jinming Pan, Shinichi Nakagawa",
-   "journal": "Methods in Ecology and Evolution",
-   "year": 2024,
-   "date": "2024-07-09",
-   "volume": "15",
-   "issue": "9",
-   "pages": "1593-1610",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://doi.org/10.1111/2041-210x.14377",
-   "url": "https://doi.org/10.1111/2041-210x.14377",
-   "citations": 36,
-   "abstract": "Meta‐analysis produces a quantitative synthesis of evidence‐based knowledge, shaping not only research trends but also policies and practices in biology. However, two statistical issues, selective reporting and statistical dependence, can severely distort meta‐analytic parameter estimation and inference. Here, we re‐analyse 448 meta‐analyses to demonstrate a new two‐step procedure to deal with two common challenges in biological meta‐analyses that often occur simultaneously: publication bias and non‐independence. First, we employ bias‐robust weighting schemes under the generalized least square estimator to obtain average effect sizes that are more robust to selective reporting. We then use cluster‐robust variance estimation to account for statistical dependence, reducing bias in estimating standard errors and ensuring valid statistical inference. The first step of our approach demonstrates comparable performance in estimating average effect sizes to the existing publication‐bias adjustment methods in the presence of selective reporting. This equivalence holds across two publication bias selection processes. The second step achieves estimates of standard errors consistent with the multilevel meta‐analytic model, a benchmark method with adequate control of Type I error rates for multiple, statistically dependent effect sizes. Re‐analyses of 448 meta‐analyses show that ignoring these two issues tends to overestimate effect sizes by an average of 110% and underestimate standard errors by 120%. To facilitate implementation, we have developed a website including a step‐by‐step tutorial. Complementing current meta‐analytic workflows with the proposed method as a sensitivity analysis can facilitate a transition to a more robust approach in quantitative evidence synthesis.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1111/ele.14511",
    "doi": "10.1111/ele.14511",
    "title": "The Effect of Temperature Variability on Biological Responses of Ectothermic Animals—A Meta‐Analysis",
@@ -2388,8 +2336,60 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14511",
    "url": "https://doi.org/10.1111/ele.14511",
-   "citations": 35,
+   "citations": 37,
    "abstract": "Climate change is altering temperature means and variation, and both need to be considered in predictions underpinning conservation. However, there is no consensus in the literature regarding the effects of temperature fluctuations on biological functions. Fluctuations may affect biological responses because of inequalities from non-linear responses, endocrine regulation or exposure to damaging temperatures. Here we establish the current state of knowledge of how temperature fluctuations impact biological responses within individuals and populations compared to constant temperatures with the same mean. We conducted a meta-analysis of 143 studies on ectothermic animals (1492 effect sizes, 118 species). In this study, 89% of effect sizes were derived from diel cycles, but there were no significant differences between diel cycles and shorter (<8 h) or longer (>48 h) cycles in their effect on biological responses. We show that temperature fluctuations have little effect overall on trait mean and variance. Nonetheless, temperature fluctuations can be stressful: fluctuations increased 'gene expression' in aquatic animals, which was driven mainly by increased hsp70. Fluctuating temperatures also decreased longevity, and increased amplitudes had negative effects on population responses in aquatic organisms. We conclude that mean temperatures and extreme events such as heat waves are important to consider, but regular (particularly diel) temperature fluctuations are less so.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1111/2041-210x.14377",
+   "doi": "10.1111/2041-210x.14377",
+   "title": "Robust point and variance estimation for meta‐analyses with selective reporting and dependent effect sizes",
+   "authors": [
+    {
+     "name": "Yefeng Yang",
+     "orcid": "https://orcid.org/0000-0002-8610-4016",
+     "isSelf": false
+    },
+    {
+     "name": "Malgorzata Lagisz",
+     "orcid": "https://orcid.org/0000-0002-3993-6127",
+     "isSelf": false
+    },
+    {
+     "name": "Coralie Williams",
+     "orcid": "https://orcid.org/0000-0003-1312-4953",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Jinming Pan",
+     "orcid": "https://orcid.org/0000-0003-0228-4564",
+     "isSelf": false
+    },
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": "https://orcid.org/0000-0002-7765-5182",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Yefeng Yang, Malgorzata Lagisz, Coralie Williams, Daniel W. A. Noble, Jinming Pan, Shinichi Nakagawa",
+   "journal": "Methods in Ecology and Evolution",
+   "year": 2024,
+   "date": "2024-07-09",
+   "volume": "15",
+   "issue": "9",
+   "pages": "1593-1610",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://doi.org/10.1111/2041-210x.14377",
+   "url": "https://doi.org/10.1111/2041-210x.14377",
+   "citations": 36,
+   "abstract": "Meta‐analysis produces a quantitative synthesis of evidence‐based knowledge, shaping not only research trends but also policies and practices in biology. However, two statistical issues, selective reporting and statistical dependence, can severely distort meta‐analytic parameter estimation and inference. Here, we re‐analyse 448 meta‐analyses to demonstrate a new two‐step procedure to deal with two common challenges in biological meta‐analyses that often occur simultaneously: publication bias and non‐independence. First, we employ bias‐robust weighting schemes under the generalized least square estimator to obtain average effect sizes that are more robust to selective reporting. We then use cluster‐robust variance estimation to account for statistical dependence, reducing bias in estimating standard errors and ensuring valid statistical inference. The first step of our approach demonstrates comparable performance in estimating average effect sizes to the existing publication‐bias adjustment methods in the presence of selective reporting. This equivalence holds across two publication bias selection processes. The second step achieves estimates of standard errors consistent with the multilevel meta‐analytic model, a benchmark method with adequate control of Type I error rates for multiple, statistically dependent effect sizes. Re‐analyses of 448 meta‐analyses show that ignoring these two issues tends to overestimate effect sizes by an average of 110% and underestimate standard errors by 120%. To facilitate implementation, we have developed a website including a step‐by‐step tutorial. Complementing current meta‐analytic workflows with the proposed method as a sensitivity analysis can facilitate a transition to a more robust approach in quantitative evidence synthesis.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -2899,7 +2899,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14152",
    "url": "https://doi.org/10.1111/2041-210x.14152",
-   "citations": 249,
+   "citations": 253,
    "abstract": "Although meta‐analysis has become an essential tool in ecology and evolution, reporting of meta‐analytic results can still be much improved. To aid this, we have introduced the orchard plot, which presents not only overall estimates and their confidence intervals, but also shows corresponding heterogeneity (as prediction intervals) and individual effect sizes. Here, we have added significant enhancements by integrating many new functionalities into orchaRd 2.0. This updated version allows the visualisation of heteroscedasticity (different variances across levels of a categorical moderator), marginal estimates (e.g. marginalising out effects other than the one visualised), conditional estimates (i.e. estimates of different groups conditioned upon specific values of a continuous variable) and visualisations of all types of interactions between two categorical/continuous moderators. orchaRd 2.0 has additional functions which calculate key statistics from multilevel meta‐analytic models such as I 2 and R 2. Importantly, orchaRd 2.0 contributes to better reporting by complying with PRISMA‐EcoEvo (preferred reporting items for systematic reviews and meta‐analyses in ecology and evolution). Taken together, orchaRd 2.0 can improve the presentation of meta‐analytic results and facilitate the exploration of previously neglected patterns. In addition, as a part of a literature survey, we found that graphical packages are rarely cited (~3%). We plea that researchers credit developers and maintainers of graphical packages, for example, by citations in a figure legend, acknowledging the use of relevant packages.",
    "preprintUrl": null,
    "altmetric": null
@@ -2966,7 +2966,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/counter/pdf/10.1186/s12915-022-01485-y",
    "url": "https://doi.org/10.1186/s12915-022-01485-y",
-   "citations": 122,
+   "citations": 123,
    "abstract": "Collaborative efforts to directly replicate empirical studies in the medical and social sciences have revealed alarmingly low rates of replicability, a phenomenon dubbed the 'replication crisis'. Poor replicability has spurred cultural changes targeted at improving reliability in these disciplines. Given the absence of equivalent replication projects in ecology and evolutionary biology, two inter-related indicators offer the opportunity to retrospectively assess replicability: publication bias and statistical power. This registered report assesses the prevalence and severity of small-study (i.e., smaller studies reporting larger effect sizes) and decline effects (i.e., effect sizes decreasing over time) across ecology and evolutionary biology using 87 meta-analyses comprising 4,250 primary studies and 17,638 effect sizes. Further, we estimate how publication bias might distort the estimation of effect sizes, statistical power, and errors in magnitude (Type M or exaggeration ratio) and sign (Type S). We show strong evidence for the pervasiveness of both small-study and decline effects in ecology and evolution. There was widespread prevalence of publication bias that resulted in meta-analytic means being over-estimated by (at least) 0.12 standard deviations. The prevalence of publication bias distorted confidence in meta-analytic results, with 66% of initially statistically significant meta-analytic means becoming non-significant after correcting for publication bias. Ecological and evolutionary studies consistently had low statistical power (15%) with a 4-fold exaggeration of effects on average (Type M error rates = 4.4). Notably, publication bias reduced power from 23% to 15% and increased type M error rates from 2.7 to 4.4 because it creates a non-random sample of effect size evidence. The sign errors of effect sizes (Type S error) increased from 5% to 8% because of publication bias. Our research provides clear evidence that many published ecological and evolutionary findings are inflated. Our results highlight the importance of designing high-power empirical studies (e.g., via collaborative team science), promoting and encouraging replication studies, testing and correcting for publication bias in meta-analyses, and adopting open and transparent research practices, such as (pre)registration, data- and code-sharing, and transparent reporting.",
    "preprintUrl": null,
    "altmetric": null
@@ -3083,7 +3083,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad038/53940395/qrad038.pdf",
    "url": "https://doi.org/10.1093/evlett/qrad038",
-   "citations": 115,
+   "citations": 117,
    "abstract": "Predicting if, when, and how populations can adapt to climate change constitutes one of the greatest challenges in science today. Here, we build from contributions to the special issue on evolutionary adaptation to climate change, a survey of its authors, and recent literature to explore the limits and opportunities for predicting adaptive responses to climate change. We outline what might be predictable now, in the future, and perhaps never even with our best efforts. More accurate predictions are expected for traits characterized by a well-understood mapping between genotypes and phenotypes and traits experiencing strong, direct selection due to climate change. A meta-analysis revealed an overall moderate trait heritability and evolvability in studies performed under future climate conditions but indicated no significant change between current and future climate conditions, suggesting neither more nor less genetic variation for adapting to future climates. Predicting population persistence and evolutionary rescue remains uncertain, especially for the many species without sufficient ecological data. Still, when polled, authors contributing to this special issue were relatively optimistic about our ability to predict future evolutionary responses to climate change. Predictions will improve as we expand efforts to understand diverse organisms, their ecology, and their adaptive potential. Advancements in functional genomic resources, especially their extension to non-model species and the union of evolutionary experiments and \"omics,\" should also enhance predictions. Although predicting evolutionary responses to climate change remains challenging, even small advances will reduce the substantial uncertainties surrounding future evolutionary responses to climate change.",
    "preprintUrl": null,
    "altmetric": null
@@ -3230,6 +3230,48 @@
    "altmetric": null
   },
   {
+   "id": "10.1016/j.biocon.2023.110214",
+   "doi": "10.1016/j.biocon.2023.110214",
+   "title": "Baiting in conservation and pest management: A systematic review of its global applications in a changing world",
+   "authors": [
+    {
+     "name": "Patrick L. Taggart",
+     "orcid": "https://orcid.org/0000-0001-9523-0463",
+     "isSelf": false
+    },
+    {
+     "name": "Pip Taylor",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Kandarp K. Patel",
+     "orcid": "https://orcid.org/0000-0002-2894-0112",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W.A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Patrick L. Taggart, Pip Taylor, Kandarp K. Patel, Daniel W.A. Noble",
+   "journal": "Biological Conservation",
+   "year": 2023,
+   "date": "2023-08",
+   "volume": "284",
+   "issue": null,
+   "pages": "110214",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://www.sciencedirect.com/science/article/am/pii/S0006320723003154",
+   "url": "https://doi.org/10.1016/j.biocon.2023.110214",
+   "citations": 24,
+   "abstract": null,
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1002/jrsm.1663",
    "doi": "10.1002/jrsm.1663",
    "title": "Advice for improving the reproducibility of data extraction in meta‐analysis",
@@ -3273,48 +3315,6 @@
    "url": "https://doi.org/10.1002/jrsm.1663",
    "citations": 23,
    "abstract": "Extracting data from studies is the norm in meta-analyses, enabling researchers to generate effect sizes when raw data are otherwise not available. While there has been a general push for increased reproducibility in meta-analysis, the transparency and reproducibility of the data extraction phase is still lagging behind. Unfortunately, there is little guidance of how to make this process more transparent and shareable. To address this, we provide several steps to help increase the reproducibility of data extraction in meta-analysis. We also provide suggestions of R software that can further help with reproducible data policies: the shinyDigitise and juicr packages. Adopting the guiding principles listed here and using the appropriate software will provide a more transparent form of data extraction in meta-analyses.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1016/j.biocon.2023.110214",
-   "doi": "10.1016/j.biocon.2023.110214",
-   "title": "Baiting in conservation and pest management: A systematic review of its global applications in a changing world",
-   "authors": [
-    {
-     "name": "Patrick L. Taggart",
-     "orcid": "https://orcid.org/0000-0001-9523-0463",
-     "isSelf": false
-    },
-    {
-     "name": "Pip Taylor",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Kandarp K. Patel",
-     "orcid": "https://orcid.org/0000-0002-2894-0112",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W.A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Patrick L. Taggart, Pip Taylor, Kandarp K. Patel, Daniel W.A. Noble",
-   "journal": "Biological Conservation",
-   "year": 2023,
-   "date": "2023-08",
-   "volume": "284",
-   "issue": null,
-   "pages": "110214",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://www.sciencedirect.com/science/article/am/pii/S0006320723003154",
-   "url": "https://doi.org/10.1016/j.biocon.2023.110214",
-   "citations": 23,
-   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -3521,7 +3521,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.14083",
    "url": "https://doi.org/10.1111/ele.14083",
-   "citations": 183,
+   "citations": 185,
    "abstract": "Understanding the factors affecting thermal tolerance is crucial for predicting the impact climate change will have on ectotherms. However, the role developmental plasticity plays in allowing populations to cope with thermal extremes is poorly understood. Here, we meta-analyse how thermal tolerance is initially and persistently impacted by early (embryonic and juvenile) thermal environments by using data from 150 experimental studies on 138 ectothermic species. Thermal tolerance only increased by 0.13°C per 1°C change in developmental temperature and substantial variation in plasticity (~36%) was the result of shared evolutionary history and species ecology. Aquatic ectotherms were more than three times as plastic as terrestrial ectotherms. Notably, embryos expressed weaker but more heterogenous plasticity than older life stages, with numerous responses appearing as non-adaptive. While developmental temperatures did not have persistent effects on thermal tolerance overall, persistent effects were vastly under-studied, and their direction and magnitude varied with ontogeny. Embryonic stages may represent a critical window of vulnerability to changing environments and we urge researchers to consider early life stages when assessing the climate vulnerability of ectotherms. Overall, our synthesis suggests that developmental changes in thermal tolerance rarely reach levels of perfect compensation and may provide limited benefit in changing environments.",
    "preprintUrl": "https://doi.org/10.22541/au.164573834.49438532/v1",
    "altmetric": null
@@ -3573,7 +3573,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 139,
+   "citations": 140,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -3853,7 +3853,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.9511",
    "url": "https://doi.org/10.1002/ece3.9511",
-   "citations": 12,
+   "citations": 13,
    "abstract": "The obesity epidemic, largely driven by the accessibility of ultra-processed high-energy foods, is one of the most pressing public health challenges of the 21st century. Consequently, there is increasing concern about the impacts of diet-induced obesity on behavior and cognition. While research on this matter continues, to date, no study has explicitly investigated the effect of obesogenic diet on variance and covariance (correlation) in behavioral traits. Here, we examined how an obesogenic versus control diet impacts means and (co-)variances of traits associated with body condition, behavior, and cognition in a laboratory population of ~160 adult zebrafish (Danio rerio). Overall, an obesogenic diet increased variation in several zebrafish traits. Zebrafish on an obesogenic diet were significantly heavier and displayed higher body weight variability; fasting blood glucose levels were similar between control and treatment zebrafish. During behavioral assays, zebrafish on the obesogenic diet displayed more exploratory behavior and were less reactive to video stimuli with conspecifics during a personality test, but these significant differences were sex-specific. Zebrafish on an obesogenic diet also displayed repeatable responses in aversive learning tests whereas control zebrafish did not, suggesting an obesogenic diet resulted in more consistent, yet impaired, behavioral responses. Where behavioral syndromes existed (inter-class correlations between personality traits), they did not differ between obesogenic and control zebrafish groups. By integrating a multifaceted, holistic approach that incorporates components of (co-)variances, future studies will greatly benefit by quantifying neglected dimensions of obesogenic diets on behavioral changes.",
    "preprintUrl": null,
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 939,
+   "citations": 951,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 543,
+   "citations": 550,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4240,7 +4240,7 @@
    "isOA": true,
    "oaUrl": "https://ecoevorxiv.org/repository/object/4286/download/8572/",
    "url": "https://doi.org/10.1111/2041-210x.13755",
-   "citations": 120,
+   "citations": 122,
    "abstract": "Organisms use labile traits to respond to different conditions over short time‐scales. When a population experiences the same conditions, we might expect all individuals to adjust their trait expression to the same, optimal, value, thereby minimising phenotypic variation. Instead, variation abounds. Individuals substantially differ not only from each other, but also from their former selves, with the expression of labile traits varying both predictably and unpredictably over time. A powerful tool for studying the evolution of phenotypic variation in labile traits is the mixed model. Here, we review how mixed models are used to quantify individual differences in both means and variability, and their between‐individual correlations. Individuals can differ in their average phenotypes (e.g. behavioural personalities), their variability (known as ‘predictability’ or intra‐individual variability), and their plastic response to different contexts. We provide detailed descriptions and resources for simultaneously modelling individual differences in averages, plasticity and predictability. Empiricists can use these methods to quantify how traits covary across individuals and test theoretical ideas about phenotypic integration. These methods can be extended to incorporate plastic changes in predictability (termed ‘stochastic malleability’). Overall, we showcase the unfulfilled potential of existing statistical tools to test more holistic and nuanced questions about the evolution, function, and maintenance of phenotypic variation, for any trait that is repeatedly expressed.",
    "preprintUrl": null,
    "altmetric": null
@@ -4836,7 +4836,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/epqa7",
    "url": "https://doi.org/10.1002/jrsm.1424",
-   "citations": 240,
+   "citations": 243,
    "abstract": "“Classic” forest plots show the effect sizes from individual studies and the aggregate effect from a meta‐analysis. However, in ecology and evolution, meta‐analyses routinely contain over 100 effect sizes, making the classic forest plot of limited use. We surveyed 102 meta‐analyses in ecology and evolution, finding that only 11% use the classic forest plot. Instead, most used a “forest‐like plot,” showing point estimates (with 95% confidence intervals [CIs]) from a series of subgroups or categories in a meta‐regression. We propose a modification of the forest‐like plot, which we name the “orchard plot.” Orchard plots, in addition to showing overall mean effects and CIs from meta‐analyses/regressions, also include 95% prediction intervals (PIs), and the individual effect sizes scaled by their precision. The PI allows the user and reader to see the range in which an effect size from a future study may be expected to fall. The PI, therefore, provides an intuitive interpretation of any heterogeneity in the data. Supplementing the PI, the inclusion of underlying effect sizes also allows the user to see any influential or outlying effect sizes. We showcase the orchard plot with example datasets from ecology and evolution, using the R package, orchard, including several functions for visualizing meta‐analytic data using forest‐plot derivatives. We consider the orchard plot as a variant on the classic forest plot, cultivated to the needs of meta‐analysts in ecology and evolution. Hopefully, the orchard plot will prove fruitful for visualizing large collections of heterogeneous effect sizes regardless of the field of study.",
    "preprintUrl": null,
    "altmetric": null
@@ -5029,7 +5029,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/esztp",
    "url": "https://doi.org/10.1111/brv.12658",
-   "citations": 95,
+   "citations": 96,
    "abstract": "Recently, there has been a surge in cognition research using non-avian reptile systems. As a diverse group of animals, non-avian reptiles [turtles, the tuatara, crocodylians, and squamates (lizards, snakes and amphisbaenids)] are good model systems for answering questions related to cognitive ecology, from the role of the environment on the brain, behaviour and learning, to how social and life-history factors correlate with learning ability. Furthermore, given their variable social structure and degree of sociality, studies on reptiles have shown that group living is not a pre-condition for social learning. Past research has demonstrated that non-avian reptiles are capable of more than just instinctive reactions and basic cognition. Despite their ability to provide answers to fundamental questions in cognitive ecology, and a growing literature, there have been no recent systematic syntheses of research in this group. Here, we systematically, and comprehensively review studies on reptile learning. We identify 92 new studies investigating learning in reptiles not included in previous reviews on this topic - affording a unique opportunity to provide a more in-depth synthesis of existing work, its taxonomic distribution, the types of cognitive domains tested and methodologies that have been used. Our review therefore provides a major update on our current state of knowledge and ties the collective evidence together under nine umbrella research areas: (i) habituation of behaviour, (ii) animal training through conditioning, (iii) avoiding aversive stimuli, (iv) spatial learning and memory, (v) learning during foraging, (vi) quality and quantity discrimination, (vii) responding to change, (viii) solving novel problems, and (ix) social learning. Importantly, we identify knowledge gaps and propose themes which offer important future research opportunities including how cognitive ability might influence fitness and survival, testing cognition in ecologically relevant situations, comparing cognition in invasive and non-invasive populations of species, and social learning. To move the field forward, it will be immensely important to build upon the descriptive approach of testing whether a species can learn a task with experimental studies elucidating causal reasons for cognitive variation within and among species. With the appropriate methodology, this young but rapidly growing field of research should advance greatly in the coming years providing significant opportunities for addressing general questions in cognitive ecology and beyond.",
    "preprintUrl": null,
    "altmetric": null
@@ -5081,7 +5081,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.13479",
    "url": "https://doi.org/10.1111/ele.13479",
-   "citations": 85,
+   "citations": 87,
    "abstract": "A recent meta-analysis concluded, 'transgenerational effects are widespread, strong and persistent'. We identify biases in the literature search, data and analyses, questioning that conclusion. Re-analyses indicate few studies actually tested transgenerational effects - making it challenging to disentangle condition-transfer from anticipatory parental effects, and providing little insight into the underlying mechanisms.",
    "preprintUrl": null,
    "altmetric": null
@@ -5313,7 +5313,7 @@
    "isOA": true,
    "oaUrl": "https://cris.maastrichtuniversity.nl/en/publications/3e6fe067-06aa-4553-940d-034840843635",
    "url": "https://doi.org/10.1038/s41559-020-1153-2",
-   "citations": 67,
+   "citations": 68,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -5348,7 +5348,7 @@
    "pages": "20200065",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7661456/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7661456/pdf/rstb20200065.pdf",
    "url": "https://doi.org/10.1098/rstb.2020.0065",
    "citations": 23,
    "abstract": "Two decades ago, von Schantz et al. (von Schantz T, Bensch S, Grahn M, Hasselquist D, Wittzell H. 1999 Good genes, oxidative stress and condition-dependent sexual signals. Proc. R. Soc. B 266, 1-12. (doi:10.1098/rspb.1999.0597)) united oxidative stress (OS) biology with sexual selection and life-history theory. This set the scene for analysis of how evolutionary trade-offs may be mediated by the increase in reactive molecules resulting from metabolic processes at reproduction. Despite 30 years of research on OS effects on infertility in humans, one research area that has been left behind in this integration of evolution and OS biology is postcopulatory sexual selection-this integration is long overdue. We review the basic mechanisms in OS biology, why mitochondria are the primary source of ROS and ATP production during oxidative metabolism, and why sperm, and its performance, is uniquely susceptible to OS. We also review how postcopulatory processes select for antioxidation in seminal fluids to counter OS and the implications of the net outcome of these processes on sperm damage, sperm storage, and female and oocyte manipulation of sperm metabolism and repair of DNA to enhance offspring fitness. This article is part of the theme issue 'Fifty years of sperm competition'.",
@@ -5454,7 +5454,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/ga2qz",
    "url": "https://doi.org/10.1016/j.tree.2018.11.007",
-   "citations": 291,
+   "citations": 292,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -5649,7 +5649,7 @@
    "isOA": true,
    "oaUrl": "https://besjournals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13118",
    "url": "https://doi.org/10.1111/2041-210x.13118",
-   "citations": 282,
+   "citations": 288,
    "abstract": "Research synthesis, such as comparative and meta‐analyses, requires the extraction of effect sizes from primary literature, which are commonly calculated from descriptive statistics. However, the exact values of such statistics are commonly hidden in figures. Extracting descriptive statistics from figures can be a slow process that is not easily reproducible. Additionally, current software lacks an ability to incorporate important metadata (e.g. sample sizes, treatment/variable names) about experiments and is not integrated with other software to streamline analysis pipelines. Here we present the r package metaDigitise which extracts descriptive statistics such as means, standard deviations and correlations from four plot types: (a) mean/error plots (e.g. bar graphs with standard errors), (b) box plots, (c) scatter plots and (d) histograms. metaDigitise is user‐friendly and easy to learn as it interactively guides the user through the data extraction process. Notably, it enables large‐scale extraction by automatically loading image files, letting the user stop processing, edit and add to the resulting data‐frame at any point. Digitised data can be easily re‐plotted and checked, facilitating reproducible data extraction from plots with little inter‐observer bias. We hope that by making the process of figure extraction more flexible and easy to conduct, it will improve the transparency and quality of meta‐analyses in the future.",
    "preprintUrl": null,
    "altmetric": null
@@ -5696,7 +5696,7 @@
    "isOA": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007%2Fs00265-018-2534-2.pdf",
    "url": "https://doi.org/10.1007/s00265-018-2534-2",
-   "citations": 130,
+   "citations": 131,
    "abstract": "The pace-of-life syndrome (POLS) hypothesis predicts that behavior and physiology covary with life history. Evidence for such covariation is contradictory, possibly because systematic sources of variation (e.g. sex) have been neglected. Sexes often experience different selection pressures leading to sex-specific allocation between reproduction and self-maintenance, facilitating divergence in life-history. Sex-specific differences in means and possibly variances may therefore play a key role in the POLS framework. We investigate whether sexes differ in means and variances along the fast-slow pace-of-life continuum for life history and physiological and behavioral traits. In addition, we test whether social and environmental characteristics such as breeding strategy, mating system, and study environment explain heterogeneity between the sexes. Using meta-analytic methods, we found that populations with a polygynous mating system or for studies conducted on wild populations, males had a faster pace-of-life for developmental life-history traits (e.g., growth rate), behavior, and physiology. In contrast, adult life-history traits (e.g., lifespan) were shifted towards faster pace-of-life in females, deviating from the other trait categories. Phenotypic variances were similar between the sexes across trait categories and were not affected by mating system or study environment. Breeding strategy did not influence sex differences in variances or means. We discuss our results in the light of sex-specific selection that might drive sex-specific differences in pace-of-life and ultimately POLS.",
    "preprintUrl": null,
    "altmetric": null
@@ -5956,7 +5956,7 @@
    "isOA": true,
    "oaUrl": "https://research-repository.st-andrews.ac.uk/bitstream/10023/16850/1/2018_Riley_etal_isolation_rearing_BES_accepted.pdf",
    "url": "https://doi.org/10.1007/s00265-017-2435-9",
-   "citations": 28,
+   "citations": 29,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -6061,6 +6061,58 @@
    "altmetric": null
   },
   {
+   "id": "10.3389/fevo.2018.00070",
+   "doi": "10.3389/fevo.2018.00070",
+   "title": "Evidence for Social Learning in a Family Living Lizard",
+   "authors": [
+    {
+     "name": "Martin J. Whiting",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Feng Xu",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Fonti Kar",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Julia L. Riley",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Richard W. Byrne",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": null,
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Martin J. Whiting, Feng Xu, Fonti Kar, Julia L. Riley, Richard W. Byrne, Daniel W. A. Noble",
+   "journal": "Frontiers in Ecology and Evolution",
+   "year": 2018,
+   "date": "2018-05-29",
+   "volume": "6",
+   "issue": null,
+   "pages": "70",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://www.frontiersin.org/articles/10.3389/fevo.2018.00070/pdf",
+   "url": "https://doi.org/10.3389/fevo.2018.00070",
+   "citations": 22,
+   "abstract": "Social learning is widespread among family living species, particularly mammals and birds with relatively high levels of social complexity and overt social interaction. However, the occurrence of social learning has never been documented in lizards with kin-based sociality, which have less obvious social interactions. We tested for social learning in Australian tree skinks (Egernia striolata), a species that commonly lives in family groups in the wild, using a two-step foraging task. Lizards were randomly allocated to either a social learning treatment or a control group and presented first with an instrumental task requiring the displacement of a lid, followed by an association task, consisting of two dishes with different colored lids. Prior to each task, lizards in the social learning treatment observed a trained demonstrator extract a food reward while the control also viewed a conspecific, but in the absence of the foraging task. The social learning treatment and control group solved the instrumental task at similar rates, but in the association task lizards in the social learning treatment made fewer errors and reached our learning criterion sooner. To the best of our knowledge, we present the first evidence for social learning in a lizard with kin-based sociality.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1093/beheco/ary122",
    "doi": "10.1093/beheco/ary122",
    "title": "Maternal presence facilitates plasticity in offspring behavior: insights into the evolution of parental care",
@@ -6113,54 +6165,44 @@
    "altmetric": null
   },
   {
-   "id": "10.3389/fevo.2018.00070",
-   "doi": "10.3389/fevo.2018.00070",
-   "title": "Evidence for Social Learning in a Family Living Lizard",
+   "id": "10.1007/s00442-018-4153-z",
+   "doi": "10.1007/s00442-018-4153-z",
+   "title": "Mate familiarity and social learning in a monogamous lizard",
    "authors": [
     {
-     "name": "Martin J. Whiting",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Feng Xu",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Fonti Kar",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Julia L. Riley",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Richard W. Byrne",
-     "orcid": null,
+     "name": "Kirke L. Munch",
+     "orcid": "https://orcid.org/0000-0003-2929-6805",
      "isSelf": false
     },
     {
      "name": "Daniel W. A. Noble",
      "orcid": null,
      "isSelf": true
+    },
+    {
+     "name": "Erik Wapstra",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Geoffrey M. While",
+     "orcid": null,
+     "isSelf": false
     }
    ],
-   "authorLine": "Martin J. Whiting, Feng Xu, Fonti Kar, Julia L. Riley, Richard W. Byrne, Daniel W. A. Noble",
-   "journal": "Frontiers in Ecology and Evolution",
+   "authorLine": "Kirke L. Munch, Daniel W. A. Noble, Erik Wapstra, Geoffrey M. While",
+   "journal": "Oecologia",
    "year": 2018,
-   "date": "2018-05-29",
-   "volume": "6",
-   "issue": null,
-   "pages": "70",
+   "date": "2018-05-08",
+   "volume": "188",
+   "issue": "1",
+   "pages": "1-10",
    "kind": "article",
    "isOA": true,
-   "oaUrl": "https://www.frontiersin.org/articles/10.3389/fevo.2018.00070/pdf",
-   "url": "https://doi.org/10.3389/fevo.2018.00070",
-   "citations": 20,
-   "abstract": "Social learning is widespread among family living species, particularly mammals and birds with relatively high levels of social complexity and overt social interaction. However, the occurrence of social learning has never been documented in lizards with kin-based sociality, which have less obvious social interactions. We tested for social learning in Australian tree skinks (Egernia striolata), a species that commonly lives in family groups in the wild, using a two-step foraging task. Lizards were randomly allocated to either a social learning treatment or a control group and presented first with an instrumental task requiring the displacement of a lid, followed by an association task, consisting of two dishes with different colored lids. Prior to each task, lizards in the social learning treatment observed a trained demonstrator extract a food reward while the control also viewed a conspecific, but in the absence of the foraging task. The social learning treatment and control group solved the instrumental task at similar rates, but in the association task lizards in the social learning treatment made fewer errors and reached our learning criterion sooner. To the best of our knowledge, we present the first evidence for social learning in a lizard with kin-based sociality.",
+   "oaUrl": "https://link.springer.com/content/pdf/10.1007/s00442-018-4153-z.pdf",
+   "url": "https://doi.org/10.1007/s00442-018-4153-z",
+   "citations": 16,
+   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -6223,48 +6265,6 @@
    "url": "https://doi.org/10.1093/beheco/ary007",
    "citations": 16,
    "abstract": "An animal’s social environment can be both dynamic and complex. Thus, social species often garner fitness benefits through being plastic in their social behavior. Yet, social plasticity can be constrained by an individual’s experience. We examined the influence of early social environment on social behavior in the tree skink (Egernia striolata), a family-living lizard. In the first phase of this study, we reared juveniles in 2 different social environments for 1.5 years: either in isolation or in unrelated pairs. We quantified each lizard’s sociability at 4-month intervals using a standardized laboratory assay and found that isolated lizards were more sociable, spending the assay closer to an adult female, than socially-reared lizards. In the second phase of this study (at the end of 1.5 years), we released all lizards into a semi-natural environment, observed their associations, and used social network analysis to quantify social behavior. During the initial 6 weeks post-release, we detected no differences in social behavior between rearing treatments. However, during the following 6 months differences emerged. Isolated lizards were more homogeneous in the strength of their associations than socially-reared lizards. Also, at first, isolated lizards associated more strongly than socially-reared lizards. Over time, isolated lizard associations became weaker and involved fewer lizards. In contrast, the level and number of associations of socially-reared lizards were stable over time. Our findings suggest that early experience influences tree skink social behavior but does not constrain social plasticity: isolation rearing did not limit their ability to respond to a novel social environment.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1007/s00442-018-4153-z",
-   "doi": "10.1007/s00442-018-4153-z",
-   "title": "Mate familiarity and social learning in a monogamous lizard",
-   "authors": [
-    {
-     "name": "Kirke L. Munch",
-     "orcid": "https://orcid.org/0000-0003-2929-6805",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Erik Wapstra",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Geoffrey M. While",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Kirke L. Munch, Daniel W. A. Noble, Erik Wapstra, Geoffrey M. While",
-   "journal": "Oecologia",
-   "year": 2018,
-   "date": "2018-05-08",
-   "volume": "188",
-   "issue": "1",
-   "pages": "1-10",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://link.springer.com/content/pdf/10.1007/s00442-018-4153-z.pdf",
-   "url": "https://doi.org/10.1007/s00442-018-4153-z",
-   "citations": 15,
-   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 652,
+   "citations": 659,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
@@ -6488,7 +6488,7 @@
    "isOA": true,
    "oaUrl": "http://handle.unsw.edu.au/1959.4/unsworks_45072",
    "url": "https://doi.org/10.1111/brv.12333",
-   "citations": 331,
+   "citations": 332,
    "abstract": "Early environments can profoundly influence an organism in ways that persist over its life. In reptiles, early thermal environments (nest temperatures) can impact offspring phenotype and survival in important ways, yet we still lack an understanding of whether general trends exist and the magnitude of impact. Understanding these patterns is important in predicting how climate change will affect reptile populations and the role of phenotypic plasticity in buffering populations. We compiled data from 175 reptile studies to examine, and quantify, the effect of incubation temperature on phenotype and survival. Using meta-analytic approaches (standardized mean difference between incubation treatments, Hedges' g), we show that across all trait types examined there is, on average, a moderate to large magnitude of effect of incubation temperatures (absolute effect: |g| = 0.75). Unsurprisingly, this influence was extremely large for incubation duration, as predicted, with warmer temperatures decreasing incubation time overall (g = -8.42). Other trait types, including behaviour, physiology, morphology, performance, and survival experienced reduced, but still mostly moderate to large effects, with particularly strong effects on survival. Moreover, the impact of incubation temperature persisted at least one-year post-hatching, suggesting that these effects have the potential to impact fitness in the long term. The magnitude of effect increased as the change in temperature increased (e.g. 6°C versus 2°C) in almost all cases, and tended to decrease when temperatures of the treatments fluctuated around a mean temperature compared to when they were constant. The effect also depended on the mid-temperature of the comparison, but not in consistent ways, with some traits experiencing the greatest effects at extreme temperatures, while others did not. The highly heterogeneous nature of the effects we observe, along with a large amount of unexplained variability, indicates that the shape of reaction norms between phenotype and temperature, along with ecological and/or experimental factors, are important when considering general patterns. Our analyses provide new insights into the effects of incubation environments on reptile phenotype and survival and allow general, albeit coarse, predictions for taxa experiencing warming nest temperatures under climatic change.",
    "preprintUrl": null,
    "altmetric": null
@@ -6530,7 +6530,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1111/mec.14031",
-   "citations": 293,
+   "citations": 295,
    "abstract": "Meta-analysis is an important tool for synthesizing research on a variety of topics in ecology and evolution, including molecular ecology, but can be susceptible to nonindependence. Nonindependence can affect two major interrelated components of a meta-analysis: (i) the calculation of effect size statistics and (ii) the estimation of overall meta-analytic estimates and their uncertainty. While some solutions to nonindependence exist at the statistical analysis stages, there is little advice on what to do when complex analyses are not possible, or when studies with nonindependent experimental designs exist in the data. Here we argue that exploring the effects of procedural decisions in a meta-analysis (e.g. inclusion of different quality data, choice of effect size) and statistical assumptions (e.g. assuming no phylogenetic covariance) using sensitivity analyses are extremely important in assessing the impact of nonindependence. Sensitivity analyses can provide greater confidence in results and highlight important limitations of empirical work (e.g. impact of study design on overall effects). Despite their importance, sensitivity analyses are seldom applied to problems of nonindependence. To encourage better practice for dealing with nonindependence in meta-analytic studies, we present accessible examples demonstrating the impact that ignoring nonindependence can have on meta-analytic estimates. We also provide pragmatic solutions for dealing with nonindependent study designs, and for analysing dependent effect sizes. Additionally, we offer reporting guidelines that will facilitate disclosure of the sources of nonindependence in meta-analyses, leading to greater transparency and more robust conclusions.",
    "preprintUrl": null,
    "altmetric": null
@@ -6640,43 +6640,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1007/s10071-017-1101-y",
-   "doi": "10.1007/s10071-017-1101-y",
-   "title": "Dominance and social information use in a lizard",
-   "authors": [
-    {
-     "name": "Fonti Kar",
-     "orcid": "https://orcid.org/0000-0002-2760-3974",
-     "isSelf": false
-    },
-    {
-     "name": "Martin J. Whiting",
-     "orcid": "https://orcid.org/0000-0002-4662-0227",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Fonti Kar, Martin J. Whiting, Daniel W. A. Noble",
-   "journal": "Animal Cognition",
-   "year": 2017,
-   "date": "2017-06-02",
-   "volume": "20",
-   "issue": "5",
-   "pages": "805-812",
-   "kind": "article",
-   "isOA": false,
-   "oaUrl": null,
-   "url": "https://doi.org/10.1007/s10071-017-1101-y",
-   "citations": 21,
-   "abstract": null,
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1098/rsbl.2017.0057",
    "doi": "10.1098/rsbl.2017.0057",
    "title": "Dietary restriction increases variability in longevity",
@@ -6718,8 +6681,45 @@
    "isOA": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5377042/pdf/rsbl20170057.pdf",
    "url": "https://doi.org/10.1098/rsbl.2017.0057",
-   "citations": 21,
+   "citations": 22,
    "abstract": "Nutritional environments, particularly those experienced during early life, are hypothesized to affect longevity. A recent cross-taxa meta-analysis found that, depending upon circumstance, average longevity may be increased or decreased by early-life dietary restriction. Unstudied are the effects of diet during development on among-individual variance in longevity. Here, we address this issue using emerging methods for meta-analysis of variance. We found that, in general, standard deviation (s.d.) in longevity is around 8% higher under early-life dietary restriction than a standard diet. The effects became especially profound when dietary insults were experienced prenatally (s.d. increased by 29%) and/or extended into adulthood (s.d. increased by 36.6%). Early-life dietary restriction may generate variance in longevity as a result of increased variance in resource acquisition or allocation, but the mechanisms underlying these largely overlooked patterns clearly warrant elucidation.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1007/s10071-017-1101-y",
+   "doi": "10.1007/s10071-017-1101-y",
+   "title": "Dominance and social information use in a lizard",
+   "authors": [
+    {
+     "name": "Fonti Kar",
+     "orcid": "https://orcid.org/0000-0002-2760-3974",
+     "isSelf": false
+    },
+    {
+     "name": "Martin J. Whiting",
+     "orcid": "https://orcid.org/0000-0002-4662-0227",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Fonti Kar, Martin J. Whiting, Daniel W. A. Noble",
+   "journal": "Animal Cognition",
+   "year": 2017,
+   "date": "2017-06-02",
+   "volume": "20",
+   "issue": "5",
+   "pages": "805-812",
+   "kind": "article",
+   "isOA": false,
+   "oaUrl": null,
+   "url": "https://doi.org/10.1007/s10071-017-1101-y",
+   "citations": 21,
+   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -6765,7 +6765,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/eep/article-pdf/2/1/dvv014/23747241/dvv014.pdf",
    "url": "https://doi.org/10.1093/eep/dvv014",
-   "citations": 170,
+   "citations": 171,
    "abstract": "Rapid environmental change is predicted to compromise population survival, and the resulting strong selective pressure can erode genetic variation, making evolutionary rescue unlikely. Non-genetic inheritance may provide a solution to this problem and help explain the current lack of fit between purely genetic evolutionary models and empirical data. We hypothesize that epigenetic modifications can facilitate evolutionary rescue through 'epigenetic buffering'. By facilitating the inheritance of novel phenotypic variants that are generated by environmental change-a strategy we call 'heritable bet hedging'-epigenetic modifications could maintain and increase the evolutionary potential of a population. This process may facilitate genetic adaptation by preserving existing genetic variation, releasing cryptic genetic variation and/or facilitating mutations in functional loci. Although we show that examples of non-genetic inheritance are often maladaptive in the short term, accounting for phenotypic variance and non-adaptive plasticity may reveal important evolutionary implications over longer time scales. We also discuss the possibility that maladaptive epigenetic responses may be due to 'epigenetic traps', whereby evolutionarily novel factors (e.g. endocrine disruptors) hack into the existing epigenetic machinery. We stress that more ecologically relevant work on transgenerational epigenetic inheritance is required. Researchers conducting studies on transgenerational environmental effects should report measures of phenotypic variance, so that the possibility of both bet hedging and heritable bet hedging can be assessed. Future empirical and theoretical work is required to assess the relative importance of genetic and epigenetic variation, and their interaction, for evolutionary rescue.",
    "preprintUrl": null,
    "altmetric": null
@@ -6807,7 +6807,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1007/s10071-016-1068-0",
-   "citations": 33,
+   "citations": 34,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -6933,7 +6933,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1111/bij.12610",
-   "citations": 16,
+   "citations": 17,
    "abstract": "Measures of physiological performance capacity, such as bite force, form the functional basis of sexual selection. Information about fighting ability may be conveyed through a structural feature such as a rostrum (i.e. horn) or a colour signal and thereby help reduce costly conflict. We quantified sexual dimorphism in key traits likely to be the targets of sexual selection in Tennent's leaf-nosed lizard (Ceratophora tennentii) from Sri Lanka, and examined their relationship to bite force and body condition. We found body length and bite force to be similar for males and females. However, head length was significantly greater in males and they had significantly more conspicuous throats and labials (chromatic contrast and luminance) than females. Males also had a proportionally larger rostrum, which we predicted could be an important source of information about male quality for both sexes. Rostrum length was correlated with throat chromatic contrast in males but not females. Nonetheless, the rostrum and aspects of coloration did not correlate with bite force or body condition as we predicted. We have no information on contest escalation in this species but if they rarely bite, as suggested by a lack of difference in bite force between males and females, then bite force and any associated signals would not be a target of selection. Finally, males and females had similar spectral reflectance of the mouth and tongue and both had a peak in the ultra-violet, and were conspicuous to birds. Lizards only gaped their mouths during capture and not when threatened by a potential predator (hand waving). We hypothesize that conspicuous mouth colour may act as a deimatic signal, startling a potential predator, although this will need careful experimental testing in the future.",
    "preprintUrl": null,
    "altmetric": null
@@ -6975,7 +6975,7 @@
    "isOA": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3973267/pdf/rspb20133275.pdf",
    "url": "https://doi.org/10.1098/rspb.2013.3275",
-   "citations": 170,
+   "citations": 172,
    "abstract": "Understanding individual differences in cognitive performance is a major challenge to animal behaviour and cognition studies. We used the Eastern water skink (Eulamprus quoyii) to examine associations between exploration, boldness and individual variability in spatial learning, a dimension of lizard cognition with important bearing on fitness. We show that males perform better than females in a biologically relevant spatial learning task. This is the first evidence for sex differences in learning in a reptile, and we argue that it is probably owing to sex-specific selective pressures that may be widespread in lizards. Across the sexes, we found a clear association between boldness after a simulated predatory attack and the probability of learning the spatial task. In contrast to previous studies, we found a nonlinear association between boldness and learning: both 'bold' and 'shy' behavioural types were more successful learners than intermediate males. Our results do not fit with recent predictions suggesting that individual differences in learning may be linked with behavioural types via high-low-risk/reward trade-offs. We suggest the possibility that differences in spatial cognitive performance may arise in lizards as a consequence of the distinct environmental variability and complexity experienced by individuals as a result of their sex and social tactics.",
    "preprintUrl": null,
    "altmetric": null
@@ -7012,7 +7012,7 @@
    "isOA": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126636/pdf/rsbl20140430.pdf",
    "url": "https://doi.org/10.1098/rsbl.2014.0430",
-   "citations": 102,
+   "citations": 103,
    "abstract": "Evidence of social learning, whereby the actions of an animal facilitate the acquisition of new information by another, is taxonomically biased towards mammals, especially primates, and birds. However, social learning need not be limited to group-living animals because species with less interaction can still benefit from learning about potential predators, food sources, rivals and mates. We trained male skinks (Eulamprus quoyii), a mostly solitary lizard from eastern Australia, in a two-step foraging task. Lizards belonging to 'young' and 'old' age classes were presented with a novel instrumental task (displacing a lid) and an association task (reward under blue lid). We did not find evidence for age-dependent learning of the instrumental task; however, young males in the presence of a demonstrator learnt the association task faster than young males without a demonstrator, whereas old males in both treatments had similar success rates. We present the first evidence of age-dependent social learning in a lizard and suggest that the use of social information for learning may be more widespread than previously believed.",
    "preprintUrl": null,
    "altmetric": null
@@ -7054,7 +7054,7 @@
    "isOA": true,
    "oaUrl": "https://researchers.mq.edu.au/en/publications/09c0a1fa-3e18-4a35-9eae-b33233e3ec8b",
    "url": "https://doi.org/10.1093/beheco/aru032",
-   "citations": 44,
+   "citations": 45,
    "abstract": "Evolutionary responses to selection require that traits have a heritable basis, yet maternal effects (the effect of a mother’s phenotype on her offspring’s phenotype) can have profound effects on evolutionary processes. It is therefore essential to understand how maternal effects contribute to phenotypic variation in offspring traits and test key assumptions of additive genetic variance in evolutionary models. We measured 5 traits linked to fitness in lizards (endurance, sprint speed, snout-vent length [SVL], mass, and growth rate) and estimated the contribution of additive genetic and maternal effects in explaining variation in these traits in the Eastern water skink (Eulamprus quoyii). We estimated parentage using 6 microsatellite DNA loci from lizards taking part in a mating experiment in large seminatural enclosures and used animal models to partition variance into additive genetic and maternal effects. We found that only endurance was significantly heritable (h2 = 0.37, 95% credible interval = 0.18–0.50), whereas all other traits were either strongly influenced by maternal effects (mass, sprint speed, SVL, and captive growth rate) or were influenced by environmental variability (wild growth rate). Our study disentangles the relative contributions of additive genetic and maternal effects in contributing to variation in offspring phenotypes and suggests that little additive genetic variance exists for traits often assumed to be heritable. Although the heritability of phenotypic traits is essential in evolutionary models, our results also highlight the important role maternal effects have in explaining variation in phenotypes.",
    "preprintUrl": null,
    "altmetric": null
@@ -7484,7 +7484,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1007/s10592-012-0315-4",
-   "citations": 20,
+   "citations": 21,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -7610,7 +7610,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1139/g06-152",
-   "citations": 195,
+   "citations": 196,
    "abstract": "To persist, unisexual and asexual eukaryotes must have reproductive modes that circumvent normal bisexual reproduction. Parthenogenesis, gynogenesis, and hybridogenesis are the modes that have generally been ascribed to various unisexuals. Unisexual Ambystoma are abundant around the Great Lakes region of North America, and have variously been described as having all 3 reproductive modes. Diploid and polyploid unisexuals have nuclear genomes that combine the haploid genomes of 2 to 4 distinct sexual species, but the mtDNA is unlike any of those 4 species and is similar to another species, Ambystoma barbouri. To obtain better resolution of the reproductive mode used by unisexual Ambystoma and to explore the relationship of A. barbouri to the unisexuals, we sequenced the mitochondrial control and highly variable intergenic spacer region of 48 ambystomatids, which included 28 unisexuals, representatives of the 4 sexual species and A. barbouri. The unisexuals have similar sequences over most of their range, and form a close sister group to A. barbouri, with an estimated time of divergence of 2.4-3.9 million years ago. Individuals from the Lake Erie Islands (Kelleys, Pelee, North Bass) have a haplotype that demonstrates an isolation event. We examined highly variable microsatellite loci, and found that the genetic makeup of the unisexuals is highly variable and that unisexual individuals share microsatellite alleles with sexual individuals within populations. Although many progeny from the same female had the same genotype for 5 microsatellite DNA loci, there was no indication that any particular genome is consistently inherited in a clonal fashion in a population. The reproductive mode used by unisexual Ambystoma appears to be unique; we suggest kleptogenesis as a new unisexual reproductive mode that is used by these salamanders.",
    "preprintUrl": null,
    "altmetric": null
