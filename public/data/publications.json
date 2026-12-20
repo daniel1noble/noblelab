@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -1811,7 +1811,7 @@
    "url": "https://doi.org/10.1111/ele.70258",
    "citations": 4,
    "abstract": "Phenotypic plasticity can lead to compensation for potentially adverse effects of variation in the thermal environment so it is important to understand the impacts of changes in mean and fluctuations in temperature on plastic responses. Here we establish the current state of knowledge of how thermal variability influences the expression of phenotypic plasticity in ectothermic animals. Our quantitative synthesis of 46 studies compares the effects of constant and fluctuating temperatures with the same mean on plasticity in different traits, across different ecosystems (terrestrial and aquatic) and between types of phenotypic plasticity (acclimation and developmental plasticity). We found that 98% of studies implemented diel temperature fluctuations and most data were derived from invertebrates. We show that plasticity does not differ between constant and fluctuating environments except for weak effects on developmental time. We conclude that plasticity is more likely to be driven by changes in longer-term mean temperatures.",
-   "preprintUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
+   "preprintUrl": null,
    "altmetric": null
   },
   {
@@ -2029,6 +2029,73 @@
    "url": "https://doi.org/10.1242/jeb.250716",
    "citations": 2,
    "abstract": "Early environmental factors such as heat or stress hormones can impair learning through brain metabolic function, which is crucial for neural development and synaptic plasticity. However, whether early environments always result in cognitive impairment through changes in neural physiology is not well established outside of a few model systems. Here, we investigated the effects of prenatal temperature and corticosterone (CORT) on brain mitochondrial activity and spatial learning in the delicate skink (Lampropholis delicata). We treated eggs with either CORT or a control vehicle and incubated at cold (23±3°C) or hot (28±3°C) temperatures. Juveniles were tested in a spatial learning task over 40 days after which mitochondrial function in the medial cortex was assessed. Despite among-individual variation in learning ability, mitochondrial physiology and spatial learning in L. delicata remained robust to prenatal temperature and CORT exposure. No significant relationship was found between mitochondrial function and cognitive performance, contrary to predictions. Increased metabolic capacity correlated with higher production of reactive oxygen species but did not affect oxidative damage, possibly as a result of protective mechanisms. These findings highlight the physiological and cognitive resilience of L. delicata to early-life challenges. Future research should explore whether this robustness extends to other brain regions, cognitive domains and life stages.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.22541/au.174705149.99511675/v1",
+   "doi": "10.22541/au.174705149.99511675/v1",
+   "title": "Temperature variability does not influence phenotypic plasticity in ectotherms -- a meta-analysis",
+   "authors": [
+    {
+     "name": "Clayton Stocker",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Stephanie Bamford",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Miki Jahn",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Geoffrey Mazué",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Amanda Pettersen",
+     "orcid": "https://orcid.org/0000-0001-6191-6563",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel Ritchie",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Alexander Rubin",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Daniel Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Frank Seebacher",
+     "orcid": "https://orcid.org/0000-0002-2281-9311",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Clayton Stocker, Stephanie Bamford, Miki Jahn, Geoffrey Mazué, Amanda Pettersen, Daniel Ritchie, Alexander Rubin, Daniel Noble, Frank Seebacher",
+   "journal": null,
+   "year": 2025,
+   "date": "2025-05-12",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "kind": "preprint",
+   "isOA": false,
+   "oaUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
+   "url": "https://doi.org/10.22541/au.174705149.99511675/v1",
+   "citations": 0,
+   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -2837,7 +2904,7 @@
    "isOA": true,
    "oaUrl": "https://ecoevorxiv.org/repository/object/4188/download/13118/",
    "url": "https://doi.org/10.1093/beheco/arad108",
-   "citations": 2,
+   "citations": 3,
    "abstract": "Strong sexual selection frequently favors males that increase their reproductive success by harming females, with potentially negative consequences for natural populations. Understanding what factors modulate conflict between the sexes is hence critical to understand both the evolution of male and female phenotypes and the viability of populations in the wild. Here, we model the evolution of male harm while incorporating male-induced maternal effects on offspring quality. We show that because male harm can induce condition-transfer maternal effects that reduce the quality of a harming male’s own offspring, maternal effects can partially align male and female evolutionary interests and significantly curb the evolution of male harm. These effects are independent of relatedness, the scale of competition, mating system, and whether male harm comes before (i.e., harassment) and/or during/after (i.e., traumatic inseminations or toxic ejaculates) mating and are particularly salient when maternal effects influence offspring ability to inflict (sons) or resist (daughters) harm. Our results underscore the potential importance of considering maternal effects to unravel the evolution of sexual conflict.",
    "preprintUrl": null,
    "altmetric": null
@@ -3573,7 +3640,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 140,
+   "citations": 141,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -6451,7 +6518,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 659,
+   "citations": 660,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
@@ -7054,7 +7121,7 @@
    "isOA": true,
    "oaUrl": "https://researchers.mq.edu.au/en/publications/09c0a1fa-3e18-4a35-9eae-b33233e3ec8b",
    "url": "https://doi.org/10.1093/beheco/aru032",
-   "citations": 45,
+   "citations": 46,
    "abstract": "Evolutionary responses to selection require that traits have a heritable basis, yet maternal effects (the effect of a mother’s phenotype on her offspring’s phenotype) can have profound effects on evolutionary processes. It is therefore essential to understand how maternal effects contribute to phenotypic variation in offspring traits and test key assumptions of additive genetic variance in evolutionary models. We measured 5 traits linked to fitness in lizards (endurance, sprint speed, snout-vent length [SVL], mass, and growth rate) and estimated the contribution of additive genetic and maternal effects in explaining variation in these traits in the Eastern water skink (Eulamprus quoyii). We estimated parentage using 6 microsatellite DNA loci from lizards taking part in a mating experiment in large seminatural enclosures and used animal models to partition variance into additive genetic and maternal effects. We found that only endurance was significantly heritable (h2 = 0.37, 95% credible interval = 0.18–0.50), whereas all other traits were either strongly influenced by maternal effects (mass, sprint speed, SVL, and captive growth rate) or were influenced by environmental variability (wild growth rate). Our study disentangles the relative contributions of additive genetic and maternal effects in contributing to variation in offspring phenotypes and suggests that little additive genetic variance exists for traits often assumed to be heritable. Although the heritability of phenotypic traits is essential in evolutionary models, our results also highlight the important role maternal effects have in explaining variation in phenotypes.",
    "preprintUrl": null,
    "altmetric": null
@@ -7610,7 +7677,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1139/g06-152",
-   "citations": 196,
+   "citations": 197,
    "abstract": "To persist, unisexual and asexual eukaryotes must have reproductive modes that circumvent normal bisexual reproduction. Parthenogenesis, gynogenesis, and hybridogenesis are the modes that have generally been ascribed to various unisexuals. Unisexual Ambystoma are abundant around the Great Lakes region of North America, and have variously been described as having all 3 reproductive modes. Diploid and polyploid unisexuals have nuclear genomes that combine the haploid genomes of 2 to 4 distinct sexual species, but the mtDNA is unlike any of those 4 species and is similar to another species, Ambystoma barbouri. To obtain better resolution of the reproductive mode used by unisexual Ambystoma and to explore the relationship of A. barbouri to the unisexuals, we sequenced the mitochondrial control and highly variable intergenic spacer region of 48 ambystomatids, which included 28 unisexuals, representatives of the 4 sexual species and A. barbouri. The unisexuals have similar sequences over most of their range, and form a close sister group to A. barbouri, with an estimated time of divergence of 2.4-3.9 million years ago. Individuals from the Lake Erie Islands (Kelleys, Pelee, North Bass) have a haplotype that demonstrates an isolation event. We examined highly variable microsatellite loci, and found that the genetic makeup of the unisexuals is highly variable and that unisexual individuals share microsatellite alleles with sexual individuals within populations. Although many progeny from the same female had the same genotype for 5 microsatellite DNA loci, there was no indication that any particular genome is consistently inherited in a clonal fashion in a population. The reproductive mode used by unisexual Ambystoma appears to be unique; we suggest kleptogenesis as a new unisexual reproductive mode that is used by these salamanders.",
    "preprintUrl": null,
    "altmetric": null
