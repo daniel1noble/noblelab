@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -260,6 +260,48 @@
    "altmetric": null
   },
   {
+   "id": "10.64898/2026.07.16.738378",
+   "doi": "10.64898/2026.07.16.738378",
+   "title": "A flexible modelling framework for estimating thermal tolerance and sensitivity",
+   "authors": [
+    {
+     "name": "Daniel W.A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Pieter Andrew Arnold",
+     "orcid": "https://orcid.org/0000-0002-6158-7752",
+     "isSelf": false
+    },
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": "https://orcid.org/0000-0002-7765-5182",
+     "isSelf": false
+    },
+    {
+     "name": "Patrice Pottier",
+     "orcid": "https://orcid.org/0000-0003-2106-6597",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Daniel W.A. Noble, Pieter Andrew Arnold, Shinichi Nakagawa, Patrice Pottier",
+   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "year": 2026,
+   "date": "2026-07-17",
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "kind": "preprint",
+   "isOA": true,
+   "oaUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/07/17/2026.07.16.738378.full.pdf",
+   "url": "https://doi.org/10.64898/2026.07.16.738378",
+   "citations": 3,
+   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. We show how hierarchical dose-response models can be reparameterized to recover TDT/TLS quantities, including thermal tolerance (CT_max), sensitivity (z), and critical temperature (T_crit) from one model. These metrics can then predict heat injury and survival in nature while propagating uncertainty. Simulations show the joint model is more reliable across diverse situations. We introduce Bayesian and frequentist R packages implementing these workflows. Case studies across plant and animal taxa show how this framework estimates group contrasts and predicts survival from realistic field temperature-time series, providing more robust inference and flexible tools for predicting organismal responses to extreme heat.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1111/ele.70428",
    "doi": "10.1111/ele.70428",
    "title": "A New Effect Size for Meta‐Analysis of Magnitude: lnM",
@@ -395,48 +437,6 @@
    "url": "https://doi.org/10.1017/rsm.2026.10108",
    "citations": 2,
    "abstract": "Meta-analyses require an effect-size estimate and its corresponding sampling variance from primary studies. For some effect size statistics, however, estimators of sampling variance are unavailable, requiring new derivations. Traditionally, such formulas are obtained using hand-derived Taylor expansions (the delta method), but this approach can be technically demanding and inaccessible to many applied researchers. Building on the idea of single-fit parametric resampling, we introduce the SAFE bootstrap: a Single-fit, Accurate, Fast, and Easy simulation recipe that replaces complex algebra with four intuitive steps: fit, draw, transform, and summarise. SAFE is a model-based parametric bootstrap applied to summary statistics, so its performance depends on how well the assumed sampling model approximates the sampling distribution of the reported statistics. Here, we focus on two-group effect sizes that can be parameterised from standard reported summaries, using Gaussian working models for continuous outcomes and binomial or multinomial models for discrete outcomes. Within this framework, SAFE yields model-based, bias-corrected point estimates and standard errors for familiar effect sizes, and readily extends to less common statistics. We first demonstrate SAFE with a simple example, then apply it to common effect sizes, such as the standardised mean difference and the log odds ratio, as well as several less common measures. With additional coding, SAFE can also accommodate zero values and small sample sizes, albeit with important caveats. Our tutorial, accompanied by R code supplements, aims both to clarify the logic of simulation-based estimation from summary statistics and to provide a practical workflow when only summary statistics are available.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.64898/2026.07.16.738378",
-   "doi": "10.64898/2026.07.16.738378",
-   "title": "A flexible modelling framework for estimating thermal tolerance and sensitivity",
-   "authors": [
-    {
-     "name": "Daniel W.A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Pieter Andrew Arnold",
-     "orcid": "https://orcid.org/0000-0002-6158-7752",
-     "isSelf": false
-    },
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": "https://orcid.org/0000-0002-7765-5182",
-     "isSelf": false
-    },
-    {
-     "name": "Patrice Pottier",
-     "orcid": "https://orcid.org/0000-0003-2106-6597",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Daniel W.A. Noble, Pieter Andrew Arnold, Shinichi Nakagawa, Patrice Pottier",
-   "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "year": 2026,
-   "date": "2026-07-17",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "preprint",
-   "isOA": true,
-   "oaUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/07/17/2026.07.16.738378.full.pdf",
-   "url": "https://doi.org/10.64898/2026.07.16.738378",
-   "citations": 2,
-   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. We show how hierarchical dose-response models can be reparameterized to recover TDT/TLS quantities, including thermal tolerance (CT_max), sensitivity (z), and critical temperature (T_crit) from one model. These metrics can then predict heat injury and survival in nature while propagating uncertainty. Simulations show the joint model is more reliable across diverse situations. We introduce Bayesian and frequentist R packages implementing these workflows. Case studies across plant and animal taxa show how this framework estimates group contrasts and predicts survival from realistic field temperature-time series, providing more robust inference and flexible tools for predicting organismal responses to extreme heat.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -869,7 +869,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.70315",
    "url": "https://doi.org/10.1111/gcb.70315",
-   "citations": 49,
+   "citations": 50,
    "abstract": "Forecasts of vulnerability to climate warming require an integrative understanding of how species are exposed to, are damaged by, and recover from thermal stress in natural environments. The sensitivity of species to temperature depends on the frequency, duration, and magnitude of thermal stress. Thus, there is a generally recognized need to move beyond physiological metrics based solely on critical thermal limits and integrate them with natural heat exposure regimes. Here we propose the thermal load sensitivity (TLS) framework, which integrates biophysical principles for quantifying exposure with physiological principles of the dynamics of damage and repair processes in driving sublethal impacts on organisms. Building upon the established thermal death time (TDT) model, which integrates both the magnitude and duration of stress, the TLS framework attempts to disentangle the accumulation of damage and subsequent repair processes that alter responses to thermal stress. With the aid of case studies and reproducible simulation examples, we discuss how the TLS framework can be applied to enhance our understanding of the ecology and evolution of heat stress responses. These include assessing thermal sensitivity across diverse taxonomic groups, throughout ontogeny, and for modular organisms, as well as integrating additional stressors in combination with temperature. We identify critical research opportunities, knowledge gaps, and novel ways of integrating physiological measures of thermal sensitivity to improve understanding and predictions of thermal vulnerability at various scales across life.",
    "preprintUrl": null,
    "altmetric": null
@@ -1811,7 +1811,7 @@
    "url": "https://doi.org/10.1111/ele.70258",
    "citations": 4,
    "abstract": "Phenotypic plasticity can lead to compensation for potentially adverse effects of variation in the thermal environment so it is important to understand the impacts of changes in mean and fluctuations in temperature on plastic responses. Here we establish the current state of knowledge of how thermal variability influences the expression of phenotypic plasticity in ectothermic animals. Our quantitative synthesis of 46 studies compares the effects of constant and fluctuating temperatures with the same mean on plasticity in different traits, across different ecosystems (terrestrial and aquatic) and between types of phenotypic plasticity (acclimation and developmental plasticity). We found that 98% of studies implemented diel temperature fluctuations and most data were derived from invertebrates. We show that plasticity does not differ between constant and fluctuating environments except for weak effects on developmental time. We conclude that plasticity is more likely to be driven by changes in longer-term mean temperatures.",
-   "preprintUrl": null,
+   "preprintUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
    "altmetric": null
   },
   {
@@ -2029,73 +2029,6 @@
    "url": "https://doi.org/10.1242/jeb.250716",
    "citations": 2,
    "abstract": "Early environmental factors such as heat or stress hormones can impair learning through brain metabolic function, which is crucial for neural development and synaptic plasticity. However, whether early environments always result in cognitive impairment through changes in neural physiology is not well established outside of a few model systems. Here, we investigated the effects of prenatal temperature and corticosterone (CORT) on brain mitochondrial activity and spatial learning in the delicate skink (Lampropholis delicata). We treated eggs with either CORT or a control vehicle and incubated at cold (23±3°C) or hot (28±3°C) temperatures. Juveniles were tested in a spatial learning task over 40 days after which mitochondrial function in the medial cortex was assessed. Despite among-individual variation in learning ability, mitochondrial physiology and spatial learning in L. delicata remained robust to prenatal temperature and CORT exposure. No significant relationship was found between mitochondrial function and cognitive performance, contrary to predictions. Increased metabolic capacity correlated with higher production of reactive oxygen species but did not affect oxidative damage, possibly as a result of protective mechanisms. These findings highlight the physiological and cognitive resilience of L. delicata to early-life challenges. Future research should explore whether this robustness extends to other brain regions, cognitive domains and life stages.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.22541/au.174705149.99511675/v1",
-   "doi": "10.22541/au.174705149.99511675/v1",
-   "title": "Temperature variability does not influence phenotypic plasticity in ectotherms -- a meta-analysis",
-   "authors": [
-    {
-     "name": "Clayton Stocker",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Stephanie Bamford",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Miki Jahn",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Geoffrey Mazué",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Amanda Pettersen",
-     "orcid": "https://orcid.org/0000-0001-6191-6563",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel Ritchie",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Alexander Rubin",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Daniel Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Frank Seebacher",
-     "orcid": "https://orcid.org/0000-0002-2281-9311",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Clayton Stocker, Stephanie Bamford, Miki Jahn, Geoffrey Mazué, Amanda Pettersen, Daniel Ritchie, Alexander Rubin, Daniel Noble, Frank Seebacher",
-   "journal": null,
-   "year": 2025,
-   "date": "2025-05-12",
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "preprint",
-   "isOA": false,
-   "oaUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
-   "url": "https://doi.org/10.22541/au.174705149.99511675/v1",
-   "citations": 0,
-   "abstract": null,
    "preprintUrl": null,
    "altmetric": null
   },
@@ -3150,7 +3083,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/advance-article-pdf/doi/10.1093/evlett/qrad038/53940395/qrad038.pdf",
    "url": "https://doi.org/10.1093/evlett/qrad038",
-   "citations": 117,
+   "citations": 118,
    "abstract": "Predicting if, when, and how populations can adapt to climate change constitutes one of the greatest challenges in science today. Here, we build from contributions to the special issue on evolutionary adaptation to climate change, a survey of its authors, and recent literature to explore the limits and opportunities for predicting adaptive responses to climate change. We outline what might be predictable now, in the future, and perhaps never even with our best efforts. More accurate predictions are expected for traits characterized by a well-understood mapping between genotypes and phenotypes and traits experiencing strong, direct selection due to climate change. A meta-analysis revealed an overall moderate trait heritability and evolvability in studies performed under future climate conditions but indicated no significant change between current and future climate conditions, suggesting neither more nor less genetic variation for adapting to future climates. Predicting population persistence and evolutionary rescue remains uncertain, especially for the many species without sufficient ecological data. Still, when polled, authors contributing to this special issue were relatively optimistic about our ability to predict future evolutionary responses to climate change. Predictions will improve as we expand efforts to understand diverse organisms, their ecology, and their adaptive potential. Advancements in functional genomic resources, especially their extension to non-model species and the union of evolutionary experiments and \"omics,\" should also enhance predictions. Although predicting evolutionary responses to climate change remains challenging, even small advances will reduce the substantial uncertainties surrounding future evolutionary responses to climate change.",
    "preprintUrl": null,
    "altmetric": null
@@ -4163,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 550,
+   "citations": 551,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -7079,7 +7012,7 @@
    "isOA": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4126636/pdf/rsbl20140430.pdf",
    "url": "https://doi.org/10.1098/rsbl.2014.0430",
-   "citations": 103,
+   "citations": 104,
    "abstract": "Evidence of social learning, whereby the actions of an animal facilitate the acquisition of new information by another, is taxonomically biased towards mammals, especially primates, and birds. However, social learning need not be limited to group-living animals because species with less interaction can still benefit from learning about potential predators, food sources, rivals and mates. We trained male skinks (Eulamprus quoyii), a mostly solitary lizard from eastern Australia, in a two-step foraging task. Lizards belonging to 'young' and 'old' age classes were presented with a novel instrumental task (displacing a lid) and an association task (reward under blue lid). We did not find evidence for age-dependent learning of the instrumental task; however, young males in the presence of a demonstrator learnt the association task faster than young males without a demonstrator, whereas old males in both treatments had similar success rates. We present the first evidence of age-dependent social learning in a lizard and suggest that the use of social information for learning may be more widespread than previously believed.",
    "preprintUrl": null,
    "altmetric": null
