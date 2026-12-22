@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "total": 409,
  "countries": 28,
  "institutions": 157,
@@ -4000,9 +4000,9 @@
    "lon": -9.1498
   },
   {
-   "name": "Martha Ludwig",
+   "name": "Martha L Ludwig",
    "orcid": "https://orcid.org/0000-0002-0324-7602",
-   "openalex": "https://openalex.org/A5129969420",
+   "openalex": "https://openalex.org/A5076097538",
    "works": 1,
    "lastYear": 2025,
    "institution": "The University of Western Australia",
