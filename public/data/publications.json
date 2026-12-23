@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -1144,7 +1144,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1242/jeb.249960",
-   "citations": 10,
+   "citations": 11,
    "abstract": "The embryonic environment is critical for the development of many ectothermic vertebrates, which makes them highly vulnerable to environmental change. Changes in temperature and moisture, in particular, are known to influence embryo survival and offspring phenotypes. Although most papers concerning phenotypic development of terrestrial ectotherms focus on the role of temperature on eggs and embryos, the comparatively small number of studies on the effects of substrate moisture are well suited for quantitative analysis aimed at guiding future research. To accomplish this goal, we compiled data from 37 studies on 28 different reptile species and used a meta-analytic approach to quantify the effect of substrate moisture on several offspring outcomes: hatching success (survival), incubation duration, hatchling mass and length, and sex ratio. We found that substrate moisture had a small effect across most traits but significantly affected body size (i.e. length and mass), with wetter conditions producing longer and heavier hatchlings. Temperature also moderated the effect of moisture on hatching success, with higher temperatures resulting in lower success. Additionally, the effect of moisture on hatching success and hatchling mass was enhanced by larger differences in moisture concentration between treatments, yet the effect was small. Lastly, substrate moisture affected sex ratio in turtles, but not in other squamates. Overall, these analyses provide a foundation for further research investigating the effects of moisture on oviparous reptile development. Increasing the diversity of environmental variables for which we understand their impact on animal phenotype will be beneficial in an era with wide-ranging global change.",
    "preprintUrl": null,
    "altmetric": null
@@ -2336,7 +2336,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14511",
    "url": "https://doi.org/10.1111/ele.14511",
-   "citations": 37,
+   "citations": 38,
    "abstract": "Climate change is altering temperature means and variation, and both need to be considered in predictions underpinning conservation. However, there is no consensus in the literature regarding the effects of temperature fluctuations on biological functions. Fluctuations may affect biological responses because of inequalities from non-linear responses, endocrine regulation or exposure to damaging temperatures. Here we establish the current state of knowledge of how temperature fluctuations impact biological responses within individuals and populations compared to constant temperatures with the same mean. We conducted a meta-analysis of 143 studies on ectothermic animals (1492 effect sizes, 118 species). In this study, 89% of effect sizes were derived from diel cycles, but there were no significant differences between diel cycles and shorter (<8 h) or longer (>48 h) cycles in their effect on biological responses. We show that temperature fluctuations have little effect overall on trait mean and variance. Nonetheless, temperature fluctuations can be stressful: fluctuations increased 'gene expression' in aquatic animals, which was driven mainly by increased hsp70. Fluctuating temperatures also decreased longevity, and increased amplitudes had negative effects on population responses in aquatic organisms. We conclude that mean temperatures and extreme events such as heat waves are important to consider, but regular (particularly diel) temperature fluctuations are less so.",
    "preprintUrl": null,
    "altmetric": null
@@ -3224,7 +3224,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1093/evlett/qrad031",
    "url": "https://doi.org/10.1093/evlett/qrad031",
-   "citations": 26,
+   "citations": 27,
    "abstract": "Live birth is a key innovation that has evolved from egg-laying ancestors over 100 times in reptiles. However, egg-laying lizards and snakes can have preferred body temperatures that are lethal to developing embryos, which should select against prolonged egg retention. Here, we demonstrate that thermal mismatches between mothers and offspring are widespread across the squamate phylogeny. This mismatch is resolved by gravid females adjusting their body temperature towards the thermal optimum of their embryos. We find that the same response occurs in both live-bearing and egg-laying species, despite the latter only retaining embryos during the early stages of development. Importantly, phylogenetic reconstructions suggest this thermoregulatory behavior in gravid females evolved in egg-laying species prior to the evolution of live birth. Maternal thermoregulatory behavior, therefore, bypasses the constraints imposed by a slowly evolving thermal physiology and has likely been a key facilitator in the repeated transition to live birth.",
    "preprintUrl": "https://doi.org/10.1101/2021.02.07.430163",
    "altmetric": null
@@ -3573,7 +3573,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1111/ele.14144",
    "url": "https://doi.org/10.1111/ele.14144",
-   "citations": 141,
+   "citations": 142,
    "abstract": "The log response ratio, lnRR, is the most frequently used effect size statistic for meta-analysis in ecology. However, often missing standard deviations (SDs) prevent estimation of the sampling variance of lnRR. We propose new methods to deal with missing SDs via a weighted average coefficient of variation (CV) estimated from studies in the dataset that do report SDs. Across a suite of simulated conditions, we find that using the average CV to estimate sampling variances for all observations, regardless of missingness, performs with minimal bias. Surprisingly, even with missing SDs, this simple method outperforms the conventional approach (basing each effect size on its individual study-specific CV) with complete data. This is because the conventional method ultimately yields less precise estimates of the sampling variances than using the pooled CV from multiple studies. Our approach is broadly applicable and can be implemented in all meta-analyses of lnRR, regardless of 'missingness'.",
    "preprintUrl": null,
    "altmetric": null
@@ -4096,7 +4096,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.13724",
    "url": "https://doi.org/10.1111/2041-210x.13724",
-   "citations": 551,
+   "citations": 552,
    "abstract": "Publication bias threatens the validity of quantitative evidence from meta‐analyses as it results in some findings being overrepresented in meta‐analytic datasets because they are published more frequently or sooner (e.g. ‘positive’ results). Unfortunately, methods to test for the presence of publication bias, or assess its impact on meta‐analytic results, are unsuitable for datasets with high heterogeneity and non‐independence, as is common in ecology and evolutionary biology. We first review both classic and emerging publication bias tests (e.g. funnel plots, Egger's regression, cumulative meta‐analysis, fail‐safe N, trim‐and‐fill tests, p ‐curve and selection models), showing that some tests cannot handle heterogeneity, and, more importantly, none of the methods can deal with non‐independence. For each method, we estimate current usage in ecology and evolutionary biology, based on a representative sample of 102 meta‐analyses published in the last 10 years. Then, we propose a new method using multilevel meta‐regression, which can model both heterogeneity and non‐independence, by extending existing regression‐based methods (i.e. Egger's regression). We describe how our multilevel meta‐regression can test not only publication bias, but also time‐lag bias, and how it can be supplemented by residual funnel plots. Overall, we provide ecologists and evolutionary biologists with practical recommendations on which methods are appropriate to employ given independent and non‐independent effect sizes. No method is ideal, and more simulation studies are required to understand how Type 1 and Type 2 error rates are impacted by complex data structures. Still, the limitations of these methods do not justify ignoring publication bias in ecological and evolutionary meta‐analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4512,7 +4512,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.32942/osf.io/7bvxy",
    "url": "https://doi.org/10.1016/j.jneumeth.2021.109138",
-   "citations": 27,
+   "citations": 28,
    "abstract": null,
    "preprintUrl": null,
    "altmetric": null
@@ -4607,43 +4607,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1242/jeb.228213",
-   "doi": "10.1242/jeb.228213",
-   "title": "Diving in hot water: a meta-analytic review of how diving vertebrate ectotherms will fare in a warmer world",
-   "authors": [
-    {
-     "name": "Essie M. Rodgers",
-     "orcid": "https://orcid.org/0000-0003-3514-3653",
-     "isSelf": false
-    },
-    {
-     "name": "Craig E. Franklin",
-     "orcid": "https://orcid.org/0000-0003-1315-3797",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    }
-   ],
-   "authorLine": "Essie M. Rodgers, Craig E. Franklin, Daniel W. A. Noble",
-   "journal": "Journal of Experimental Biology",
-   "year": 2021,
-   "date": "2021-02-24",
-   "volume": "224",
-   "issue": "Suppl_1",
-   "pages": null,
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://journals.biologists.com/jeb/article-pdf/224/Suppl_1/jeb228213/2060344/jeb228213.pdf",
-   "url": "https://doi.org/10.1242/jeb.228213",
-   "citations": 11,
-   "abstract": "Diving ectothermic vertebrates are an important component of many aquatic ecosystems, but the threat of climate warming is particularly salient to this group. Dive durations typically decrease as water temperatures rise; yet, we lack an understanding of whether this trend is apparent in all diving ectotherms and how this group will fare under climate warming. We compiled data from 27 studies on 20 ectothermic vertebrate species to quantify the effect of temperature on dive durations. Using meta-analytic approaches, we show that, on average, dive durations decreased by 11% with every 1°C increase in water temperature. Larger increases in temperature (e.g. +3°C versus +8-9°C) exerted stronger effects on dive durations. Although species that respire bimodally are projected to be more resilient to the effects of temperature on dive durations than purely aerial breathers, we found no significant difference between these groups. Body mass had a weak impact on mean dive durations, with smaller divers being impacted by temperature more strongly. Few studies have examined thermal phenotypic plasticity (N=4) in diving ectotherms, and all report limited plasticity. Average water temperatures in marine and freshwater habitats are projected to increase between 1.5 and 4°C in the next century, and our data suggest that this magnitude of warming could translate to substantial decreases in dive durations, by approximately 16-44%. Together, these data shed light on an overlooked threat to diving ectothermic vertebrates and suggest that time available for underwater activities, such as predator avoidance and foraging, may be shortened under future warming.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1111/jeb.13938",
    "doi": "10.1111/jeb.13938",
    "title": "Heightened among‐individual variation in life history but not morphology is related to developmental temperature in reptiles",
@@ -4680,8 +4643,45 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.17605/osf.io/qx9te",
    "url": "https://doi.org/10.1111/jeb.13938",
-   "citations": 10,
+   "citations": 11,
    "abstract": "Increases in phenotypic variation under extreme (e.g. novel or stressful) environmental conditions are emerging as a crucial process through which evolutionary adaptation can occur. Lack of prior stabilizing selection, as well as potential instability of developmental processes in these environments, may lead to a release of phenotypic variation that can have important evolutionary consequences. Although such patterns have been shown in model study organisms, we know little about the generality of trait variance across environments for non-model organisms. Here, we test whether extreme developmental temperatures increase the phenotypic variation across diverse reptile taxa. We find that the among-individual variation in a key life-history trait (post-hatching growth) increases at extreme cold and hot temperatures. However, variations in two measures of hatchling morphology and in hatchling performance were not related to developmental temperature. Although extreme developmental temperatures may increase the variation in growth, our results suggest that plastic responses to stressful incubation conditions do not generally make more extreme phenotypes available to selection. We discuss the reasons for the general lack of increased variability at extreme incubation temperatures and the implications this has for local adaptation in hatchling morphology and physiology.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1242/jeb.228213",
+   "doi": "10.1242/jeb.228213",
+   "title": "Diving in hot water: a meta-analytic review of how diving vertebrate ectotherms will fare in a warmer world",
+   "authors": [
+    {
+     "name": "Essie M. Rodgers",
+     "orcid": "https://orcid.org/0000-0003-3514-3653",
+     "isSelf": false
+    },
+    {
+     "name": "Craig E. Franklin",
+     "orcid": "https://orcid.org/0000-0003-1315-3797",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    }
+   ],
+   "authorLine": "Essie M. Rodgers, Craig E. Franklin, Daniel W. A. Noble",
+   "journal": "Journal of Experimental Biology",
+   "year": 2021,
+   "date": "2021-02-24",
+   "volume": "224",
+   "issue": "Suppl_1",
+   "pages": null,
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://journals.biologists.com/jeb/article-pdf/224/Suppl_1/jeb228213/2060344/jeb228213.pdf",
+   "url": "https://doi.org/10.1242/jeb.228213",
+   "citations": 11,
+   "abstract": "Diving ectothermic vertebrates are an important component of many aquatic ecosystems, but the threat of climate warming is particularly salient to this group. Dive durations typically decrease as water temperatures rise; yet, we lack an understanding of whether this trend is apparent in all diving ectotherms and how this group will fare under climate warming. We compiled data from 27 studies on 20 ectothermic vertebrate species to quantify the effect of temperature on dive durations. Using meta-analytic approaches, we show that, on average, dive durations decreased by 11% with every 1°C increase in water temperature. Larger increases in temperature (e.g. +3°C versus +8-9°C) exerted stronger effects on dive durations. Although species that respire bimodally are projected to be more resilient to the effects of temperature on dive durations than purely aerial breathers, we found no significant difference between these groups. Body mass had a weak impact on mean dive durations, with smaller divers being impacted by temperature more strongly. Few studies have examined thermal phenotypic plasticity (N=4) in diving ectotherms, and all report limited plasticity. Average water temperatures in marine and freshwater habitats are projected to increase between 1.5 and 4°C in the next century, and our data suggest that this magnitude of warming could translate to substantial decreases in dive durations, by approximately 16-44%. Together, these data shed light on an overlooked threat to diving ectothermic vertebrates and suggest that time available for underwater activities, such as predator avoidance and foraging, may be shortened under future warming.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 661,
+   "citations": 662,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null

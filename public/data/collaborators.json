@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "total": 409,
  "countries": 28,
  "institutions": 157,
@@ -3624,7 +3624,7 @@
   },
   {
    "name": "Laura A. B. Wilson",
-   "orcid": "https://orcid.org/0000-0002-3779-8277",
+   "orcid": null,
    "openalex": "https://openalex.org/A5125984415",
    "works": 1,
    "lastYear": 2026,
@@ -4000,9 +4000,9 @@
    "lon": -9.1498
   },
   {
-   "name": "Martha L Ludwig",
+   "name": "Martha Ludwig",
    "orcid": "https://orcid.org/0000-0002-0324-7602",
-   "openalex": "https://openalex.org/A5076097538",
+   "openalex": "https://openalex.org/A5129969420",
    "works": 1,
    "lastYear": 2025,
    "institution": "The University of Western Australia",
