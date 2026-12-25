@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -1144,7 +1144,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1242/jeb.249960",
-   "citations": 11,
+   "citations": 12,
    "abstract": "The embryonic environment is critical for the development of many ectothermic vertebrates, which makes them highly vulnerable to environmental change. Changes in temperature and moisture, in particular, are known to influence embryo survival and offspring phenotypes. Although most papers concerning phenotypic development of terrestrial ectotherms focus on the role of temperature on eggs and embryos, the comparatively small number of studies on the effects of substrate moisture are well suited for quantitative analysis aimed at guiding future research. To accomplish this goal, we compiled data from 37 studies on 28 different reptile species and used a meta-analytic approach to quantify the effect of substrate moisture on several offspring outcomes: hatching success (survival), incubation duration, hatchling mass and length, and sex ratio. We found that substrate moisture had a small effect across most traits but significantly affected body size (i.e. length and mass), with wetter conditions producing longer and heavier hatchlings. Temperature also moderated the effect of moisture on hatching success, with higher temperatures resulting in lower success. Additionally, the effect of moisture on hatching success and hatchling mass was enhanced by larger differences in moisture concentration between treatments, yet the effect was small. Lastly, substrate moisture affected sex ratio in turtles, but not in other squamates. Overall, these analyses provide a foundation for further research investigating the effects of moisture on oviparous reptile development. Increasing the diversity of environmental variables for which we understand their impact on animal phenotype will be beneficial in an era with wide-ranging global change.",
    "preprintUrl": null,
    "altmetric": null
@@ -1711,43 +1711,6 @@
    "altmetric": null
   },
   {
-   "id": "10.1002/oik.11172",
-   "doi": "10.1002/oik.11172",
-   "title": "Do environmental fluctuations during development affect trait variation? An experimental test with salinity",
-   "authors": [
-    {
-     "name": "Meng‐Han Joseph Chung",
-     "orcid": "https://orcid.org/0000-0001-9214-1190",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel W. A. Noble",
-     "orcid": "https://orcid.org/0000-0001-9460-8743",
-     "isSelf": true
-    },
-    {
-     "name": "Michael D. Jennions",
-     "orcid": "https://orcid.org/0000-0001-9221-2788",
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Meng‐Han Joseph Chung, Daniel W. A. Noble, Michael D. Jennions",
-   "journal": "Oikos",
-   "year": 2025,
-   "date": "2025-06-02",
-   "volume": "2025",
-   "issue": "9",
-   "pages": "e11172",
-   "kind": "article",
-   "isOA": true,
-   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11172",
-   "url": "https://doi.org/10.1002/oik.11172",
-   "citations": 5,
-   "abstract": "Human‐induced climate change is a driver of extinction, with extreme events occurring more frequently. It increases both the amount and fluctuations in environmental stress that organisms experience. In such environments, greater intra‐specific trait variation creates more potential for adaptation through natural selection. Many studies focus on changes in trait means between novel and historic environments but overlook changes in trait variation. Here we tested how salinisation – which currently affects 20–50% of freshwaters worldwide – alters trait variation in a freshwater fish, Gambusia holbrooki. We reared newborn fish in freshwater, stable‐salinity or fluctuating‐salinity water until maturation, and then compared variation in fitness‐related traits in each sex during early and late adulthood. Salinisation had stronger effects on young virgin adults than older mated adults, with sex‐specific impacts (female: gut development; male: age at maturity and body size). When we accounted for the mean trait value in each environment, salinisation also affected relative variation (i.e. the coefficient of variation) in female fecundity (egg size, offspring number). Notably, the fluctuating‐salinity treatment did not magnify the effect of the stable‐salinity treatment on trait variation but sometimes reversed its effect. Our findings suggest that researchers should pay closer attention to fluctuating environmental stressors, as they can differ from stable stressors in how they affect between‐individual variation in trait expression.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1111/ele.70258",
    "doi": "10.1111/ele.70258",
    "title": "Temperature Variability Has Limited Effects on Phenotypic Plasticity in Ectotherms—A Meta‐Analysis",
@@ -1809,9 +1772,46 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.70258",
    "url": "https://doi.org/10.1111/ele.70258",
-   "citations": 4,
+   "citations": 5,
    "abstract": "Phenotypic plasticity can lead to compensation for potentially adverse effects of variation in the thermal environment so it is important to understand the impacts of changes in mean and fluctuations in temperature on plastic responses. Here we establish the current state of knowledge of how thermal variability influences the expression of phenotypic plasticity in ectothermic animals. Our quantitative synthesis of 46 studies compares the effects of constant and fluctuating temperatures with the same mean on plasticity in different traits, across different ecosystems (terrestrial and aquatic) and between types of phenotypic plasticity (acclimation and developmental plasticity). We found that 98% of studies implemented diel temperature fluctuations and most data were derived from invertebrates. We show that plasticity does not differ between constant and fluctuating environments except for weak effects on developmental time. We conclude that plasticity is more likely to be driven by changes in longer-term mean temperatures.",
    "preprintUrl": "https://doi.org/10.22541/au.174705149.99511675/v1",
+   "altmetric": null
+  },
+  {
+   "id": "10.1002/oik.11172",
+   "doi": "10.1002/oik.11172",
+   "title": "Do environmental fluctuations during development affect trait variation? An experimental test with salinity",
+   "authors": [
+    {
+     "name": "Meng‐Han Joseph Chung",
+     "orcid": "https://orcid.org/0000-0001-9214-1190",
+     "isSelf": false
+    },
+    {
+     "name": "Daniel W. A. Noble",
+     "orcid": "https://orcid.org/0000-0001-9460-8743",
+     "isSelf": true
+    },
+    {
+     "name": "Michael D. Jennions",
+     "orcid": "https://orcid.org/0000-0001-9221-2788",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Meng‐Han Joseph Chung, Daniel W. A. Noble, Michael D. Jennions",
+   "journal": "Oikos",
+   "year": 2025,
+   "date": "2025-06-02",
+   "volume": "2025",
+   "issue": "9",
+   "pages": "e11172",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.11172",
+   "url": "https://doi.org/10.1002/oik.11172",
+   "citations": 5,
+   "abstract": "Human‐induced climate change is a driver of extinction, with extreme events occurring more frequently. It increases both the amount and fluctuations in environmental stress that organisms experience. In such environments, greater intra‐specific trait variation creates more potential for adaptation through natural selection. Many studies focus on changes in trait means between novel and historic environments but overlook changes in trait variation. Here we tested how salinisation – which currently affects 20–50% of freshwaters worldwide – alters trait variation in a freshwater fish, Gambusia holbrooki. We reared newborn fish in freshwater, stable‐salinity or fluctuating‐salinity water until maturation, and then compared variation in fitness‐related traits in each sex during early and late adulthood. Salinisation had stronger effects on young virgin adults than older mated adults, with sex‐specific impacts (female: gut development; male: age at maturity and body size). When we accounted for the mean trait value in each environment, salinisation also affected relative variation (i.e. the coefficient of variation) in female fecundity (egg size, offspring number). Notably, the fluctuating‐salinity treatment did not magnify the effect of the stable‐salinity treatment on trait variation but sometimes reversed its effect. Our findings suggest that researchers should pay closer attention to fluctuating environmental stressors, as they can differ from stable stressors in how they affect between‐individual variation in trait expression.",
+   "preprintUrl": null,
    "altmetric": null
   },
   {
@@ -3521,7 +3521,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ele.14083",
    "url": "https://doi.org/10.1111/ele.14083",
-   "citations": 185,
+   "citations": 186,
    "abstract": "Understanding the factors affecting thermal tolerance is crucial for predicting the impact climate change will have on ectotherms. However, the role developmental plasticity plays in allowing populations to cope with thermal extremes is poorly understood. Here, we meta-analyse how thermal tolerance is initially and persistently impacted by early (embryonic and juvenile) thermal environments by using data from 150 experimental studies on 138 ectothermic species. Thermal tolerance only increased by 0.13°C per 1°C change in developmental temperature and substantial variation in plasticity (~36%) was the result of shared evolutionary history and species ecology. Aquatic ectotherms were more than three times as plastic as terrestrial ectotherms. Notably, embryos expressed weaker but more heterogenous plasticity than older life stages, with numerous responses appearing as non-adaptive. While developmental temperatures did not have persistent effects on thermal tolerance overall, persistent effects were vastly under-studied, and their direction and magnitude varied with ontogeny. Embryonic stages may represent a critical window of vulnerability to changing environments and we urge researchers to consider early life stages when assessing the climate vulnerability of ectotherms. Overall, our synthesis suggests that developmental changes in thermal tolerance rarely reach levels of perfect compensation and may provide limited benefit in changing environments.",
    "preprintUrl": "https://doi.org/10.22541/au.164573834.49438532/v1",
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 951,
+   "citations": 952,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -4992,7 +4992,7 @@
    "isOA": true,
    "oaUrl": "https://academic.oup.com/evlett/article-pdf/4/4/360/46657546/evlett0360.pdf",
    "url": "https://doi.org/10.1002/evl3.185",
-   "citations": 114,
+   "citations": 115,
    "abstract": "Phenotypic responses to a novel or extreme environment are initially plastic, only later to be followed by genetic change. Whether or not environmentally induced phenotypes are sufficiently recurrent and fit to leave a signature in adaptive evolution is debated. Here, we analyze multivariate data from 34 plant reciprocal transplant studies to test: (1) if plasticity is an adaptive source of developmental bias that makes locally adapted populations resemble the environmentally induced phenotypes of ancestors; and (2) if plasticity, standing phenotypic variation and genetic divergence align during local adaptation. Phenotypic variation increased marginally in foreign environments but, as predicted, the direction of ancestral plasticity was generally well aligned with the phenotypic difference between locally adapted populations, making plasticity appear to \"take the lead\" in adaptive evolution. Plastic responses were sometimes more extreme than the phenotypes of locally adapted plants, which can give the impression that plasticity and evolutionary adaptation oppose each other; however, environmentally induced and locally adapted phenotypes were rarely misaligned. Adaptive fine-tuning of phenotypes-genetic accommodation-did not fall along the main axis of standing phenotypic variation or the direction of plasticity, and local adaptation did not consistently modify the direction or magnitude of plasticity. These results suggest that plasticity is a persistent source of developmental bias that shapes how plant populations adapt to environmental change, even when plasticity does not constrain how populations respond to selection.",
    "preprintUrl": null,
    "altmetric": null
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 663,
+   "citations": 664,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
@@ -6530,7 +6530,7 @@
    "isOA": false,
    "oaUrl": null,
    "url": "https://doi.org/10.1111/mec.14031",
-   "citations": 295,
+   "citations": 296,
    "abstract": "Meta-analysis is an important tool for synthesizing research on a variety of topics in ecology and evolution, including molecular ecology, but can be susceptible to nonindependence. Nonindependence can affect two major interrelated components of a meta-analysis: (i) the calculation of effect size statistics and (ii) the estimation of overall meta-analytic estimates and their uncertainty. While some solutions to nonindependence exist at the statistical analysis stages, there is little advice on what to do when complex analyses are not possible, or when studies with nonindependent experimental designs exist in the data. Here we argue that exploring the effects of procedural decisions in a meta-analysis (e.g. inclusion of different quality data, choice of effect size) and statistical assumptions (e.g. assuming no phylogenetic covariance) using sensitivity analyses are extremely important in assessing the impact of nonindependence. Sensitivity analyses can provide greater confidence in results and highlight important limitations of empirical work (e.g. impact of study design on overall effects). Despite their importance, sensitivity analyses are seldom applied to problems of nonindependence. To encourage better practice for dealing with nonindependence in meta-analytic studies, we present accessible examples demonstrating the impact that ignoring nonindependence can have on meta-analytic estimates. We also provide pragmatic solutions for dealing with nonindependent study designs, and for analysing dependent effect sizes. Additionally, we offer reporting guidelines that will facilitate disclosure of the sources of nonindependence in meta-analyses, leading to greater transparency and more robust conclusions.",
    "preprintUrl": null,
    "altmetric": null
