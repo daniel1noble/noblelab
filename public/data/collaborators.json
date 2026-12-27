@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "total": 409,
+ "updated": "2026-12-27",
+ "total": 408,
  "countries": 28,
  "institutions": 157,
  "byCountry": {
@@ -13,7 +13,7 @@
   "Poland": 2,
   "Sweden": 17,
   "Spain": 3,
-  "China": 6,
+  "China": 5,
   "United States": 51,
   "Finland": 6,
   "France": 15,
@@ -1437,6 +1437,19 @@
    "countryCode": "AU",
    "lat": -33.86785,
    "lon": 151.20732
+  },
+  {
+   "name": "Wei‐Guo Du",
+   "orcid": "https://orcid.org/0000-0002-1868-5664",
+   "openalex": "https://openalex.org/A5081348119",
+   "works": 2,
+   "lastYear": 2018,
+   "institution": "Chinese Academy of Sciences",
+   "city": "Beijing",
+   "country": "China",
+   "countryCode": "CN",
+   "lat": 39.9075,
+   "lon": 116.39723
   },
   {
    "name": "Abhishek Meena",
@@ -3220,9 +3233,9 @@
    "lon": 149.12807
   },
   {
-   "name": "Joey S.W. Kwong",
-   "orcid": null,
-   "openalex": "https://openalex.org/A5110549470",
+   "name": "Joey SW Kwong",
+   "orcid": "https://orcid.org/0000-0002-7473-3827",
+   "openalex": "https://openalex.org/A5077169172",
    "works": 1,
    "lastYear": 2020,
    "institution": "United Nations Population Fund",
@@ -5181,32 +5194,6 @@
    "countryCode": "US",
    "lat": 37.30215835571289,
    "lon": -120.48297119140625
-  },
-  {
-   "name": "Wei-Guo Du",
-   "orcid": null,
-   "openalex": "https://openalex.org/A5109210044",
-   "works": 1,
-   "lastYear": 2018,
-   "institution": "Chinese Academy of Sciences",
-   "city": "Beijing",
-   "country": "China",
-   "countryCode": "CN",
-   "lat": 39.9075,
-   "lon": 116.39723
-  },
-  {
-   "name": "Wei‐Guo Du",
-   "orcid": "https://orcid.org/0000-0002-1868-5664",
-   "openalex": "https://openalex.org/A5081348119",
-   "works": 1,
-   "lastYear": 2018,
-   "institution": "Chinese Academy of Sciences",
-   "city": "Beijing",
-   "country": "China",
-   "countryCode": "CN",
-   "lat": 39.9075,
-   "lon": 116.39723
   },
   {
    "name": "Wendy R. Hood",
