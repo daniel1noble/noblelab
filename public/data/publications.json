@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "publications": [
   {
    "id": "10.1016/j.tree.2026.01.009",
@@ -270,7 +270,7 @@
      "isSelf": true
     },
     {
-     "name": "Pieter Andrew Arnold",
+     "name": "Pieter A. Arnold",
      "orcid": "https://orcid.org/0000-0002-6158-7752",
      "isSelf": false
     },
@@ -285,7 +285,7 @@
      "isSelf": false
     }
    ],
-   "authorLine": "Daniel W.A. Noble, Pieter Andrew Arnold, Shinichi Nakagawa, Patrice Pottier",
+   "authorLine": "Daniel W.A. Noble, Pieter A. Arnold, Shinichi Nakagawa, Patrice Pottier",
    "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
    "year": 2026,
    "date": "2026-07-17",
@@ -297,7 +297,7 @@
    "oaUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/07/17/2026.07.16.738378.full.pdf",
    "url": "https://doi.org/10.64898/2026.07.16.738378",
    "citations": 3,
-   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. We show how hierarchical dose-response models can be reparameterized to recover TDT/TLS quantities, including thermal tolerance (CT_max), sensitivity (z), and critical temperature (T_crit) from one model. These metrics can then predict heat injury and survival in nature while propagating uncertainty. Simulations show the joint model is more reliable across diverse situations. We introduce Bayesian and frequentist R packages implementing these workflows. Case studies across plant and animal taxa show how this framework estimates group contrasts and predicts survival from realistic field temperature-time series, providing more robust inference and flexible tools for predicting organismal responses to extreme heat.",
+   "abstract": "Extreme heat events are becoming more frequent, intense and prolonged, making it urgent to predict how heat intensity and exposure duration combine to threaten organisms. Thermal death time (TDT) and thermal load sensitivity (TLS) models provide this link, but conventional two-stage analyses often discard uncertainty, mishandle censored or overdispersed data and limit inference. We show how hierarchical dose-response models can be reparameterized to recover TDT/TLS quantities, including thermal tolerance (CT max), sensitivity (z), and critical temperature (T crit) from one model. These metrics can then predict heat injury and survival in nature while propagating uncertainty. Simulations show the joint model is more reliable across diverse situations. We introduce Bayesian and frequentist R packages implementing these workflows. Case studies across plant and animal taxa show how this framework estimates group contrasts and predicts survival from realistic field temperature-time series, providing more robust inference and flexible tools for predicting organismal responses to extreme heat.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -869,7 +869,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gcb.70315",
    "url": "https://doi.org/10.1111/gcb.70315",
-   "citations": 50,
+   "citations": 49,
    "abstract": "Forecasts of vulnerability to climate warming require an integrative understanding of how species are exposed to, are damaged by, and recover from thermal stress in natural environments. The sensitivity of species to temperature depends on the frequency, duration, and magnitude of thermal stress. Thus, there is a generally recognized need to move beyond physiological metrics based solely on critical thermal limits and integrate them with natural heat exposure regimes. Here we propose the thermal load sensitivity (TLS) framework, which integrates biophysical principles for quantifying exposure with physiological principles of the dynamics of damage and repair processes in driving sublethal impacts on organisms. Building upon the established thermal death time (TDT) model, which integrates both the magnitude and duration of stress, the TLS framework attempts to disentangle the accumulation of damage and subsequent repair processes that alter responses to thermal stress. With the aid of case studies and reproducible simulation examples, we discuss how the TLS framework can be applied to enhance our understanding of the ecology and evolution of heat stress responses. These include assessing thermal sensitivity across diverse taxonomic groups, throughout ontogeny, and for modular organisms, as well as integrating additional stressors in combination with temperature. We identify critical research opportunities, knowledge gaps, and novel ways of integrating physiological measures of thermal sensitivity to improve understanding and predictions of thermal vulnerability at various scales across life.",
    "preprintUrl": null,
    "altmetric": null
@@ -4029,7 +4029,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/brv.12721",
    "url": "https://doi.org/10.1111/brv.12721",
-   "citations": 956,
+   "citations": 957,
    "abstract": "Since the early 1990s, ecologists and evolutionary biologists have aggregated primary research using meta-analytic methods to understand ecological and evolutionary phenomena. Meta-analyses can resolve long-standing disputes, dispel spurious claims, and generate new research questions. At their worst, however, meta-analysis publications are wolves in sheep's clothing: subjective with biased conclusions, hidden under coats of objective authority. Conclusions can be rendered unreliable by inappropriate statistical methods, problems with the methods used to select primary research, or problems within the primary research itself. Because of these risks, meta-analyses are increasingly conducted as part of systematic reviews, which use structured, transparent, and reproducible methods to collate and summarise evidence. For readers to determine whether the conclusions from a systematic review or meta-analysis should be trusted - and to be able to build upon the review - authors need to report what they did, why they did it, and what they found. Complete, transparent, and reproducible reporting is measured by 'reporting quality'. To assess perceptions and standards of reporting quality of systematic reviews and meta-analyses published in ecology and evolutionary biology, we surveyed 208 researchers with relevant experience (as authors, reviewers, or editors), and conducted detailed evaluations of 102 systematic review and meta-analysis papers published between 2010 and 2019. Reporting quality was far below optimal and approximately normally distributed. Measured reporting quality was lower than what the community perceived, particularly for the systematic review methods required to measure trustworthiness. The minority of assessed papers that referenced a guideline (~16%) showed substantially higher reporting quality than average, and surveyed researchers showed interest in using a reporting guideline to improve reporting quality. The leading guideline for improving reporting quality of systematic reviews is the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) statement. Here we unveil an extension of PRISMA to serve the meta-analysis community in ecology and evolutionary biology: PRISMA-EcoEvo (version 1.0). PRISMA-EcoEvo is a checklist of 27 main items that, when applicable, should be reported in systematic review and meta-analysis publications summarising primary research in ecology and evolutionary biology. In this explanation and elaboration document, we provide guidance for authors, reviewers, and editors, with explanations for each item on the checklist, including supplementary examples from published papers. Authors can consult this PRISMA-EcoEvo guideline both in the planning and writing stages of a systematic review and meta-analysis, to increase reporting quality of submitted manuscripts. Reviewers and editors can use the checklist to assess reporting quality in the manuscripts they review. Overall, PRISMA-EcoEvo is a resource for the ecology and evolutionary biology community to facilitate transparent and comprehensively reported systematic reviews and meta-analyses.",
    "preprintUrl": null,
    "altmetric": null
@@ -6451,7 +6451,7 @@
    "isOA": true,
    "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-017-0357-7",
    "url": "https://doi.org/10.1186/s12915-017-0357-7",
-   "citations": 668,
+   "citations": 669,
    "abstract": "Meta-analysis is a statistical procedure for analyzing the combined data from different studies, and can be a major source of concise up-to-date information. The overall conclusions of a meta-analysis, however, depend heavily on the quality of the meta-analytic process, and an appropriate evaluation of the quality of meta-analysis (meta-evaluation) can be challenging. We outline ten questions biologists can ask to critically appraise a meta-analysis. These questions could also act as simple and accessible guidelines for the authors of meta-analyses. We focus on meta-analyses using non-human species, which we term 'biological' meta-analysis. Our ten questions are aimed at enabling a biologist to evaluate whether a biological meta-analysis embodies 'mega-enlightenment', a 'mega-mistake', or something in between.",
    "preprintUrl": null,
    "altmetric": null
